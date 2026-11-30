@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-11-29T03:03:57+00:00",
+ "generated_at": "2026-11-30T03:28:19+00:00",
  "counts": {
-  "postings_scanned": 6957,
-  "internships": 77,
+  "postings_scanned": 6910,
+  "internships": 76,
   "cyber": 3,
   "tech": 12,
-  "jakarta": 68,
+  "jakarta": 67,
   "melbourne": 8,
   "remote": 1,
   "by_type": {
    "internship": 28,
-   "entry": 49,
+   "entry": 48,
    "student": 0,
    "volunteer": 0
   },
@@ -46,7 +46,7 @@
    "ats": "greenhouse",
    "slug": "agoda",
    "ok": true,
-   "postings": 328,
+   "postings": 327,
    "error": null
   },
   {
@@ -62,7 +62,7 @@
    "ats": "ashby",
    "slug": "airwallex",
    "ok": true,
-   "postings": 502,
+   "postings": 503,
    "error": null
   },
   {
@@ -70,7 +70,7 @@
    "ats": "workable",
    "slug": "ajaib",
    "ok": true,
-   "postings": 94,
+   "postings": 95,
    "error": null
   },
   {
@@ -86,7 +86,7 @@
    "ats": "amazon",
    "slug": "amazon",
    "ok": true,
-   "postings": 99,
+   "postings": 93,
    "error": null
   },
   {
@@ -94,7 +94,7 @@
    "ats": "remoteboard",
    "slug": "arbeitnow",
    "ok": true,
-   "postings": 182,
+   "postings": 146,
    "error": null
   },
   {
@@ -142,7 +142,7 @@
    "ats": "greenhouse",
    "slug": "block",
    "ok": true,
-   "postings": 183,
+   "postings": 184,
    "error": null
   },
   {
@@ -230,7 +230,7 @@
    "ats": "smartrecruiters",
    "slug": "grab",
    "ok": true,
-   "postings": 448,
+   "postings": 447,
    "error": null
   },
   {
@@ -454,7 +454,7 @@
    "ats": "remoteboard",
    "slug": "remoteok",
    "ok": true,
-   "postings": 3,
+   "postings": 2,
    "error": null
   },
   {
@@ -518,7 +518,7 @@
    "ats": "greenhouse",
    "slug": "stripe",
    "ok": true,
-   "postings": 771,
+   "postings": 770,
    "error": null
   },
   {
@@ -558,7 +558,7 @@
    "ats": "ashby",
    "slug": "xero",
    "ok": true,
-   "postings": 117,
+   "postings": 113,
    "error": null
   }
  ],
@@ -614,31 +614,6 @@
    "score": 59
   },
   {
-   "id": "workable:ajaib:F9B5CD37E4",
-   "title": "Product Manager Internship",
-   "company": "Ajaib",
-   "location": "Central Jakarta, Central Jakarta City, Indonesia",
-   "url": "https://apply.workable.com/j/F9B5CD37E4",
-   "source": "workable",
-   "posted_at": "2026-10-30T00:00:00+00:00",
-   "text": "Founded to transform retail finance, Ajaib Group is an Indonesian fintech unicorn breaking barriers to financial access. Having recently secured a $270M Series C—the single largest funding round in Southeast Asia over the past four years—we are backed by premier global investors including Y Combinator, Ribbit Capital, SoftBank, and SBI Holdings.  \n To build world-class products, we assemble world-class talent. Supported by our fully remote work arrangement, our team spans Eastern Europe, the Middle East, India, and Southeast Asia, allowing you to work with brilliant engineers and builders from around the globe from wherever you are. We operate with an impact-driven purpose where everyone is the owner of our customers' satisfaction. Driven by a growth mindset and a fierce will to win, we refuse to settle and constantly push engineering boundaries.\n Role Overview \n As a Product Manager Intern focused on our Money team, you'll dive into the exciting world of financial technology. At Ajaib, our mission is to make stock trading accessible for everyone, and you'll play an essential role in shaping our financial products and enhancing the user experience.\n You'll work closely with Product Managers, Engineers, and other stakeholders, gaining hands-on experience in product development, market research, and user testing. This is a fantastic opportunity to learn from passionate professionals and contribute to innovative solutions in the fintech space.\n Responsibilities\n Assist in conducting market research to identify trends, opportunities, and user needs in the financial technology space.\n Aid in defining product requirements and creating documentation for new features.\n Participate in brainstorming sessions and contribute ideas for product improvements and new offerings.\n Support user testing and gather feedback to understand user behavior and preferences.\n Collaborate with cross-functional teams to support product development and ensure successful execution.\n Requirements \n Currently pursuing a Bachelor's degree in Business, Finance, Economics, or a related field.\n Strong interest in fintech, investment products, and financial markets.\n Detail-oriented, proactive, and eager to learn about product management.\n Excellent communication and interpersonal skills.\n Familiarity with data analysis and visualization tools is a plus.\n Available for a minimum 3-month internship period.\n Benefits \n Hybrid Work Arrangement - Enjoy the flexibility of working both remotely and from the office.\n Collaborative & High-Ownership Culture - Work with smart, driven people in cross-functional teams, take ownership, and make a meaningful impact for our users.",
-   "origin": "Ajaib",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T14:04:15+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "tech",
-   "timing": "good",
-   "flags": [],
-   "score": 57
-  },
-  {
    "id": "workday:pg:R000160622",
    "title": "PRIMA Internship Program",
    "company": "P&G",
@@ -690,7 +665,32 @@
    "flags": [
     "Mentions final-year students or graduates; check eligibility"
    ],
-   "score": 54
+   "score": 49
+  },
+  {
+   "id": "workable:ajaib:F9B5CD37E4",
+   "title": "Product Manager Internship",
+   "company": "Ajaib",
+   "location": "Central Jakarta, Central Jakarta City, Indonesia",
+   "url": "https://apply.workable.com/j/F9B5CD37E4",
+   "source": "workable",
+   "posted_at": "2026-10-30T00:00:00+00:00",
+   "text": "Founded to transform retail finance, Ajaib Group is an Indonesian fintech unicorn breaking barriers to financial access. Having recently secured a $270M Series C—the single largest funding round in Southeast Asia over the past four years—we are backed by premier global investors including Y Combinator, Ribbit Capital, SoftBank, and SBI Holdings.  \n To build world-class products, we assemble world-class talent. Supported by our fully remote work arrangement, our team spans Eastern Europe, the Middle East, India, and Southeast Asia, allowing you to work with brilliant engineers and builders from around the globe from wherever you are. We operate with an impact-driven purpose where everyone is the owner of our customers' satisfaction. Driven by a growth mindset and a fierce will to win, we refuse to settle and constantly push engineering boundaries.\n Role Overview \n As a Product Manager Intern focused on our Money team, you'll dive into the exciting world of financial technology. At Ajaib, our mission is to make stock trading accessible for everyone, and you'll play an essential role in shaping our financial products and enhancing the user experience.\n You'll work closely with Product Managers, Engineers, and other stakeholders, gaining hands-on experience in product development, market research, and user testing. This is a fantastic opportunity to learn from passionate professionals and contribute to innovative solutions in the fintech space.\n Responsibilities\n Assist in conducting market research to identify trends, opportunities, and user needs in the financial technology space.\n Aid in defining product requirements and creating documentation for new features.\n Participate in brainstorming sessions and contribute ideas for product improvements and new offerings.\n Support user testing and gather feedback to understand user behavior and preferences.\n Collaborate with cross-functional teams to support product development and ensure successful execution.\n Requirements \n Currently pursuing a Bachelor's degree in Business, Finance, Economics, or a related field.\n Strong interest in fintech, investment products, and financial markets.\n Detail-oriented, proactive, and eager to learn about product management.\n Excellent communication and interpersonal skills.\n Familiarity with data analysis and visualization tools is a plus.\n Available for a minimum 3-month internship period.\n Benefits \n Hybrid Work Arrangement - Enjoy the flexibility of working both remotely and from the office.\n Collaborative & High-Ownership Culture - Work with smart, driven people in cross-functional teams, take ownership, and make a meaningful impact for our users.",
+   "origin": "Ajaib",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-11-23T14:04:15+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "medium",
+   "ghost_reasons": [
+    "Posted 31 days ago"
+   ],
+   "category": "tech",
+   "timing": "good",
+   "flags": [],
+   "score": 44
   },
   {
    "id": "workday:pwc:710876WD",
@@ -710,7 +710,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 138 days ago"
+    "Posted 139 days ago"
    ],
    "category": "cyber",
    "timing": "unknown",
@@ -735,7 +735,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 291 days ago"
+    "Posted 292 days ago"
    ],
    "category": "cyber",
    "timing": "unknown",
@@ -762,7 +762,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 39 days ago"
+    "Posted 41 days ago"
    ],
    "category": "tech",
    "timing": "good",
@@ -1060,6 +1060,31 @@
    "score": 29
   },
   {
+   "id": "successfactors:careers.ey.com:1427779133",
+   "title": "Climate Change and Sustainability Services - Associate",
+   "company": "EY",
+   "location": "Jakarta, ID, 12190",
+   "url": "https://careers.ey.com/ey/job/Jakarta-Climate-Change-and-Sustainability-Services-Associate-12190/1427779133/",
+   "source": "successfactors",
+   "posted_at": null,
+   "text": "EY’s global Climate Change and Sustainability Services (CCaSS) teams understand the evolving pressures surrounding sustainability and climate-related issues. As a response, CCaSS helps companies navigate these challenges by understanding and evaluating broader impacts and outcomes, identifying opportunities, and supporting the reporting of non-financial performance risks to their stakeholders. Our professionals are highly qualified and trained, with deep industry knowledge and a global presence. \n Join EY Indonesia’s CCaSS to be a member of a multidisciplinary team working to empower clients in understanding and managing their environmental and social impacts, as well as the risks and opportunities arising from climate change and sustainability issues. With long-term experience in the Indonesian market as sustainability professionals, being a part of the team will enable you to experience continuous professional development through diverse experiences, world-class learning, and individually tailored coaching. That’s how we develop outstanding leaders to deliver on our promises to our stakeholders, and in so doing, play a critical role in building a better working world for our people, our clients, and our communities.\n About the opportunity \n CCaSS is part of our Assurance group, which is one of the most trusted, respected, and influential organizations in the industry. As part of our team, you can take part in both advisory and assurance engagements, both enabling institutional progress in sustainability and ensuring the integrity of critical sustainability-related information. Our services span climate and decarbonization, sustainability, environment, health and safety (EHS), as well as sustainability reporting and assurance. \n Your key responsibilities \n You’ll spend most of your time assisting clients to identify, measure, and manage impact, risks, and opportunities as they transition their organizations in alignment with global and national climate ambitions. As a sustainability practitioner, the development of your skills and capabilities are important to us amid rapidly expanding science and knowledge in sustainability. You will also actively contribute to the growth and development of the CCaSS practice by taking operational responsibility and accountability for engagement team support and delivery. \n Skills and attributes for success  \n Assisting, analyzing, and conducting customized research to support clients in sustainability/ESG transformation, decarbonization, climate change risks and opportunities, EHS, sustainability reporting and other related services.\n Supporting and conducting assurance engagements over non-financial information and sustainability disclosures, including reporting prepared in accordance with GRI Standards, IFRS S1 and S2, TCFD, SASB, and other relevant frameworks.\n Assisting clients in enhancing their sustainability reporting through materiality assessments, gap assessments against applicable reporting standards and frameworks, benchmarking analyses, and recommendations to strengthen reporting processes, governance, risk management, and internal controls.\n Maintaining strong working relationships with key business decision-makers, both internally and externally.\n Communicating EY’s scope of services and supporting the delivery of CCaSS projects, with an emphasis on complex and/or specialized issues within assurance and advisory capacities.\n Identifying and communicating trends, developments, and key performance drivers relevant to clients, while demonstrating a deep understanding of the industry and marketplace.\n Supporting client relationships, business development activities, and account management initiatives through the development of thought leadership, client and internal materials, as well as training.\n To qualify for the role, you must have:  \n A Bachelor’s or Master’s degree in environmental studies /engineering /sustainable development /management or business with a sustainability ",
+   "origin": "EY",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 29
+  },
+  {
    "id": "successfactors:careers.ey.com:1243950601",
    "title": "Junior Consultant - Supply Chain & Operations",
    "company": "EY",
@@ -1084,31 +1109,6 @@
    "flags": [
     "Mentions final-year students or graduates; check eligibility"
    ],
-   "score": 29
-  },
-  {
-   "id": "successfactors:careers.ey.com:1427779133",
-   "title": "Climate Change and Sustainability Services - Associate",
-   "company": "EY",
-   "location": "Jakarta, ID, 12190",
-   "url": "https://careers.ey.com/ey/job/Jakarta-Climate-Change-and-Sustainability-Services-Associate-12190/1427779133/",
-   "source": "successfactors",
-   "posted_at": null,
-   "text": "EY’s global Climate Change and Sustainability Services (CCaSS) teams understand the evolving pressures surrounding sustainability and climate-related issues. As a response, CCaSS helps companies navigate these challenges by understanding and evaluating broader impacts and outcomes, identifying opportunities, and supporting the reporting of non-financial performance risks to their stakeholders. Our professionals are highly qualified and trained, with deep industry knowledge and a global presence. \n Join EY Indonesia’s CCaSS to be a member of a multidisciplinary team working to empower clients in understanding and managing their environmental and social impacts, as well as the risks and opportunities arising from climate change and sustainability issues. With long-term experience in the Indonesian market as sustainability professionals, being a part of the team will enable you to experience continuous professional development through diverse experiences, world-class learning, and individually tailored coaching. That’s how we develop outstanding leaders to deliver on our promises to our stakeholders, and in so doing, play a critical role in building a better working world for our people, our clients, and our communities.\n About the opportunity \n CCaSS is part of our Assurance group, which is one of the most trusted, respected, and influential organizations in the industry. As part of our team, you can take part in both advisory and assurance engagements, both enabling institutional progress in sustainability and ensuring the integrity of critical sustainability-related information. Our services span climate and decarbonization, sustainability, environment, health and safety (EHS), as well as sustainability reporting and assurance. \n Your key responsibilities \n You’ll spend most of your time assisting clients to identify, measure, and manage impact, risks, and opportunities as they transition their organizations in alignment with global and national climate ambitions. As a sustainability practitioner, the development of your skills and capabilities are important to us amid rapidly expanding science and knowledge in sustainability. You will also actively contribute to the growth and development of the CCaSS practice by taking operational responsibility and accountability for engagement team support and delivery. \n Skills and attributes for success  \n Assisting, analyzing, and conducting customized research to support clients in sustainability/ESG transformation, decarbonization, climate change risks and opportunities, EHS, sustainability reporting and other related services.\n Supporting and conducting assurance engagements over non-financial information and sustainability disclosures, including reporting prepared in accordance with GRI Standards, IFRS S1 and S2, TCFD, SASB, and other relevant frameworks.\n Assisting clients in enhancing their sustainability reporting through materiality assessments, gap assessments against applicable reporting standards and frameworks, benchmarking analyses, and recommendations to strengthen reporting processes, governance, risk management, and internal controls.\n Maintaining strong working relationships with key business decision-makers, both internally and externally.\n Communicating EY’s scope of services and supporting the delivery of CCaSS projects, with an emphasis on complex and/or specialized issues within assurance and advisory capacities.\n Identifying and communicating trends, developments, and key performance drivers relevant to clients, while demonstrating a deep understanding of the industry and marketplace.\n Supporting client relationships, business development activities, and account management initiatives through the development of thought leadership, client and internal materials, as well as training.\n To qualify for the role, you must have:  \n A Bachelor’s or Master’s degree in environmental studies /engineering /sustainable development /management or business with a sustainability ",
-   "origin": "EY",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [],
    "score": 29
   },
   {
@@ -1414,7 +1414,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 158 days ago"
+    "Posted 159 days ago"
    ],
    "category": "tech",
    "timing": "unknown",
@@ -1441,7 +1441,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 726 days ago",
+    "Posted 727 days ago",
     "Title says talent pool / future openings: likely collecting CVs"
    ],
    "category": "tech",
@@ -1467,7 +1467,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 726 days ago",
+    "Posted 727 days ago",
     "Title says talent pool / future openings: likely collecting CVs"
    ],
    "category": "tech",
@@ -1493,7 +1493,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 68 days ago"
+    "Posted 69 days ago"
    ],
    "category": "tech",
    "timing": "unknown",
@@ -1599,7 +1599,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 57 days ago"
+    "Posted 58 days ago"
    ],
    "category": "other",
    "timing": "good",
@@ -1691,33 +1691,6 @@
    "score": 9
   },
   {
-   "id": "smartrecruiters:grab:744000158439469",
-   "title": "KAM GrabFood, Associate",
-   "company": "Grab",
-   "location": "Jakarta, Indonesia",
-   "url": "https://jobs.smartrecruiters.com/Grab/744000158439469-kam-grabfood-associate",
-   "source": "smartrecruiters",
-   "posted_at": "2026-10-29T05:18:57+00:00",
-   "text": "Job Description\nGet to Know the Team \n GrabFood Commercial is a team responsible for growing existing partners' business. We make critical decisions to serve the lives of merchant partners and provide the best offers for our consumers. If this excites you, you should join our team!\n Get to Know the Role \n GrabFood Commercial is a team responsible for growing existing partners' business. We make critical decisions to serve the lives of merchant partners and provide the best offers for our consumers.\n We're looking for people who love being challenged and are excited by the idea of growing Merchant Organization. You will report to National KAM GrabFood, Manager, and will work fully on-site in Jakarta office.\n The Critical Tasks You Will Perform \n Be the primary contact for merchants, engaging them to understand their needs, gather feedback, and provide solutions that build mutual business growth.\n Design and implement compelling co-marketing campaigns in partnership with merchants to deliver value to customers and enhance partner revenue streams.\n Use a data-driven approach to analyze partner performance, forecast Return on investment, and provide actionable insights on main metrics to increase basket size and customer loyalty.\n Be the internal advocate for merchant success, collaborating with Strategy, Growth, Marketing, and Operations teams to provide a seamless and the best partner experience.\n Deepen strategic partnerships by identifying and capitalizing on synergistic opportunities across the Grab ecosystem, including Grab Dine-Out, GrabAds, GrabExpress, and Grab For Business.\nQualifications\nWhat Essential Skills You Will Need \n 3+ years of experience in a commercial role such as Business Development, Sales, or Account Management within the technology, startup, or financial services sectors.\n Experience managing a client or account portfolio to improved revenue targets.\n Expertise in managing the full sales cycle, including qualifying prospects, assessing product fit, and identifying growth opportunities.\n Experience using data analysis to inform strategy, guide decision-making, and build compelling business cases.\n Experience developing scalable processes to manage partner relationships, ensuring a high-quality experience from initial outreach to ongoing engagement.\n Proficiency in English.\n Direct experience with the on-demand delivery industry—especially food or grocery delivery.\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
-   "origin": "Grab",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [
-    "Asks for 3+ years of experience"
-   ],
-   "score": 9
-  },
-  {
    "id": "lever:lalamove:c92476da-6e88-4fb5-804c-229f3909e603",
    "title": "Driver Operations Associate (Longhaul Delivery)",
    "company": "Lalamove",
@@ -1762,7 +1735,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 40 days ago"
+    "Posted 41 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1787,7 +1760,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 47 days ago"
+    "Posted 48 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1850,33 +1823,6 @@
     "Mentions final-year students or graduates; check eligibility"
    ],
    "score": 5
-  },
-  {
-   "id": "smartrecruiters:grab:744000152827460",
-   "title": "S&P Budgeting and Monitoring, Associate",
-   "company": "Grab",
-   "location": "Jakarta, Indonesia",
-   "url": "https://jobs.smartrecruiters.com/Grab/744000152827460-s-p-budgeting-and-monitoring-associate",
-   "source": "smartrecruiters",
-   "posted_at": "2026-10-01T04:56:01+00:00",
-   "text": "Job Description\nGet to Know the Team \n The Jabo Strategy and Planning team is the think tank and in-house strategy overseeing overall P&L and improve growth across all verticals businesses including mobility and delivery vertical. We help realize Grab's vision of becoming Southeast Asia's superapp by delivering essential everyday services that resonate with consumers in Indonesia. Our main focus is on developing executable business strategies that align with our mission of serving the community.\n Get to Know the Role \n We are looking for an associate with experience in financial planning until the execution. You will collaborate with several stakeholders to come up with business plan targets, track budget utilization, and oversee the financial performance. While creating spending reports is critical, this role also emphasizes business partnering as the employee needs to translate financial numbers into an actionable business action. You will be based on-site in Jakarta and report directly to S&P Budgeting and Monitoring Assistant Manager. You will be the finance business partner for S&P vertical leads, marketing business partner and execution team, regional operations, and country Financial Planning and Analysis (FP&A) team.\n The Critical Tasks You Will Perform \n Contribute to the development of monthly forecasts and annual business plans, including gathering inputs, consolidating financial projections, and ensuring alignment with organizational goals.\n Monitor budget consumption, identify spending patterns, and flag variances that require attention or immediate actions.\n Design, build, and maintain performance dashboards that visualize key financial metrics, ensuring data accuracy and refreshes for stakeholder access.\n Track financial targets against actual results, prepare periodic performance reports, and present findings to support strategic reviews and resource allocation decisions.\n Document dashboard methodologies and reporting processes to ensure continuity and enable knowledge sharing within the team.\nQualifications\nWhat Essential Skills You Will Need \n Minimum 2 years of experience in FP&A, finance, strategy, or business analysis. Experience in the technology industry / FMCG is an added value.\n Min. Bachelor's degree in Accounting, Finance, Business Administration, Economics or related field.\n Understanding in financial and accounting metrics, especially profit and loss (P&L).\n Experience in financial modelling, simulation and analysis\n Proficiency in Excel (can perform complex functions). SQL/Python/R skills are advantageous but not required.\n Excellent problem-solving and communication skills.\n Proven ability to work cross-functionally in a fast-paced environment.\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
-   "origin": "Grab",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "medium",
-   "ghost_reasons": [
-    "Posted 58 days ago"
-   ],
-   "category": "other",
-   "timing": "good",
-   "flags": [
-    "Asks for 2+ years of experience"
-   ],
-   "score": 4
   },
   {
    "id": "teamtailor:bobobox:8e53ce1e-d3df-465f-b3d5-8283af2fccad",
@@ -2007,7 +1953,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 72 days ago",
+    "Posted 73 days ago",
     "Title says talent pool / future openings: likely collecting CVs"
    ],
    "category": "other",
@@ -2035,7 +1981,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 138 days ago"
+    "Posted 139 days ago"
    ],
    "category": "other",
    "timing": "good",
@@ -2060,7 +2006,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 33 days ago"
+    "Posted 34 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -2068,6 +2014,33 @@
     "Mentions final-year students or graduates; check eligibility"
    ],
    "score": 1
+  },
+  {
+   "id": "smartrecruiters:grab:744000158439469",
+   "title": "KAM GrabFood, Associate",
+   "company": "Grab",
+   "location": "Jakarta, Indonesia",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000158439469-kam-grabfood-associate",
+   "source": "smartrecruiters",
+   "posted_at": "2026-10-29T05:18:57+00:00",
+   "text": "Job Description\nGet to Know the Team \n GrabFood Commercial is a team responsible for growing existing partners' business. We make critical decisions to serve the lives of merchant partners and provide the best offers for our consumers. If this excites you, you should join our team!\n Get to Know the Role \n GrabFood Commercial is a team responsible for growing existing partners' business. We make critical decisions to serve the lives of merchant partners and provide the best offers for our consumers.\n We're looking for people who love being challenged and are excited by the idea of growing Merchant Organization. You will report to National KAM GrabFood, Manager, and will work fully on-site in Jakarta office.\n The Critical Tasks You Will Perform \n Be the primary contact for merchants, engaging them to understand their needs, gather feedback, and provide solutions that build mutual business growth.\n Design and implement compelling co-marketing campaigns in partnership with merchants to deliver value to customers and enhance partner revenue streams.\n Use a data-driven approach to analyze partner performance, forecast Return on investment, and provide actionable insights on main metrics to increase basket size and customer loyalty.\n Be the internal advocate for merchant success, collaborating with Strategy, Growth, Marketing, and Operations teams to provide a seamless and the best partner experience.\n Deepen strategic partnerships by identifying and capitalizing on synergistic opportunities across the Grab ecosystem, including Grab Dine-Out, GrabAds, GrabExpress, and Grab For Business.\nQualifications\nWhat Essential Skills You Will Need \n 3+ years of experience in a commercial role such as Business Development, Sales, or Account Management within the technology, startup, or financial services sectors.\n Experience managing a client or account portfolio to improved revenue targets.\n Expertise in managing the full sales cycle, including qualifying prospects, assessing product fit, and identifying growth opportunities.\n Experience using data analysis to inform strategy, guide decision-making, and build compelling business cases.\n Experience developing scalable processes to manage partner relationships, ensuring a high-quality experience from initial outreach to ongoing engagement.\n Proficiency in English.\n Direct experience with the on-demand delivery industry—especially food or grocery delivery.\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
+   "origin": "Grab",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "medium",
+   "ghost_reasons": [
+    "Posted 31 days ago"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [
+    "Asks for 3+ years of experience"
+   ],
+   "score": 0
   },
   {
    "id": "smartrecruiters:grab:744000157043359",
@@ -2087,7 +2060,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 37 days ago"
+    "Posted 38 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -2114,7 +2087,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 204 days ago"
+    "Posted 205 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -2141,7 +2114,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 39 days ago"
+    "Posted 40 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -2168,7 +2141,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 2049 days ago"
+    "Posted 2050 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -2195,7 +2168,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 31 days ago"
+    "Posted 32 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -2222,7 +2195,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 412 days ago"
+    "Posted 413 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -2249,7 +2222,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 46 days ago",
+    "Posted 47 days ago",
     "Title says talent pool / future openings: likely collecting CVs"
    ],
    "category": "other",
@@ -2275,7 +2248,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 67 days ago"
+    "Posted 68 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -2303,7 +2276,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 76 days ago"
+    "Posted 77 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -2328,7 +2301,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 111 days ago",
+    "Posted 112 days ago",
     "Title says talent pool / future openings: likely collecting CVs"
    ],
    "category": "other",
@@ -2356,7 +2329,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 241 days ago"
+    "Posted 242 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -2381,7 +2354,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 429 days ago",
+    "Posted 430 days ago",
     "Title says talent pool / future openings: likely collecting CVs"
    ],
    "category": "other",
@@ -2410,7 +2383,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 536 days ago",
+    "Posted 537 days ago",
     "Title says talent pool / future openings: likely collecting CVs"
    ],
    "category": "other",
@@ -2438,7 +2411,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 726 days ago",
+    "Posted 727 days ago",
     "Title says talent pool / future openings: likely collecting CVs"
    ],
    "category": "other",
@@ -2464,7 +2437,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 46 days ago",
+    "Posted 47 days ago",
     "Title says talent pool / future openings: likely collecting CVs"
    ],
    "category": "other",
@@ -2490,7 +2463,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 76 days ago"
+    "Posted 77 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -2515,7 +2488,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 241 days ago"
+    "Posted 242 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -2540,7 +2513,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 536 days ago",
+    "Posted 537 days ago",
     "Title says talent pool / future openings: likely collecting CVs"
    ],
    "category": "other",
@@ -2568,7 +2541,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 726 days ago",
+    "Posted 727 days ago",
     "Title says talent pool / future openings: likely collecting CVs"
    ],
    "category": "other",
@@ -2594,7 +2567,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 39 days ago"
+    "Posted 40 days ago"
    ],
    "category": "other",
    "timing": "long",
@@ -2614,6 +2587,15 @@
    "title": "Associate Financial Accounting Advisory Services (FAAS)",
    "closed_at": "2026-11-27T04:17:41+00:00",
    "url": "https://careers.ey.com/ey/job/Jakarta-Associate-Financial-Accounting-Advisory-Services-%28FAAS%29-12190/1264399001/"
+  },
+  {
+   "ids": [
+    "smartrecruiters:grab:744000152827460"
+   ],
+   "company": "Grab",
+   "title": "S&P Budgeting and Monitoring, Associate",
+   "closed_at": "2026-11-30T03:28:19+00:00",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000152827460-s-p-budgeting-and-monitoring-associate"
   },
   {
    "ids": [
