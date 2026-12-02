@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-01T10:58:13+00:00",
+ "checked_at": "2026-12-02T17:30:03+00:00",
  "status": {
   "https://picoctf.org/": "ok",
   "https://ctftime.org/event/list/upcoming": "ok",
@@ -34,10 +34,10 @@
   "https://www.nexon.com.au/careers": "unknown",
   "https://relawantik.or.id/": "ok",
   "https://www.indorelawan.org/": "ok",
-  "https://siberkreasi.id/": "ok",
+  "https://siberkreasi.id/": "unknown",
   "https://itsec.asia/": "ok",
   "https://www.defenxor.com/": "ok",
-  "https://spentera.id/": "ok",
+  "https://spentera.id/": "unknown",
   "https://www.xynexis.com/": "ok",
   "https://www.telkomsigma.co.id/": "ok",
   "https://www.lintasarta.net/": "ok",
