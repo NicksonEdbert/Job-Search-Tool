@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-03T21:34:59+00:00",
+ "generated_at": "2026-12-04T11:04:12+00:00",
  "counts": {
-  "postings_scanned": 6859,
-  "internships": 59,
+  "postings_scanned": 6844,
+  "internships": 54,
   "cyber": 4,
-  "tech": 9,
-  "jakarta": 49,
-  "melbourne": 6,
+  "tech": 10,
+  "jakarta": 43,
+  "melbourne": 7,
   "remote": 4,
   "by_type": {
-   "internship": 27,
+   "internship": 22,
    "entry": 32,
    "student": 0,
    "volunteer": 0
   },
-  "new": 4
+  "new": 0
  },
  "sources": [
   {
@@ -46,23 +46,23 @@
    "ats": "greenhouse",
    "slug": "agoda",
    "ok": true,
-   "postings": 325,
+   "postings": 330,
    "error": null
   },
   {
    "company": "AIA",
    "ats": "workday",
    "slug": "aia|wd3|External",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://aia.wd3.myworkdayjobs.com/wday/cxs/aia/External/jobs) (https://aia.wd3.myworkdayjobs.com/wday/cxs/aia/External/jobs)"
   },
   {
    "company": "Airwallex",
    "ats": "ashby",
    "slug": "airwallex",
    "ok": true,
-   "postings": 516,
+   "postings": 513,
    "error": null
   },
   {
@@ -70,7 +70,7 @@
    "ats": "workable",
    "slug": "ajaib",
    "ok": true,
-   "postings": 98,
+   "postings": 96,
    "error": null
   },
   {
@@ -86,7 +86,7 @@
    "ats": "amazon",
    "slug": "amazon",
    "ok": true,
-   "postings": 110,
+   "postings": 97,
    "error": null
   },
   {
@@ -94,7 +94,7 @@
    "ats": "remoteboard",
    "slug": "arbeitnow",
    "ok": true,
-   "postings": 130,
+   "postings": 139,
    "error": null
   },
   {
@@ -118,7 +118,7 @@
    "ats": "greenhouse",
    "slug": "binance",
    "ok": true,
-   "postings": 231,
+   "postings": 224,
    "error": null
   },
   {
@@ -142,7 +142,7 @@
    "ats": "greenhouse",
    "slug": "block",
    "ok": true,
-   "postings": 181,
+   "postings": 180,
    "error": null
   },
   {
@@ -166,7 +166,7 @@
    "ats": "smartrecruiters",
    "slug": "canva",
    "ok": true,
-   "postings": 33,
+   "postings": 35,
    "error": null
   },
   {
@@ -190,7 +190,7 @@
    "ats": "greenhouse",
    "slug": "datadog",
    "ok": true,
-   "postings": 386,
+   "postings": 387,
    "error": null
   },
   {
@@ -230,7 +230,7 @@
    "ats": "smartrecruiters",
    "slug": "grab",
    "ok": true,
-   "postings": 435,
+   "postings": 431,
    "error": null
   },
   {
@@ -342,16 +342,16 @@
    "ats": "greenhouse",
    "slug": "mongodb",
    "ok": true,
-   "postings": 433,
+   "postings": 428,
    "error": null
   },
   {
    "company": "Motorola Solutions",
    "ats": "workday",
    "slug": "motorolasolutions|wd5|Careers",
-   "ok": false,
-   "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/Careers/jobs) (https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/Careers/jobs)"
+   "ok": true,
+   "postings": 1,
+   "error": null
   },
   {
    "company": "Ninja Van",
@@ -366,7 +366,7 @@
    "ats": "lever",
    "slug": "nium",
    "ok": true,
-   "postings": 38,
+   "postings": 39,
    "error": null
   },
   {
@@ -374,16 +374,16 @@
    "ats": "greenhouse",
    "slug": "okx",
    "ok": true,
-   "postings": 401,
+   "postings": 402,
    "error": null
   },
   {
    "company": "P&G",
    "ats": "workday",
    "slug": "pg|wd5|1000",
-   "ok": true,
-   "postings": 4,
-   "error": null
+   "ok": false,
+   "postings": 0,
+   "error": "failed after 3 tries: HTTP 429 (https://pg.wd5.myworkdayjobs.com/wday/cxs/pg/1000/jobs) (https://pg.wd5.myworkdayjobs.com/wday/cxs/pg/1000/jobs)"
   },
   {
    "company": "Pahamify",
@@ -454,7 +454,7 @@
    "ats": "remoteboard",
    "slug": "remoteok",
    "ok": true,
-   "postings": 5,
+   "postings": 6,
    "error": null
   },
   {
@@ -494,7 +494,7 @@
    "ats": "smartrecruiters",
    "slug": "seek",
    "ok": true,
-   "postings": 37,
+   "postings": 35,
    "error": null
   },
   {
@@ -502,7 +502,7 @@
    "ats": "ashby",
    "slug": "sophos",
    "ok": true,
-   "postings": 89,
+   "postings": 92,
    "error": null
   },
   {
@@ -518,7 +518,7 @@
    "ats": "greenhouse",
    "slug": "stripe",
    "ok": true,
-   "postings": 760,
+   "postings": 758,
    "error": null
   },
   {
@@ -558,7 +558,7 @@
    "ats": "ashby",
    "slug": "xero",
    "ok": true,
-   "postings": 99,
+   "postings": 103,
    "error": null
   }
  ],
@@ -623,13 +623,13 @@
    "url": "https://remoteOK.com/remote-jobs/remote-dex-nexthink-support-engineer-anovia-1138425",
    "source": "remoteok",
    "posted_at": "2026-12-01T23:20:59+00:00",
-   "text": "Anovia (formerly Innovatia Technical Services) is an industry-leading technology outsourcing support provider with expertise in the telecommunications industry. Operating for over 20 years, we specialize in workflow and knowledge processes, as well as technical support, helpdesk and multilingual support services. With over 200 professional experts across the globe, we service some of the worldâs most successful Fortune 500 and Fortune 1000 companies.\n About the role: \n The DEX Support Engineer is responsible for monitoring, analyzing, and improving the digital employee experience using the Nexthink platform. This role proactively identifies endpoint, application, network, and user experience issues, develops automations and remediation workflows, and drives continuous service improvement to reduce incidents and improve employee productivity.\n Key Responsibilities \n Digital Experience Monitoring \n Monitor endpoint health, device performance, application stability, and user experience metrics using Nexthink.\n Analyze DEX scores and identify trends impacting employee productivity.\n Track performance indicators such as boot times, login duration, crashes, freezes, Wi-Fi quality, and application performance.\n Proactive Incident Management \n Detect emerging issues before users report them.\n Perform root cause analysis on recurring endpoint and application problems.\n Develop corrective action plans to reduce recurring incidents and service desk volume.\n Automation & Self-Healing \n Design and maintain Nexthink workflows, remote actions, and automated remediation processes.\n Implement self-healing solutions for common endpoint issues such as: VPN connectivity problems\n Application crashes\n Device performance degradation\n Disk space issues\n Windows patch failures\n Intune/SCCM compliance issues\n User Experience Improvement \n Conduct sentiment analysis and gather employee feedback through Nexthink campaigns.\n Partner with service owners to improve employee experience and productivity.\n Recommend improvements based on analytics and operational data.\n Benefits at Anovia: \n Comprehensive Health Insurance policy\n Employee Wellness Program with focus on mental health\n Robust reward and recognition programs\n Company incentive programs offered\n Attractive leave policy: Holiday Leave, Maternity Leave, Paternity Leave, Birthday leave, Bereavement Leave and Paid Leave for personal time off\n Ample growth and learning opportunities\n Remote work opportunities\n Focus on work/life balance\n Immigration Program supporting immigration to Canada for eligible employees\n We thank all candidates for their interest, however, only those selected for an interview will be contacted.\n Anovia is an equal opportunity employer and may use Artificial Intelligence tools to assist in reviewing and processing candidate applications. \nPlease mention the word **PROSPER** and tag RMy40Mi4xNTcuMTM0 when applying to show you read the job post completely (#RMy40Mi4xNTcuMTM0). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "text": "Anovia (formerly Innovatia Technical Services) is an industry-leading technology outsourcing support provider with expertise in the telecommunications industry. Operating for over 20 years, we specialize in workflow and knowledge processes, as well as technical support, helpdesk and multilingual support services. With over 200 professional experts across the globe, we service some of the worldâs most successful Fortune 500 and Fortune 1000 companies.\n About the role: \n The DEX Support Engineer is responsible for monitoring, analyzing, and improving the digital employee experience using the Nexthink platform. This role proactively identifies endpoint, application, network, and user experience issues, develops automations and remediation workflows, and drives continuous service improvement to reduce incidents and improve employee productivity.\n Key Responsibilities \n Digital Experience Monitoring \n Monitor endpoint health, device performance, application stability, and user experience metrics using Nexthink.\n Analyze DEX scores and identify trends impacting employee productivity.\n Track performance indicators such as boot times, login duration, crashes, freezes, Wi-Fi quality, and application performance.\n Proactive Incident Management \n Detect emerging issues before users report them.\n Perform root cause analysis on recurring endpoint and application problems.\n Develop corrective action plans to reduce recurring incidents and service desk volume.\n Automation & Self-Healing \n Design and maintain Nexthink workflows, remote actions, and automated remediation processes.\n Implement self-healing solutions for common endpoint issues such as: VPN connectivity problems\n Application crashes\n Device performance degradation\n Disk space issues\n Windows patch failures\n Intune/SCCM compliance issues\n User Experience Improvement \n Conduct sentiment analysis and gather employee feedback through Nexthink campaigns.\n Partner with service owners to improve employee experience and productivity.\n Recommend improvements based on analytics and operational data.\n Benefits at Anovia: \n Comprehensive Health Insurance policy\n Employee Wellness Program with focus on mental health\n Robust reward and recognition programs\n Company incentive programs offered\n Attractive leave policy: Holiday Leave, Maternity Leave, Paternity Leave, Birthday leave, Bereavement Leave and Paid Leave for personal time off\n Ample growth and learning opportunities\n Remote work opportunities\n Focus on work/life balance\n Immigration Program supporting immigration to Canada for eligible employees\n We thank all candidates for their interest, however, only those selected for an interview will be contacted.\n Anovia is an equal opportunity employer and may use Artificial Intelligence tools to assist in reviewing and processing candidate applications. \nPlease mention the word **PROSPER** and tag RMTM1LjExOS4yMy45OA== when applying to show you read the job post completely (#RMTM1LjExOS4yMy45OA==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "origin": "RemoteOK",
    "where": "remote",
    "work_mode": "remote",
    "role_type": "entry",
    "first_seen": "2026-12-03T21:34:59+00:00",
-   "is_new": true,
+   "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -674,13 +674,13 @@
    "url": "https://remoteOK.com/remote-jobs/remote-cyber-support-analyst-spirit-omega-inc-1138429",
    "source": "remoteok",
    "posted_at": "2026-12-02T00:00:33+00:00",
-   "text": "Job Location: Remote (100% Virtual Home Office from Toronto, Ottawa, Halifax or Calgary)\n Pay Rate: $35.00/hr - $42.00/hr\n Contract Length: 6 months contract with a possibility of extension\n Â *****Must apply directly on our website for this role at: www.spiritomega.com\n Responsibilities\n Â \n The first bullet point is intended to provide some context on what DTTL Secure Design is responsible for:\n This role will provide general operational and project support to the DTTL Secure Design team, who operates the Secure System Development Life Cycle (SSDLC). The SSDLC helps identify cybersecurity requirements and risks during solution design, advise on appropriate controls and security exceptions, and coordinate with relevant third-party and vendor risk teams where required.\n This point is what you will be responsible for:\n This role will support the day-to-day delivery and progression of SSDLC reviews, including coordinating review requests, gathering and reviewing supporting information, and following up with stakeholders to help activities progress to completion. This role will also support the preparation of reports, presentations, meeting materials, and coordinate meetings and working sessions, including capturing and tracking actions. The individual will work with business, technology and cybersecurity stakeholders as required, as well as support any other operational activities based on team priorities.\n Â \n Good communication and stakeholder management skills\n Experience tracking activities, maintaining records and following up actions\n Previous experience working within cybersecurity, technology, IT, risk or governance\n General awareness of cybersecurity or technology risk\n Â \n Spirit Omega is committed to a diverse and inclusive workplace. We welcome applications from anyone, including members of Indigenous peoples, Women, visible minorities, persons with disabilities, persons of minority sexual orientations and gender identities, and others with the skills and knowledge to productively engage with diverse communities.\n Â \n Thank you for applying. We appreciate your interest; however, only qualified candidates will be contacted regarding the next steps in the hiring process.\nÂ Looking for more opportunities? Check out our website atÂ Spirit Omega Job Board\n #INDSPO\nPlease mention the word **REFRESHED** and tag RMy40Mi4xNTcuMTM0 when applying to show you read the job post completely (#RMy40Mi4xNTcuMTM0). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "text": "Job Location: Remote (100% Virtual Home Office from Toronto, Ottawa, Halifax or Calgary)\n Pay Rate: $35.00/hr - $42.00/hr\n Contract Length: 6 months contract with a possibility of extension\n Â *****Must apply directly on our website for this role at: www.spiritomega.com\n Responsibilities\n Â \n The first bullet point is intended to provide some context on what DTTL Secure Design is responsible for:\n This role will provide general operational and project support to the DTTL Secure Design team, who operates the Secure System Development Life Cycle (SSDLC). The SSDLC helps identify cybersecurity requirements and risks during solution design, advise on appropriate controls and security exceptions, and coordinate with relevant third-party and vendor risk teams where required.\n This point is what you will be responsible for:\n This role will support the day-to-day delivery and progression of SSDLC reviews, including coordinating review requests, gathering and reviewing supporting information, and following up with stakeholders to help activities progress to completion. This role will also support the preparation of reports, presentations, meeting materials, and coordinate meetings and working sessions, including capturing and tracking actions. The individual will work with business, technology and cybersecurity stakeholders as required, as well as support any other operational activities based on team priorities.\n Â \n Good communication and stakeholder management skills\n Experience tracking activities, maintaining records and following up actions\n Previous experience working within cybersecurity, technology, IT, risk or governance\n General awareness of cybersecurity or technology risk\n Â \n Spirit Omega is committed to a diverse and inclusive workplace. We welcome applications from anyone, including members of Indigenous peoples, Women, visible minorities, persons with disabilities, persons of minority sexual orientations and gender identities, and others with the skills and knowledge to productively engage with diverse communities.\n Â \n Thank you for applying. We appreciate your interest; however, only qualified candidates will be contacted regarding the next steps in the hiring process.\nÂ Looking for more opportunities? Check out our website atÂ Spirit Omega Job Board\n #INDSPO\nPlease mention the word **REFRESHED** and tag RMTM1LjExOS4yMy45OA== when applying to show you read the job post completely (#RMTM1LjExOS4yMy45OA==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "origin": "RemoteOK",
    "where": "remote",
    "work_mode": "remote",
    "role_type": "entry",
    "first_seen": "2026-12-03T21:34:59+00:00",
-   "is_new": true,
+   "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -709,7 +709,7 @@
    "work_mode": "remote",
    "role_type": "entry",
    "first_seen": "2026-12-03T21:34:59+00:00",
-   "is_new": true,
+   "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -747,6 +747,31 @@
    "score": 54
   },
   {
+   "id": "workday:motorolasolutions:R68934",
+   "title": "Graduate Engineer",
+   "company": "Motorola Solutions",
+   "location": "Melbourne, Australia",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Melbourne-Australia/Graduate-Engineer_R68934",
+   "source": "workday",
+   "posted_at": "2026-11-03T11:04:47+00:00",
+   "text": "",
+   "origin": "Motorola Solutions",
+   "where": "melbourne",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "tech",
+   "timing": "unknown",
+   "flags": [],
+   "score": 49
+  },
+  {
    "id": "workable:ajaib:F9B5CD37E4",
    "title": "Product Manager Internship",
    "company": "Ajaib",
@@ -764,7 +789,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 34 days ago"
+    "Posted 35 days ago"
    ],
    "category": "tech",
    "timing": "good",
@@ -789,7 +814,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 295 days ago"
+    "Posted 296 days ago"
    ],
    "category": "cyber",
    "timing": "unknown",
@@ -816,7 +841,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 44 days ago"
+    "Posted 45 days ago"
    ],
    "category": "tech",
    "timing": "good",
@@ -1041,108 +1066,6 @@
    "score": 25
   },
   {
-   "id": "smartrecruiters:grab:744000162427979",
-   "title": "Supply Chain In-Stock Associate",
-   "company": "Grab",
-   "location": "Jakarta, Indonesia",
-   "url": "https://jobs.smartrecruiters.com/Grab/744000162427979-supply-chain-in-stock-associate",
-   "source": "smartrecruiters",
-   "posted_at": "2026-11-19T02:24:03+00:00",
-   "text": "Job Description\nYou will support day-to-day in-stock execution for fresh products, including produce, meat, and dairy. Your work will help fulfillment teams maintain accurate stock, respond quickly to shortages, and manage products with short shelf lives. You will report to the Supply Chain Manager and work within established replenishment and inventory procedures, escalating exceptions to the right partners.\n This role is suited to someone who enjoys hands-on operations, accurate follow-through, and solving practical inventory issues. You will build experience across replenishment, stock control, and fulfillment operations.\n Review daily stock and availability trackers for fresh products across fulfillment locations, flag stock-outs, low stock, and data gaps, and keep follow-up actions current.\n Support replenishment execution using agreed forecasts and reorder guidelines, including preparing routine order inputs and following up on purchase order confirmations and receipts.\n Track supplier fill rates, delivery delays, and short or incorrect deliveries, maintain an issue log, and escalate urgent or recurring gaps to the Supply Chain Manager.\n Complete routine stock checks and cycle counts, compare physical inventory with system records, document discrepancies, and follow through with the authorized teams on corrections.\n Check product age, expiry dates, and handling records; follow first-expiry, first-out and cold-chain procedures, and flag quality or shelf-life concerns promptly.\n Coordinate approved actions for near-expiry or excess stock with category and fulfillment teams, following existing promotion, transfer, and disposition procedures.\n Maintain routine KPI reports on availability, inventory days, ageing, supplier fill rate, and waste. Use approved AI and productivity tools to summarize data or draft routine updates, and verify all outputs before use.\nQualifications\nA diploma or bachelor's degree in supply chain, logistics, operations, business, or a related field, or equivalent practical experience, plus 1 to 3 years in inventory, replenishment, or supply chain operations.\n Practical understanding of stock replenishment, inventory accuracy, receiving, and expiry or ageing control.\n Working proficiency in Excel or Google Sheets, including formulas, lookups, and pivot tables, to maintain trackers and reconcile inventory data.\n Ability to read operational metrics, keep accurate records, prioritize exceptions, and follow issues through to resolution.\n Fluency in Bahasa Indonesia and working proficiency in English for coordination with local and regional teams.\n Experience engaging with AI tools and emerging technologies to enhance productivity, improve workflows, and contribute new ideas, with care to verify outputs before acting.\n Experience in fresh grocery, FMCG, e-commerce, or quick-commerce operations.\n Exposure to an inventory, enterprise resource planning, or warehouse management system.\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For at Grab \n We are committed to building an inclusive and equitable workplace that enables diverse Grabbers to grow and perform at their best. As an equal opportunity employer, we consider all candidates fairly and equally regardless of nationality, ethnicity, religion, age, gender identity, sexual orientation",
-   "origin": "Grab",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [],
-   "score": 24
-  },
-  {
-   "id": "workable:ajaib:4C891418D5",
-   "title": "Community Partnership Intern",
-   "company": "Ajaib",
-   "location": "Jakarta, Indonesia",
-   "url": "https://apply.workable.com/j/4C891418D5",
-   "source": "workable",
-   "posted_at": "2026-11-19T00:00:00+00:00",
-   "text": "Founded to transform retail finance, Ajaib Group is an Indonesian fintech unicorn breaking barriers to financial access. Having recently secured a $270M Series C—the single largest funding round in Southeast Asia over the past four years—we are backed by premier global investors including Y Combinator, Ribbit Capital, SoftBank, and SBI Holdings.  \n To build world-class products, we assemble world-class talent. Supported by our fully remote work arrangement, our team spans Eastern Europe, the Middle East, India, and Southeast Asia, allowing you to work with brilliant engineers and builders from around the globe from wherever you are. We operate with an impact-driven purpose where everyone is the owner of our customers' satisfaction. Driven by a growth mindset and a fierce will to win, we refuse to settle and constantly push engineering boundaries.\n We are looking for a proactive and detail-oriented Community Partnership Intern to support our team in managing community partner relationships, monitoring performance, and coordinating various community activities. In this role, you will gain hands-on experience in partnership operations, performance reporting, and community engagement while supporting the execution of content campaigns, live trading sessions, webinars, and other activations.\n Requirements \n Currently pursuing or recently graduated with a degree in Business, Marketing, Communications, or a related field.\n Able to use in Microsoft Excel or Google Sheets for data tracking, reporting, and maintaining trackers.\n Interested in financial markets, trading, investment, and community engagement.\n Detail-oriented and organized, with the ability to manage partnership documents and administrative tasks accurately.\n Good communication and coordination skills to work with community partners and internal teams.\n Proactive, eager to learn, and willing to support recurring operational tasks and community activities.\n Key Responsibilities \n Compile and maintain regular reports on community business performance, including key metrics and trends.\n Track and recap content and live trading performance across community partners.\n Coordinate and communicate content and live trading briefs to community partners.\n Maintain and organize partnership documents, agreements, trackers, and other administrative records.\n Distribute relevant market updates and campaign information to community groups.\n Support the preparation and execution of webinars, live trading sessions, offline events, and other community activations.\n Support coordination with relevant internal teams for community-related operational needs.\n Assist with other recurring operational and administrative tasks required to support the Community Partnership team.\n Benefits \n Join us as we make magic happen to increase Indonesia’s financial inclusion!",
-   "origin": "Ajaib",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T14:04:15+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [
-    "Mentions final-year students or graduates; check eligibility"
-   ],
-   "score": 24
-  },
-  {
-   "id": "workday:pg:R000160622",
-   "title": "PRIMA Internship Program",
-   "company": "P&G",
-   "location": "JAKARTA PLANT",
-   "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-PLANT/PRIMA-Internship-Program_R000160622",
-   "source": "workday",
-   "posted_at": "2026-11-19T21:35:30+00:00",
-   "text": "",
-   "origin": "P&G",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T14:04:15+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [],
-   "score": 24
-  },
-  {
-   "id": "workday:pg:R000162972",
-   "title": "PEAKathon 2026 – Business Case Competition & Management Internship Pathway",
-   "company": "P&G",
-   "location": "JAKARTA GENERAL OFFICE",
-   "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-GENERAL-OFFICE/PEAKathon-2026---Business-Case-Competition---Management-Internship-Pathway_R000162972",
-   "source": "workday",
-   "posted_at": "2026-11-18T21:35:39+00:00",
-   "text": "",
-   "origin": "P&G",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T14:04:15+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [],
-   "score": 24
-  },
-  {
    "id": "successfactors:careers.ey.com:1442246633",
    "title": "CBS - Finance - Account Receivable (AR) Associate",
    "company": "EY",
@@ -1335,7 +1258,7 @@
    "work_mode": "onsite",
    "role_type": "entry",
    "first_seen": "2026-12-03T21:34:59+00:00",
-   "is_new": true,
+   "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -1349,19 +1272,44 @@
    "score": 19
   },
   {
-   "id": "smartrecruiters:grab:744000164275050",
-   "title": "Strategic & Planning Digital & Sustainability, Associate",
+   "id": "smartrecruiters:grab:744000162427979",
+   "title": "Supply Chain In-Stock Associate",
    "company": "Grab",
    "location": "Jakarta, Indonesia",
-   "url": "https://jobs.smartrecruiters.com/Grab/744000164275050-strategic-planning-digital-sustainability-associate",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000162427979-supply-chain-in-stock-associate",
    "source": "smartrecruiters",
-   "posted_at": "2026-11-30T11:21:19+00:00",
-   "text": "Job Description\nGet to Know the Team \n Digital & Sustainability Team is one of Grab's verticals that handle GrabKios, Partner Attributes, and ESG.\n Get to Know the Role \n As a Strategy & Planning Associate, you will support GrabKios planning and performance management while coordinating project plans, timelines, and cross-functional workstreams. You will help prepare budgets and forecasts, analyze business and partner trends, track strategic initiatives, and contribute to special projects across Digital & Sustainability, from research and planning through execution. The ideal candidate is analytical and data-driven, organized in managing projects, and effective at working with stakeholders to turn insights and plans into action. You will report to the Strategy & Planning Manager, Digital & Sustainability.\n The Critical Tasks You Will Perform \n Support GrabKios budgeting, forecasting, and performance reporting by consolidating inputs, analyzing variances, and surfacing key takeaways.\n Analyze customer, partner, and market trends to identify insights and potential growth opportunities.\n Track progress against strategic plans, business levers, and project milestones; highlight risks and follow up on agreed actions.\n Coordinate with cross-functional stakeholders to clarify goals, align deliverables, and support process improvements.\n Contribute to special projects across Digital & Sustainability through research, analysis, and coordination.\nQualifications\nWhat Essential Skills You Will Need \n A bachelor's degree in Business, Economics, Engineering, Data Analytics, or a related field.\n At least 3+ years of experience in strategy, business operations, financial planning, consulting, project management, or a related area.\n Experience supporting budgeting, forecasting, or P&L analysis.\n Strong analytical skills and proficiency in Excel or Google Sheets; experience with SQL or Power BI is an advantage.\n Experience using AI tools to improve productivity, workflows, or analysis.\n Ability to organize work across stakeholders and communicate findings clearly.\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For at Grab \n We are committed to building an inclusive and equitable workplace that enables diverse Grabbers to grow and perform at their best. As an equal opportunity employer, we consider all candidates fairly and equally regardless of nationality, ethnicity, religion, age, gender identity, sexual orientation, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
+   "posted_at": "2026-11-19T02:24:03+00:00",
+   "text": "Job Description\nYou will support day-to-day in-stock execution for fresh products, including produce, meat, and dairy. Your work will help fulfillment teams maintain accurate stock, respond quickly to shortages, and manage products with short shelf lives. You will report to the Supply Chain Manager and work within established replenishment and inventory procedures, escalating exceptions to the right partners.\n This role is suited to someone who enjoys hands-on operations, accurate follow-through, and solving practical inventory issues. You will build experience across replenishment, stock control, and fulfillment operations.\n Review daily stock and availability trackers for fresh products across fulfillment locations, flag stock-outs, low stock, and data gaps, and keep follow-up actions current.\n Support replenishment execution using agreed forecasts and reorder guidelines, including preparing routine order inputs and following up on purchase order confirmations and receipts.\n Track supplier fill rates, delivery delays, and short or incorrect deliveries, maintain an issue log, and escalate urgent or recurring gaps to the Supply Chain Manager.\n Complete routine stock checks and cycle counts, compare physical inventory with system records, document discrepancies, and follow through with the authorized teams on corrections.\n Check product age, expiry dates, and handling records; follow first-expiry, first-out and cold-chain procedures, and flag quality or shelf-life concerns promptly.\n Coordinate approved actions for near-expiry or excess stock with category and fulfillment teams, following existing promotion, transfer, and disposition procedures.\n Maintain routine KPI reports on availability, inventory days, ageing, supplier fill rate, and waste. Use approved AI and productivity tools to summarize data or draft routine updates, and verify all outputs before use.\nQualifications\nA diploma or bachelor's degree in supply chain, logistics, operations, business, or a related field, or equivalent practical experience, plus 1 to 3 years in inventory, replenishment, or supply chain operations.\n Practical understanding of stock replenishment, inventory accuracy, receiving, and expiry or ageing control.\n Working proficiency in Excel or Google Sheets, including formulas, lookups, and pivot tables, to maintain trackers and reconcile inventory data.\n Ability to read operational metrics, keep accurate records, prioritize exceptions, and follow issues through to resolution.\n Fluency in Bahasa Indonesia and working proficiency in English for coordination with local and regional teams.\n Experience engaging with AI tools and emerging technologies to enhance productivity, improve workflows, and contribute new ideas, with care to verify outputs before acting.\n Experience in fresh grocery, FMCG, e-commerce, or quick-commerce operations.\n Exposure to an inventory, enterprise resource planning, or warehouse management system.\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For at Grab \n We are committed to building an inclusive and equitable workplace that enables diverse Grabbers to grow and perform at their best. As an equal opportunity employer, we consider all candidates fairly and equally regardless of nationality, ethnicity, religion, age, gender identity, sexual orientation",
    "origin": "Grab",
    "where": "jakarta",
    "work_mode": "onsite",
    "role_type": "entry",
-   "first_seen": "2026-12-01T10:57:34+00:00",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 19
+  },
+  {
+   "id": "workable:ajaib:4C891418D5",
+   "title": "Community Partnership Intern",
+   "company": "Ajaib",
+   "location": "Jakarta, Indonesia",
+   "url": "https://apply.workable.com/j/4C891418D5",
+   "source": "workable",
+   "posted_at": "2026-11-19T00:00:00+00:00",
+   "text": "Founded to transform retail finance, Ajaib Group is an Indonesian fintech unicorn breaking barriers to financial access. Having recently secured a $270M Series C—the single largest funding round in Southeast Asia over the past four years—we are backed by premier global investors including Y Combinator, Ribbit Capital, SoftBank, and SBI Holdings.  \n To build world-class products, we assemble world-class talent. Supported by our fully remote work arrangement, our team spans Eastern Europe, the Middle East, India, and Southeast Asia, allowing you to work with brilliant engineers and builders from around the globe from wherever you are. We operate with an impact-driven purpose where everyone is the owner of our customers' satisfaction. Driven by a growth mindset and a fierce will to win, we refuse to settle and constantly push engineering boundaries.\n We are looking for a proactive and detail-oriented Community Partnership Intern to support our team in managing community partner relationships, monitoring performance, and coordinating various community activities. In this role, you will gain hands-on experience in partnership operations, performance reporting, and community engagement while supporting the execution of content campaigns, live trading sessions, webinars, and other activations.\n Requirements \n Currently pursuing or recently graduated with a degree in Business, Marketing, Communications, or a related field.\n Able to use in Microsoft Excel or Google Sheets for data tracking, reporting, and maintaining trackers.\n Interested in financial markets, trading, investment, and community engagement.\n Detail-oriented and organized, with the ability to manage partnership documents and administrative tasks accurately.\n Good communication and coordination skills to work with community partners and internal teams.\n Proactive, eager to learn, and willing to support recurring operational tasks and community activities.\n Key Responsibilities \n Compile and maintain regular reports on community business performance, including key metrics and trends.\n Track and recap content and live trading performance across community partners.\n Coordinate and communicate content and live trading briefs to community partners.\n Maintain and organize partnership documents, agreements, trackers, and other administrative records.\n Distribute relevant market updates and campaign information to community groups.\n Support the preparation and execution of webinars, live trading sessions, offline events, and other community activations.\n Support coordination with relevant internal teams for community-related operational needs.\n Assist with other recurring operational and administrative tasks required to support the Community Partnership team.\n Benefits \n Join us as we make magic happen to increase Indonesia’s financial inclusion!",
+   "origin": "Ajaib",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-11-23T14:04:15+00:00",
    "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
@@ -1371,83 +1319,8 @@
    "category": "other",
    "timing": "unknown",
    "flags": [
-    "Asks for 3+ years of experience"
+    "Mentions final-year students or graduates; check eligibility"
    ],
-   "score": 19
-  },
-  {
-   "id": "smartrecruiters:BoschGroup:744000161985250",
-   "title": "Finance, Accounting & Tax Intern",
-   "company": "Bosch",
-   "location": "South Jakarta, DKI Jakarta, Indonesia, Hybrid",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161985250-finance-accounting-tax-intern",
-   "source": "smartrecruiters",
-   "posted_at": "2026-11-17T02:21:10+00:00",
-   "text": "Job Description\nCheck submission status, advances, payment requisitions, and travel requests in PowerApps\n Check and verify documents in SmartFix\n Post all invoices and tax invoices to SAP\n Follow up on INAP SIIM\n Assist with IDS payments/Swift payment\n Reconcile FEBAN (Bank Statements)\n Prepare monthly listings of sales tax invoices for Trading Goods (TG) and Customer Services (CS)\n Daily check price settings\n Handling transaction invoices for BSH Hausgeräte GmbH and Robert Bosch GmbH\nQualifications\nStrong knowledge and hands-on experience in SAP\n Able to support and assist team members effectively\n Available to work five days per week\n Detail-oriented with strong accuracy\n Fast learner and highly reliable\n Proficient in Microsoft Excel (formulas, VLOOKUP/XLOOKUP, Pivot Tables, SUMIF)\n Ability to handle data entry accurately\n Eager to learn and highly inquisitive\nAdditional Information\nFull-time paid internship.\n Will not graduate during the internship program.\n Open for COLLEGE STUDENTS ONLY.\n HR Contact Person: Aqila Shekina Putri",
-   "origin": "Bosch",
-   "where": "jakarta",
-   "work_mode": "hybrid",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T14:04:15+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [],
-   "score": 19
-  },
-  {
-   "id": "workday:pg:R000162235",
-   "title": "P&G Indonesia Management Internship - SALES",
-   "company": "P&G",
-   "location": "JAKARTA GENERAL OFFICE",
-   "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-GENERAL-OFFICE/P-G-Indonesia-Management-Internship---SALES_R000162235",
-   "source": "workday",
-   "posted_at": "2026-11-04T21:35:12+00:00",
-   "text": "",
-   "origin": "P&G",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T14:04:15+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [],
-   "score": 19
-  },
-  {
-   "id": "workday:pg:R000162231",
-   "title": "P&G Indonesia Management Internship - PRODUCT SUPPLY",
-   "company": "P&G",
-   "location": "JAKARTA PLANT",
-   "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-PLANT/P-G-Indonesia-Management-Internship---PRODUCT-SUPPLY_R000162231",
-   "source": "workday",
-   "posted_at": "2026-11-04T21:35:21+00:00",
-   "text": "",
-   "origin": "P&G",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T14:04:15+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [],
    "score": 19
   },
   {
@@ -1630,7 +1503,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 45 days ago"
+    "Posted 46 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1655,7 +1528,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 52 days ago"
+    "Posted 53 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1689,33 +1562,6 @@
    "flags": [
     "Asks for 6 months; he's free about 3",
     "Mentions final-year students or graduates; check eligibility"
-   ],
-   "score": 5
-  },
-  {
-   "id": "smartrecruiters:BoschGroup:744000162475699",
-   "title": "Sales and Business Development Intern",
-   "company": "Bosch",
-   "location": "South Jakarta, DKI Jakarta, Indonesia, Hybrid",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162475699-sales-and-business-development-intern",
-   "source": "smartrecruiters",
-   "posted_at": "2026-11-19T09:54:12+00:00",
-   "text": "Job Description\n1. Order & Delivery Monitoring\n Monitor dealer order and delivery status.\n Act as the contact point for promoters and dealer staff regarding order status.\n Coordinate with internal teams to ensure timely delivery.\n 2. Daily Free Stock Report\n Prepare and update the free stock list report.\n 3. Brand Store Event Support\n Checklist all preparation and attendees of routine brand store events to ensure the event run smoothly.\n Willing to support or be on-site during Saturday events when needed.\n 4. Employee Purchase Handling\n Assist in managing the employee purchase (EP) process—from request and approval to follow-ups.\n Ensure proper documentation and coordination with all related party\n 5. Update Sell Out and PO Tracker & Administration Support\n Update sell out data in the sell-out tracker regularly\n Update and maintain the PO Tracker regularly.\n Support in other related sales administration topic.\nQualifications\nActive university student from Business, Management, Marketing, Supply Chain, or related fields.\n Comfortable working with numbers and administrative tasks.\n Organized, responsible, and willing to learn.\n Able to work with multiple stakeholders.\n Willing to support weekend events when required.\n Good communication and coordination skills.\n Strong attention to detail and accuracy.\n Basic data management skills (Excel/Google Sheets).\n Able to multitask and manage timelines.\n Proactive, willing to follow up, and problem-solving oriented.\nAdditional Information\nFor Desember 2026 - June 2027 period\n Open for COLLEGE STUDENTS ONLY (will not graduate during the internship program)\n Contact Person: Aqila Shekina Putri",
-   "origin": "Bosch",
-   "where": "jakarta",
-   "work_mode": "hybrid",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T14:04:15+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "long",
-   "flags": [
-    "Asks for 7 months; he's free about 3"
    ],
    "score": 5
   },
@@ -1792,7 +1638,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 62 days ago"
+    "Posted 63 days ago"
    ],
    "category": "other",
    "timing": "good",
@@ -1819,7 +1665,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 37 days ago"
+    "Posted 38 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1930,7 +1776,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 35 days ago"
+    "Posted 36 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1957,7 +1803,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 42 days ago"
+    "Posted 43 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -2011,7 +1857,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 2054 days ago"
+    "Posted 2055 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -2038,12 +1884,39 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 35 days ago"
+    "Posted 36 days ago"
    ],
    "category": "other",
    "timing": "unknown",
    "flags": [
     "Asks for 2+ years of experience"
+   ],
+   "score": 0
+  },
+  {
+   "id": "smartrecruiters:BoschGroup:744000162475699",
+   "title": "Sales and Business Development Intern",
+   "company": "Bosch",
+   "location": "South Jakarta, DKI Jakarta, Indonesia, Hybrid",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162475699-sales-and-business-development-intern",
+   "source": "smartrecruiters",
+   "posted_at": "2026-11-19T09:54:12+00:00",
+   "text": "Job Description\n1. Order & Delivery Monitoring\n Monitor dealer order and delivery status.\n Act as the contact point for promoters and dealer staff regarding order status.\n Coordinate with internal teams to ensure timely delivery.\n 2. Daily Free Stock Report\n Prepare and update the free stock list report.\n 3. Brand Store Event Support\n Checklist all preparation and attendees of routine brand store events to ensure the event run smoothly.\n Willing to support or be on-site during Saturday events when needed.\n 4. Employee Purchase Handling\n Assist in managing the employee purchase (EP) process—from request and approval to follow-ups.\n Ensure proper documentation and coordination with all related party\n 5. Update Sell Out and PO Tracker & Administration Support\n Update sell out data in the sell-out tracker regularly\n Update and maintain the PO Tracker regularly.\n Support in other related sales administration topic.\nQualifications\nActive university student from Business, Management, Marketing, Supply Chain, or related fields.\n Comfortable working with numbers and administrative tasks.\n Organized, responsible, and willing to learn.\n Able to work with multiple stakeholders.\n Willing to support weekend events when required.\n Good communication and coordination skills.\n Strong attention to detail and accuracy.\n Basic data management skills (Excel/Google Sheets).\n Able to multitask and manage timelines.\n Proactive, willing to follow up, and problem-solving oriented.\nAdditional Information\nFor Desember 2026 - June 2027 period\n Open for COLLEGE STUDENTS ONLY (will not graduate during the internship program)\n Contact Person: Aqila Shekina Putri",
+   "origin": "Bosch",
+   "where": "jakarta",
+   "work_mode": "hybrid",
+   "role_type": "internship",
+   "first_seen": "2026-11-23T14:04:15+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "long",
+   "flags": [
+    "Asks for 7 months; he's free about 3"
    ],
    "score": 0
   },
@@ -2065,7 +1938,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 31 days ago"
+    "Posted 32 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -2092,7 +1965,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 416 days ago"
+    "Posted 417 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -2119,7 +1992,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 43 days ago"
+    "Posted 44 days ago"
    ],
    "category": "other",
    "timing": "long",
@@ -2131,6 +2004,15 @@
   }
  ],
  "closed": [
+  {
+   "ids": [
+    "smartrecruiters:BoschGroup:744000161985250"
+   ],
+   "company": "Bosch",
+   "title": "Finance, Accounting & Tax Intern",
+   "closed_at": "2026-12-04T11:04:12+00:00",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161985250-finance-accounting-tax-intern"
+  },
   {
    "ids": [
     "successfactors:careers.ey.com:1264399001"
@@ -2151,12 +2033,21 @@
   },
   {
    "ids": [
-    "workday:pg:R000162236"
+    "smartrecruiters:grab:744000164275050"
    ],
-   "company": "P&G",
-   "title": "P&G Indonesia Management Internship - BRAND",
-   "closed_at": "2026-12-03T21:34:59+00:00",
-   "url": "https://pg.wd5.myworkdayjobs.com/1000/job/JAKARTA-GENERAL-OFFICE/P-G-Indonesia-Management-Internship---BRAND_R000162236"
+   "company": "Grab",
+   "title": "Strategic & Planning Digital & Sustainability, Associate",
+   "closed_at": "2026-12-04T11:04:12+00:00",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000164275050-strategic-planning-digital-sustainability-associate"
+  },
+  {
+   "ids": [
+    "workday:motorolasolutions:R71232"
+   ],
+   "company": "Motorola Solutions",
+   "title": "Pre-Sales Engineer Intern",
+   "closed_at": "2026-12-04T11:04:12+00:00",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Jakarta-Indonesia/Pre-Sales-Engineer-Intern_R71232"
   },
   {
    "ids": [
