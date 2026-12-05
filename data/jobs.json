@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-04T11:04:12+00:00",
+ "generated_at": "2026-12-05T03:39:39+00:00",
  "counts": {
-  "postings_scanned": 6844,
-  "internships": 54,
+  "postings_scanned": 6843,
+  "internships": 57,
   "cyber": 4,
-  "tech": 10,
-  "jakarta": 43,
-  "melbourne": 7,
+  "tech": 9,
+  "jakarta": 47,
+  "melbourne": 6,
   "remote": 4,
   "by_type": {
-   "internship": 22,
-   "entry": 32,
+   "internship": 26,
+   "entry": 31,
    "student": 0,
    "volunteer": 0
   },
@@ -21,9 +21,9 @@
    "company": "3M",
    "ats": "workday",
    "slug": "3m|wd1|Search",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://3m.wd1.myworkdayjobs.com/wday/cxs/3m/Search/jobs) (https://3m.wd1.myworkdayjobs.com/wday/cxs/3m/Search/jobs)"
+   "error": null
   },
   {
    "company": "99 Group (Rumah123)",
@@ -53,16 +53,16 @@
    "company": "AIA",
    "ats": "workday",
    "slug": "aia|wd3|External",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://aia.wd3.myworkdayjobs.com/wday/cxs/aia/External/jobs) (https://aia.wd3.myworkdayjobs.com/wday/cxs/aia/External/jobs)"
+   "error": null
   },
   {
    "company": "Airwallex",
    "ats": "ashby",
    "slug": "airwallex",
    "ok": true,
-   "postings": 513,
+   "postings": 517,
    "error": null
   },
   {
@@ -86,7 +86,7 @@
    "ats": "amazon",
    "slug": "amazon",
    "ok": true,
-   "postings": 97,
+   "postings": 99,
    "error": null
   },
   {
@@ -94,7 +94,7 @@
    "ats": "remoteboard",
    "slug": "arbeitnow",
    "ok": true,
-   "postings": 139,
+   "postings": 130,
    "error": null
   },
   {
@@ -118,7 +118,7 @@
    "ats": "greenhouse",
    "slug": "binance",
    "ok": true,
-   "postings": 224,
+   "postings": 222,
    "error": null
   },
   {
@@ -142,7 +142,7 @@
    "ats": "greenhouse",
    "slug": "block",
    "ok": true,
-   "postings": 180,
+   "postings": 178,
    "error": null
   },
   {
@@ -182,7 +182,7 @@
    "ats": "greenhouse",
    "slug": "cultureamp",
    "ok": true,
-   "postings": 25,
+   "postings": 22,
    "error": null
   },
   {
@@ -190,7 +190,7 @@
    "ats": "greenhouse",
    "slug": "datadog",
    "ok": true,
-   "postings": 387,
+   "postings": 392,
    "error": null
   },
   {
@@ -333,25 +333,25 @@
    "company": "Mastercard",
    "ats": "workday",
    "slug": "mastercard|wd1|CorporateCareers",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs) (https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs)"
+   "error": null
   },
   {
    "company": "MongoDB",
    "ats": "greenhouse",
    "slug": "mongodb",
    "ok": true,
-   "postings": 428,
+   "postings": 433,
    "error": null
   },
   {
    "company": "Motorola Solutions",
    "ats": "workday",
    "slug": "motorolasolutions|wd5|Careers",
-   "ok": true,
-   "postings": 1,
-   "error": null
+   "ok": false,
+   "postings": 0,
+   "error": "failed after 3 tries: HTTP 429 (https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/Careers/jobs) (https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/Careers/jobs)"
   },
   {
    "company": "Ninja Van",
@@ -381,9 +381,9 @@
    "company": "P&G",
    "ats": "workday",
    "slug": "pg|wd5|1000",
-   "ok": false,
-   "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://pg.wd5.myworkdayjobs.com/wday/cxs/pg/1000/jobs) (https://pg.wd5.myworkdayjobs.com/wday/cxs/pg/1000/jobs)"
+   "ok": true,
+   "postings": 4,
+   "error": null
   },
   {
    "company": "Pahamify",
@@ -413,9 +413,9 @@
    "company": "Pfizer",
    "ats": "workday",
    "slug": "pfizer|wd1|PfizerCareers",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs) (https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs)"
+   "error": null
   },
   {
    "company": "PwC (campus)",
@@ -454,7 +454,7 @@
    "ats": "remoteboard",
    "slug": "remoteok",
    "ok": true,
-   "postings": 6,
+   "postings": 7,
    "error": null
   },
   {
@@ -469,9 +469,9 @@
    "company": "Salesforce",
    "ats": "workday",
    "slug": "salesforce|wd12|External_Career_Site",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs) (https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs)"
   },
   {
    "company": "SAP",
@@ -494,7 +494,7 @@
    "ats": "smartrecruiters",
    "slug": "seek",
    "ok": true,
-   "postings": 35,
+   "postings": 36,
    "error": null
   },
   {
@@ -502,7 +502,7 @@
    "ats": "ashby",
    "slug": "sophos",
    "ok": true,
-   "postings": 92,
+   "postings": 91,
    "error": null
   },
   {
@@ -518,16 +518,16 @@
    "ats": "greenhouse",
    "slug": "stripe",
    "ok": true,
-   "postings": 758,
+   "postings": 750,
    "error": null
   },
   {
    "company": "Unilever",
    "ats": "workday",
    "slug": "unilever|wd3|Unilever_Experienced_Professionals",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs) (https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs)"
+   "error": null
   },
   {
    "company": "Versent",
@@ -541,9 +541,9 @@
    "company": "Visa",
    "ats": "workday",
    "slug": "visa|wd5|Visa",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs) (https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs)"
+   "error": null
   },
   {
    "company": "Xendit",
@@ -558,7 +558,7 @@
    "ats": "ashby",
    "slug": "xero",
    "ok": true,
-   "postings": 103,
+   "postings": 106,
    "error": null
   }
  ],
@@ -623,7 +623,7 @@
    "url": "https://remoteOK.com/remote-jobs/remote-dex-nexthink-support-engineer-anovia-1138425",
    "source": "remoteok",
    "posted_at": "2026-12-01T23:20:59+00:00",
-   "text": "Anovia (formerly Innovatia Technical Services) is an industry-leading technology outsourcing support provider with expertise in the telecommunications industry. Operating for over 20 years, we specialize in workflow and knowledge processes, as well as technical support, helpdesk and multilingual support services. With over 200 professional experts across the globe, we service some of the worldâs most successful Fortune 500 and Fortune 1000 companies.\n About the role: \n The DEX Support Engineer is responsible for monitoring, analyzing, and improving the digital employee experience using the Nexthink platform. This role proactively identifies endpoint, application, network, and user experience issues, develops automations and remediation workflows, and drives continuous service improvement to reduce incidents and improve employee productivity.\n Key Responsibilities \n Digital Experience Monitoring \n Monitor endpoint health, device performance, application stability, and user experience metrics using Nexthink.\n Analyze DEX scores and identify trends impacting employee productivity.\n Track performance indicators such as boot times, login duration, crashes, freezes, Wi-Fi quality, and application performance.\n Proactive Incident Management \n Detect emerging issues before users report them.\n Perform root cause analysis on recurring endpoint and application problems.\n Develop corrective action plans to reduce recurring incidents and service desk volume.\n Automation & Self-Healing \n Design and maintain Nexthink workflows, remote actions, and automated remediation processes.\n Implement self-healing solutions for common endpoint issues such as: VPN connectivity problems\n Application crashes\n Device performance degradation\n Disk space issues\n Windows patch failures\n Intune/SCCM compliance issues\n User Experience Improvement \n Conduct sentiment analysis and gather employee feedback through Nexthink campaigns.\n Partner with service owners to improve employee experience and productivity.\n Recommend improvements based on analytics and operational data.\n Benefits at Anovia: \n Comprehensive Health Insurance policy\n Employee Wellness Program with focus on mental health\n Robust reward and recognition programs\n Company incentive programs offered\n Attractive leave policy: Holiday Leave, Maternity Leave, Paternity Leave, Birthday leave, Bereavement Leave and Paid Leave for personal time off\n Ample growth and learning opportunities\n Remote work opportunities\n Focus on work/life balance\n Immigration Program supporting immigration to Canada for eligible employees\n We thank all candidates for their interest, however, only those selected for an interview will be contacted.\n Anovia is an equal opportunity employer and may use Artificial Intelligence tools to assist in reviewing and processing candidate applications. \nPlease mention the word **PROSPER** and tag RMTM1LjExOS4yMy45OA== when applying to show you read the job post completely (#RMTM1LjExOS4yMy45OA==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "text": "Anovia (formerly Innovatia Technical Services) is an industry-leading technology outsourcing support provider with expertise in the telecommunications industry. Operating for over 20 years, we specialize in workflow and knowledge processes, as well as technical support, helpdesk and multilingual support services. With over 200 professional experts across the globe, we service some of the worldâs most successful Fortune 500 and Fortune 1000 companies.\n About the role: \n The DEX Support Engineer is responsible for monitoring, analyzing, and improving the digital employee experience using the Nexthink platform. This role proactively identifies endpoint, application, network, and user experience issues, develops automations and remediation workflows, and drives continuous service improvement to reduce incidents and improve employee productivity.\n Key Responsibilities \n Digital Experience Monitoring \n Monitor endpoint health, device performance, application stability, and user experience metrics using Nexthink.\n Analyze DEX scores and identify trends impacting employee productivity.\n Track performance indicators such as boot times, login duration, crashes, freezes, Wi-Fi quality, and application performance.\n Proactive Incident Management \n Detect emerging issues before users report them.\n Perform root cause analysis on recurring endpoint and application problems.\n Develop corrective action plans to reduce recurring incidents and service desk volume.\n Automation & Self-Healing \n Design and maintain Nexthink workflows, remote actions, and automated remediation processes.\n Implement self-healing solutions for common endpoint issues such as: VPN connectivity problems\n Application crashes\n Device performance degradation\n Disk space issues\n Windows patch failures\n Intune/SCCM compliance issues\n User Experience Improvement \n Conduct sentiment analysis and gather employee feedback through Nexthink campaigns.\n Partner with service owners to improve employee experience and productivity.\n Recommend improvements based on analytics and operational data.\n Benefits at Anovia: \n Comprehensive Health Insurance policy\n Employee Wellness Program with focus on mental health\n Robust reward and recognition programs\n Company incentive programs offered\n Attractive leave policy: Holiday Leave, Maternity Leave, Paternity Leave, Birthday leave, Bereavement Leave and Paid Leave for personal time off\n Ample growth and learning opportunities\n Remote work opportunities\n Focus on work/life balance\n Immigration Program supporting immigration to Canada for eligible employees\n We thank all candidates for their interest, however, only those selected for an interview will be contacted.\n Anovia is an equal opportunity employer and may use Artificial Intelligence tools to assist in reviewing and processing candidate applications. \nPlease mention the word **PROSPER** and tag RNTIuMTU5LjE2MS4yMzA= when applying to show you read the job post completely (#RNTIuMTU5LjE2MS4yMzA=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "origin": "RemoteOK",
    "where": "remote",
    "work_mode": "remote",
@@ -674,7 +674,7 @@
    "url": "https://remoteOK.com/remote-jobs/remote-cyber-support-analyst-spirit-omega-inc-1138429",
    "source": "remoteok",
    "posted_at": "2026-12-02T00:00:33+00:00",
-   "text": "Job Location: Remote (100% Virtual Home Office from Toronto, Ottawa, Halifax or Calgary)\n Pay Rate: $35.00/hr - $42.00/hr\n Contract Length: 6 months contract with a possibility of extension\n Â *****Must apply directly on our website for this role at: www.spiritomega.com\n Responsibilities\n Â \n The first bullet point is intended to provide some context on what DTTL Secure Design is responsible for:\n This role will provide general operational and project support to the DTTL Secure Design team, who operates the Secure System Development Life Cycle (SSDLC). The SSDLC helps identify cybersecurity requirements and risks during solution design, advise on appropriate controls and security exceptions, and coordinate with relevant third-party and vendor risk teams where required.\n This point is what you will be responsible for:\n This role will support the day-to-day delivery and progression of SSDLC reviews, including coordinating review requests, gathering and reviewing supporting information, and following up with stakeholders to help activities progress to completion. This role will also support the preparation of reports, presentations, meeting materials, and coordinate meetings and working sessions, including capturing and tracking actions. The individual will work with business, technology and cybersecurity stakeholders as required, as well as support any other operational activities based on team priorities.\n Â \n Good communication and stakeholder management skills\n Experience tracking activities, maintaining records and following up actions\n Previous experience working within cybersecurity, technology, IT, risk or governance\n General awareness of cybersecurity or technology risk\n Â \n Spirit Omega is committed to a diverse and inclusive workplace. We welcome applications from anyone, including members of Indigenous peoples, Women, visible minorities, persons with disabilities, persons of minority sexual orientations and gender identities, and others with the skills and knowledge to productively engage with diverse communities.\n Â \n Thank you for applying. We appreciate your interest; however, only qualified candidates will be contacted regarding the next steps in the hiring process.\nÂ Looking for more opportunities? Check out our website atÂ Spirit Omega Job Board\n #INDSPO\nPlease mention the word **REFRESHED** and tag RMTM1LjExOS4yMy45OA== when applying to show you read the job post completely (#RMTM1LjExOS4yMy45OA==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "text": "Job Location: Remote (100% Virtual Home Office from Toronto, Ottawa, Halifax or Calgary)\n Pay Rate: $35.00/hr - $42.00/hr\n Contract Length: 6 months contract with a possibility of extension\n Â *****Must apply directly on our website for this role at: www.spiritomega.com\n Responsibilities\n Â \n The first bullet point is intended to provide some context on what DTTL Secure Design is responsible for:\n This role will provide general operational and project support to the DTTL Secure Design team, who operates the Secure System Development Life Cycle (SSDLC). The SSDLC helps identify cybersecurity requirements and risks during solution design, advise on appropriate controls and security exceptions, and coordinate with relevant third-party and vendor risk teams where required.\n This point is what you will be responsible for:\n This role will support the day-to-day delivery and progression of SSDLC reviews, including coordinating review requests, gathering and reviewing supporting information, and following up with stakeholders to help activities progress to completion. This role will also support the preparation of reports, presentations, meeting materials, and coordinate meetings and working sessions, including capturing and tracking actions. The individual will work with business, technology and cybersecurity stakeholders as required, as well as support any other operational activities based on team priorities.\n Â \n Good communication and stakeholder management skills\n Experience tracking activities, maintaining records and following up actions\n Previous experience working within cybersecurity, technology, IT, risk or governance\n General awareness of cybersecurity or technology risk\n Â \n Spirit Omega is committed to a diverse and inclusive workplace. We welcome applications from anyone, including members of Indigenous peoples, Women, visible minorities, persons with disabilities, persons of minority sexual orientations and gender identities, and others with the skills and knowledge to productively engage with diverse communities.\n Â \n Thank you for applying. We appreciate your interest; however, only qualified candidates will be contacted regarding the next steps in the hiring process.\nÂ Looking for more opportunities? Check out our website atÂ Spirit Omega Job Board\n #INDSPO\nPlease mention the word **REFRESHED** and tag RNTIuMTU5LjE2MS4yMzA= when applying to show you read the job post completely (#RNTIuMTU5LjE2MS4yMzA=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "origin": "RemoteOK",
    "where": "remote",
    "work_mode": "remote",
@@ -747,31 +747,6 @@
    "score": 54
   },
   {
-   "id": "workday:motorolasolutions:R68934",
-   "title": "Graduate Engineer",
-   "company": "Motorola Solutions",
-   "location": "Melbourne, Australia",
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Melbourne-Australia/Graduate-Engineer_R68934",
-   "source": "workday",
-   "posted_at": "2026-11-03T11:04:47+00:00",
-   "text": "",
-   "origin": "Motorola Solutions",
-   "where": "melbourne",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "tech",
-   "timing": "unknown",
-   "flags": [],
-   "score": 49
-  },
-  {
    "id": "workable:ajaib:F9B5CD37E4",
    "title": "Product Manager Internship",
    "company": "Ajaib",
@@ -789,7 +764,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 35 days ago"
+    "Posted 36 days ago"
    ],
    "category": "tech",
    "timing": "good",
@@ -814,7 +789,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 296 days ago"
+    "Posted 297 days ago"
    ],
    "category": "cyber",
    "timing": "unknown",
@@ -841,7 +816,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 45 days ago"
+    "Posted 46 days ago"
    ],
    "category": "tech",
    "timing": "good",
@@ -935,33 +910,6 @@
    "score": 35
   },
   {
-   "id": "workable:ajaib:1A67D61CEA",
-   "title": "Multimedia Designer Intern",
-   "company": "Ajaib",
-   "location": "Jakarta, Indonesia",
-   "url": "https://apply.workable.com/j/1A67D61CEA",
-   "source": "workable",
-   "posted_at": "2026-11-20T00:00:00+00:00",
-   "text": "Founded to transform retail finance, Ajaib Group is an Indonesian fintech unicorn breaking barriers to financial access. Having recently secured a $270M Series C—the single largest funding round in Southeast Asia over the past four years—we are backed by premier global investors including Y Combinator, Ribbit Capital, SoftBank, and SBI Holdings.  \n To build world-class products, we assemble world-class talent. Supported by our fully remote work arrangement, our team spans Eastern Europe, the Middle East, India, and Southeast Asia, allowing you to work with brilliant engineers and builders from around the globe from wherever you are. We operate with an impact-driven purpose where everyone is the owner of our customers' satisfaction. Driven by a growth mindset and a fierce will to win, we refuse to settle and constantly push engineering boundaries.\n Job Description \n Produce multimedia (audio/video) content for social media & various marketing videos\n Conceptualize and develop design plan, concept, and layout for motion graphic project\n Record, sync, edit video and sound projects\n Collaborate with Creative team and marketing associate to coordinate brand awareness and marketing efforts\n Requirements \n Fresh graduate or final year student in Art/Design/Creative Multimedia or equivalent\n Experienced in Video Editing/Motion Graphics\n Proficiency using Premiere Pro, After Effects, Illustrator & CapCut\n Good understanding of the video & motion graphic process and a good sense of style\n Available for a minimum of 3 months\n Benefits \n Hybrid Work Arrangement - Enjoy the flexibility of working both remotely and from the office\n Career Growth - Work closely with experienced leaders and take on meaningful ownership as we scale\n Collaborative & High-Ownership Culture - Work with smart, driven people in cross-functional teams, take ownership, and make a meaningful impact for our users.",
-   "origin": "Ajaib",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T14:04:15+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "good",
-   "flags": [
-    "Mentions final-year students or graduates; check eligibility"
-   ],
-   "score": 32
-  },
-  {
    "id": "smartrecruiters:grab:744000164490580",
    "title": "Associate, Strategy & Planning, Grab Food ID",
    "company": "Grab",
@@ -1039,6 +987,33 @@
    "score": 27
   },
   {
+   "id": "workable:ajaib:1A67D61CEA",
+   "title": "Multimedia Designer Intern",
+   "company": "Ajaib",
+   "location": "Jakarta, Indonesia",
+   "url": "https://apply.workable.com/j/1A67D61CEA",
+   "source": "workable",
+   "posted_at": "2026-11-20T00:00:00+00:00",
+   "text": "Founded to transform retail finance, Ajaib Group is an Indonesian fintech unicorn breaking barriers to financial access. Having recently secured a $270M Series C—the single largest funding round in Southeast Asia over the past four years—we are backed by premier global investors including Y Combinator, Ribbit Capital, SoftBank, and SBI Holdings.  \n To build world-class products, we assemble world-class talent. Supported by our fully remote work arrangement, our team spans Eastern Europe, the Middle East, India, and Southeast Asia, allowing you to work with brilliant engineers and builders from around the globe from wherever you are. We operate with an impact-driven purpose where everyone is the owner of our customers' satisfaction. Driven by a growth mindset and a fierce will to win, we refuse to settle and constantly push engineering boundaries.\n Job Description \n Produce multimedia (audio/video) content for social media & various marketing videos\n Conceptualize and develop design plan, concept, and layout for motion graphic project\n Record, sync, edit video and sound projects\n Collaborate with Creative team and marketing associate to coordinate brand awareness and marketing efforts\n Requirements \n Fresh graduate or final year student in Art/Design/Creative Multimedia or equivalent\n Experienced in Video Editing/Motion Graphics\n Proficiency using Premiere Pro, After Effects, Illustrator & CapCut\n Good understanding of the video & motion graphic process and a good sense of style\n Available for a minimum of 3 months\n Benefits \n Hybrid Work Arrangement - Enjoy the flexibility of working both remotely and from the office\n Career Growth - Work closely with experienced leaders and take on meaningful ownership as we scale\n Collaborative & High-Ownership Culture - Work with smart, driven people in cross-functional teams, take ownership, and make a meaningful impact for our users.",
+   "origin": "Ajaib",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-11-23T14:04:15+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "good",
+   "flags": [
+    "Mentions final-year students or graduates; check eligibility"
+   ],
+   "score": 27
+  },
+  {
    "id": "successfactors:jobs.sea.deloitte.com:1371110866",
    "title": "Global Employer Services - Intern 1",
    "company": "Deloitte (SEA)",
@@ -1064,6 +1039,31 @@
     "5-month internship; check if a shorter stint is OK"
    ],
    "score": 25
+  },
+  {
+   "id": "workday:pg:R000160622",
+   "title": "PRIMA Internship Program",
+   "company": "P&G",
+   "location": "JAKARTA PLANT",
+   "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-PLANT/PRIMA-Internship-Program_R000160622",
+   "source": "workday",
+   "posted_at": "2026-11-20T03:39:53+00:00",
+   "text": "",
+   "origin": "P&G",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-11-23T14:04:15+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 24
   },
   {
    "id": "successfactors:careers.ey.com:1442246633",
@@ -1116,6 +1116,31 @@
    "score": 24
   },
   {
+   "id": "successfactors:careers.ey.com:1427779133",
+   "title": "Climate Change and Sustainability Services - Associate",
+   "company": "EY",
+   "location": "Jakarta, ID, 12190",
+   "url": "https://careers.ey.com/ey/job/Jakarta-Climate-Change-and-Sustainability-Services-Associate-12190/1427779133/",
+   "source": "successfactors",
+   "posted_at": null,
+   "text": "EY’s global Climate Change and Sustainability Services (CCaSS) teams understand the evolving pressures surrounding sustainability and climate-related issues. As a response, CCaSS helps companies navigate these challenges by understanding and evaluating broader impacts and outcomes, identifying opportunities, and supporting the reporting of non-financial performance risks to their stakeholders. Our professionals are highly qualified and trained, with deep industry knowledge and a global presence. \n Join EY Indonesia’s CCaSS to be a member of a multidisciplinary team working to empower clients in understanding and managing their environmental and social impacts, as well as the risks and opportunities arising from climate change and sustainability issues. With long-term experience in the Indonesian market as sustainability professionals, being a part of the team will enable you to experience continuous professional development through diverse experiences, world-class learning, and individually tailored coaching. That’s how we develop outstanding leaders to deliver on our promises to our stakeholders, and in so doing, play a critical role in building a better working world for our people, our clients, and our communities.\n About the opportunity \n CCaSS is part of our Assurance group, which is one of the most trusted, respected, and influential organizations in the industry. As part of our team, you can take part in both advisory and assurance engagements, both enabling institutional progress in sustainability and ensuring the integrity of critical sustainability-related information. Our services span climate and decarbonization, sustainability, environment, health and safety (EHS), as well as sustainability reporting and assurance. \n Your key responsibilities \n You’ll spend most of your time assisting clients to identify, measure, and manage impact, risks, and opportunities as they transition their organizations in alignment with global and national climate ambitions. As a sustainability practitioner, the development of your skills and capabilities are important to us amid rapidly expanding science and knowledge in sustainability. You will also actively contribute to the growth and development of the CCaSS practice by taking operational responsibility and accountability for engagement team support and delivery. \n Skills and attributes for success  \n Assisting, analyzing, and conducting customized research to support clients in sustainability/ESG transformation, decarbonization, climate change risks and opportunities, EHS, sustainability reporting and other related services.\n Supporting and conducting assurance engagements over non-financial information and sustainability disclosures, including reporting prepared in accordance with GRI Standards, IFRS S1 and S2, TCFD, SASB, and other relevant frameworks.\n Assisting clients in enhancing their sustainability reporting through materiality assessments, gap assessments against applicable reporting standards and frameworks, benchmarking analyses, and recommendations to strengthen reporting processes, governance, risk management, and internal controls.\n Maintaining strong working relationships with key business decision-makers, both internally and externally.\n Communicating EY’s scope of services and supporting the delivery of CCaSS projects, with an emphasis on complex and/or specialized issues within assurance and advisory capacities.\n Identifying and communicating trends, developments, and key performance drivers relevant to clients, while demonstrating a deep understanding of the industry and marketplace.\n Supporting client relationships, business development activities, and account management initiatives through the development of thought leadership, client and internal materials, as well as training.\n To qualify for the role, you must have:  \n A Bachelor’s or Master’s degree in environmental studies /engineering /sustainable development /management or business with a sustainability ",
+   "origin": "EY",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 24
+  },
+  {
    "id": "successfactors:careers.ey.com:1243950601",
    "title": "Junior Consultant - Supply Chain & Operations",
    "company": "EY",
@@ -1140,31 +1165,6 @@
    "flags": [
     "Mentions final-year students or graduates; check eligibility"
    ],
-   "score": 24
-  },
-  {
-   "id": "successfactors:careers.ey.com:1427779133",
-   "title": "Climate Change and Sustainability Services - Associate",
-   "company": "EY",
-   "location": "Jakarta, ID, 12190",
-   "url": "https://careers.ey.com/ey/job/Jakarta-Climate-Change-and-Sustainability-Services-Associate-12190/1427779133/",
-   "source": "successfactors",
-   "posted_at": null,
-   "text": "EY’s global Climate Change and Sustainability Services (CCaSS) teams understand the evolving pressures surrounding sustainability and climate-related issues. As a response, CCaSS helps companies navigate these challenges by understanding and evaluating broader impacts and outcomes, identifying opportunities, and supporting the reporting of non-financial performance risks to their stakeholders. Our professionals are highly qualified and trained, with deep industry knowledge and a global presence. \n Join EY Indonesia’s CCaSS to be a member of a multidisciplinary team working to empower clients in understanding and managing their environmental and social impacts, as well as the risks and opportunities arising from climate change and sustainability issues. With long-term experience in the Indonesian market as sustainability professionals, being a part of the team will enable you to experience continuous professional development through diverse experiences, world-class learning, and individually tailored coaching. That’s how we develop outstanding leaders to deliver on our promises to our stakeholders, and in so doing, play a critical role in building a better working world for our people, our clients, and our communities.\n About the opportunity \n CCaSS is part of our Assurance group, which is one of the most trusted, respected, and influential organizations in the industry. As part of our team, you can take part in both advisory and assurance engagements, both enabling institutional progress in sustainability and ensuring the integrity of critical sustainability-related information. Our services span climate and decarbonization, sustainability, environment, health and safety (EHS), as well as sustainability reporting and assurance. \n Your key responsibilities \n You’ll spend most of your time assisting clients to identify, measure, and manage impact, risks, and opportunities as they transition their organizations in alignment with global and national climate ambitions. As a sustainability practitioner, the development of your skills and capabilities are important to us amid rapidly expanding science and knowledge in sustainability. You will also actively contribute to the growth and development of the CCaSS practice by taking operational responsibility and accountability for engagement team support and delivery. \n Skills and attributes for success  \n Assisting, analyzing, and conducting customized research to support clients in sustainability/ESG transformation, decarbonization, climate change risks and opportunities, EHS, sustainability reporting and other related services.\n Supporting and conducting assurance engagements over non-financial information and sustainability disclosures, including reporting prepared in accordance with GRI Standards, IFRS S1 and S2, TCFD, SASB, and other relevant frameworks.\n Assisting clients in enhancing their sustainability reporting through materiality assessments, gap assessments against applicable reporting standards and frameworks, benchmarking analyses, and recommendations to strengthen reporting processes, governance, risk management, and internal controls.\n Maintaining strong working relationships with key business decision-makers, both internally and externally.\n Communicating EY’s scope of services and supporting the delivery of CCaSS projects, with an emphasis on complex and/or specialized issues within assurance and advisory capacities.\n Identifying and communicating trends, developments, and key performance drivers relevant to clients, while demonstrating a deep understanding of the industry and marketplace.\n Supporting client relationships, business development activities, and account management initiatives through the development of thought leadership, client and internal materials, as well as training.\n To qualify for the role, you must have:  \n A Bachelor’s or Master’s degree in environmental studies /engineering /sustainable development /management or business with a sustainability ",
-   "origin": "EY",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [],
    "score": 24
   },
   {
@@ -1324,6 +1324,56 @@
    "score": 19
   },
   {
+   "id": "workday:pg:R000162231",
+   "title": "P&G Indonesia Management Internship - PRODUCT SUPPLY",
+   "company": "P&G",
+   "location": "JAKARTA PLANT",
+   "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-PLANT/P-G-Indonesia-Management-Internship---PRODUCT-SUPPLY_R000162231",
+   "source": "workday",
+   "posted_at": "2026-11-05T03:39:43+00:00",
+   "text": "",
+   "origin": "P&G",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-11-23T14:04:15+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 19
+  },
+  {
+   "id": "workday:pg:R000162972",
+   "title": "PEAKathon 2026 – Business Case Competition & Management Internship Pathway",
+   "company": "P&G",
+   "location": "JAKARTA GENERAL OFFICE",
+   "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-GENERAL-OFFICE/PEAKathon-2026---Business-Case-Competition---Management-Internship-Pathway_R000162972",
+   "source": "workday",
+   "posted_at": "2026-11-19T03:40:02+00:00",
+   "text": "",
+   "origin": "P&G",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-11-23T14:04:15+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 19
+  },
+  {
    "id": "smartrecruiters:grab:744000163377740",
    "title": "Operations Associate, Expansion",
    "company": "Grab",
@@ -1375,6 +1425,31 @@
    "flags": [
     "Asks for 2+ years of experience"
    ],
+   "score": 14
+  },
+  {
+   "id": "workday:pg:R000162235",
+   "title": "P&G Indonesia Management Internship - SALES",
+   "company": "P&G",
+   "location": "JAKARTA GENERAL OFFICE",
+   "url": "https://pg.wd5.myworkdayjobs.com/1000/job/JAKARTA-GENERAL-OFFICE/P-G-Indonesia-Management-Internship---SALES_R000162235",
+   "source": "workday",
+   "posted_at": "2026-11-04T00:00:00+00:00",
+   "text": "Job Location \nJAKARTA GENERAL OFFICE \n Job Description \n Do you want to be in the driver's seat, selling our global leading brands? Are you intrigued by the idea of building long-term business relationships with our customers? Would you like to develop and negotiate plans which provide mutual benefit for our shoppers, our customers, and our Company? We want people who can bring their best selves to work every single day as a part of our best-in-class sales organization.\n What we offer: \nAs a Sales Intern, you'll need to be highly motivated, results-oriented, and comfortable in drawing insights from data. For all the work we put into creating the world's leading consumer products, it means nothing if we can't sell them to our customers. You can help us there!\n During three months of internship, you will be externally focused, emphasizing efforts on national key customers and retailers. You'll get an understanding of the customers and shoppers needs. Your contributions to negotiations on prices, assortment, merchandising and promotions will be essential to our success. You'll have to collaborate with the whole customer team to prepare business plans and external negotiations.\n Internship Information \n Our interns are considered the best pipeline of talent for our permanent positions. Based on your performance, you may get full-time job offer from P&G.\n Job Qualifications \n You are 3rd or last-year student. \n You are still an active university student (haven't attended graduation ceremony yet) as of 18th January 2027 \n Committed to do a full-time internship for 3-month/12-week (18th January - 30 April 2027). This duration is extended by 1-week to accommodate the Lebaran holiday.\n Have base analytical thinking for insights-based decision making.\n Born leaders and are passionate to make things happen.\n Have an external focus and a real passion for sales.\n Like to bring creativity & innovation to their work.\n Have strong analytical thinking and skills.\n Collaborate well with diverse groups of people.\n Willing to be relocated.\n About us \n We produce globally recognized brands and we grow the best business leaders in the industry. With a portfolio of trusted brands as diverse as ours, it is paramount our leaders are able to lead with courage the vast array of brands, categories and functions. We serve consumers around the world with one of the strongest portfolios of trusted, quality, leadership brands, including Always®, Ariel®, Gillette®, Head & Shoulders®, Herbal Essences®, Oral-B®, Pampers®, Pantene®, Tampax® and more. Our community includes operations in approximately 70 countries worldwide.\n Visit http://www.pg.com to know more.\n We are an equal opportunity employer and value diversity at our company. We do not discriminate against individuals on the basis of race, color, gender, age, national origin, religion, sexual orientation, gender identity or expression, marital status, citizenship, disability, HIV/AIDS status, or any other legally protected factor.\n Job Schedule \nFull time \n Job Number \nR000162235 \n Job Segmentation \nInternships",
+   "origin": "P&G",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-11-23T14:04:15+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "medium",
+   "ghost_reasons": [
+    "Posted 31 days ago"
+   ],
+   "category": "other",
+   "timing": "good",
+   "flags": [],
    "score": 14
   },
   {
@@ -1566,34 +1641,6 @@
    "score": 5
   },
   {
-   "id": "workable:ajaib:19D8AD74B2",
-   "title": "Business Growth Intern",
-   "company": "Ajaib",
-   "location": "Jakarta, Indonesia",
-   "url": "https://apply.workable.com/j/19D8AD74B2",
-   "source": "workable",
-   "posted_at": "2026-11-20T00:00:00+00:00",
-   "text": "Founded to transform retail finance, Ajaib Group is an Indonesian fintech unicorn breaking barriers to financial access. Having recently secured a $270M Series C—the single largest funding round in Southeast Asia over the past four years—we are backed by premier global investors including Y Combinator, Ribbit Capital, SoftBank, and SBI Holdings.  \n To build world-class products, we assemble world-class talent. Supported by our fully remote work arrangement, our team spans Eastern Europe, the Middle East, India, and Southeast Asia, allowing you to work with brilliant engineers and builders from around the globe from wherever you are. We operate with an impact-driven purpose where everyone is the owner of our customers' satisfaction. Driven by a growth mindset and a fierce will to win, we refuse to settle and constantly push engineering boundaries.\n Role Overview \n We’re looking for Business Growth Intern to join our team! In this role, you’ll support various business growth initiatives through data analysis, market research, and campaign execution. This is a great opportunity for those who are passionate about fintech, investments, and scaling products through data-driven strategies\n Data Analysis & Insights: Supporting deep-dive analysis related to overall business growth initiatives\n Market Research & Analysis: Conduct deep-dive research on market trends.\n Campaign Execution: Assist in the end-to-end execution of growth campaigns.\n Competitor Benchmarking: Monitor and report on the product features and promotional activities of local and global wealth-tech competitors.\n Reporting: Track and report on Key Performance Indicators (KPIs) such as TPV, growth rate, etc.\n Requirements \n Education: Final year student or recent graduate from Finance, Economics, Business, Management, or a related quantitative field.\n Investment Literacy: A strong fundamental understanding of how ID Stocks, US Stocks, and Mutual Funds work.\n Analytical Mindset: Proficiency in Microsoft Excel/Google Sheets (vlookup, pivot tables, data visualization).\n Growth Curiosity: A \"growth hacker\" mindset—you enjoy testing hypotheses and are obsessed with finding ways to scale a product.\n Communication: Excellent written and verbal communication skills in both Indonesian and English.\n Adaptability: Ability to thrive in a fast-paced fintech environment and manage multiple projects across different asset classes simultaneously.\n Available for 3-6 months internship period\n Benefits \n Hybrid Work Arrangement - Enjoy the flexibility of working both remotely and from the office\n Career Growth - Work closely with experienced leaders and take on meaningful ownership as we scale\n Collaborative & High-Ownership Culture - Work with smart, driven people in cross-functional teams, take ownership, and make a meaningful impact for our users.",
-   "origin": "Ajaib",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T14:04:15+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "long",
-   "flags": [
-    "Asks for 6 months; he's free about 3",
-    "Mentions final-year students or graduates; check eligibility"
-   ],
-   "score": 5
-  },
-  {
    "id": "smartrecruiters:carsales:744000163104419",
    "title": "Media Solutions Specialist (Part Time 16-month Contract)",
    "company": "carsales",
@@ -1665,7 +1712,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 38 days ago"
+    "Posted 39 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1830,7 +1877,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 209 days ago"
+    "Posted 210 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1884,7 +1931,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 36 days ago"
+    "Posted 37 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1917,6 +1964,34 @@
    "timing": "long",
    "flags": [
     "Asks for 7 months; he's free about 3"
+   ],
+   "score": 0
+  },
+  {
+   "id": "workable:ajaib:19D8AD74B2",
+   "title": "Business Growth Intern",
+   "company": "Ajaib",
+   "location": "Jakarta, Indonesia",
+   "url": "https://apply.workable.com/j/19D8AD74B2",
+   "source": "workable",
+   "posted_at": "2026-11-20T00:00:00+00:00",
+   "text": "Founded to transform retail finance, Ajaib Group is an Indonesian fintech unicorn breaking barriers to financial access. Having recently secured a $270M Series C—the single largest funding round in Southeast Asia over the past four years—we are backed by premier global investors including Y Combinator, Ribbit Capital, SoftBank, and SBI Holdings.  \n To build world-class products, we assemble world-class talent. Supported by our fully remote work arrangement, our team spans Eastern Europe, the Middle East, India, and Southeast Asia, allowing you to work with brilliant engineers and builders from around the globe from wherever you are. We operate with an impact-driven purpose where everyone is the owner of our customers' satisfaction. Driven by a growth mindset and a fierce will to win, we refuse to settle and constantly push engineering boundaries.\n Role Overview \n We’re looking for Business Growth Intern to join our team! In this role, you’ll support various business growth initiatives through data analysis, market research, and campaign execution. This is a great opportunity for those who are passionate about fintech, investments, and scaling products through data-driven strategies\n Data Analysis & Insights: Supporting deep-dive analysis related to overall business growth initiatives\n Market Research & Analysis: Conduct deep-dive research on market trends.\n Campaign Execution: Assist in the end-to-end execution of growth campaigns.\n Competitor Benchmarking: Monitor and report on the product features and promotional activities of local and global wealth-tech competitors.\n Reporting: Track and report on Key Performance Indicators (KPIs) such as TPV, growth rate, etc.\n Requirements \n Education: Final year student or recent graduate from Finance, Economics, Business, Management, or a related quantitative field.\n Investment Literacy: A strong fundamental understanding of how ID Stocks, US Stocks, and Mutual Funds work.\n Analytical Mindset: Proficiency in Microsoft Excel/Google Sheets (vlookup, pivot tables, data visualization).\n Growth Curiosity: A \"growth hacker\" mindset—you enjoy testing hypotheses and are obsessed with finding ways to scale a product.\n Communication: Excellent written and verbal communication skills in both Indonesian and English.\n Adaptability: Ability to thrive in a fast-paced fintech environment and manage multiple projects across different asset classes simultaneously.\n Available for 3-6 months internship period\n Benefits \n Hybrid Work Arrangement - Enjoy the flexibility of working both remotely and from the office\n Career Growth - Work closely with experienced leaders and take on meaningful ownership as we scale\n Collaborative & High-Ownership Culture - Work with smart, driven people in cross-functional teams, take ownership, and make a meaningful impact for our users.",
+   "origin": "Ajaib",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-11-23T14:04:15+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "long",
+   "flags": [
+    "Asks for 6 months; he's free about 3",
+    "Mentions final-year students or graduates; check eligibility"
    ],
    "score": 0
   },
@@ -1965,7 +2040,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 417 days ago"
+    "Posted 418 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1992,7 +2067,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 44 days ago"
+    "Posted 45 days ago"
    ],
    "category": "other",
    "timing": "long",
@@ -2042,12 +2117,12 @@
   },
   {
    "ids": [
-    "workday:motorolasolutions:R71232"
+    "workday:pg:R000162236"
    ],
-   "company": "Motorola Solutions",
-   "title": "Pre-Sales Engineer Intern",
-   "closed_at": "2026-12-04T11:04:12+00:00",
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Jakarta-Indonesia/Pre-Sales-Engineer-Intern_R71232"
+   "company": "P&G",
+   "title": "P&G Indonesia Management Internship - BRAND",
+   "closed_at": "2026-12-03T21:34:59+00:00",
+   "url": "https://pg.wd5.myworkdayjobs.com/1000/job/JAKARTA-GENERAL-OFFICE/P-G-Indonesia-Management-Internship---BRAND_R000162236"
   },
   {
    "ids": [
