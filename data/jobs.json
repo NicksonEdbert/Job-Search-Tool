@@ -1,29 +1,29 @@
 {
- "generated_at": "2026-12-06T03:17:05+00:00",
+ "generated_at": "2026-12-07T03:32:31+00:00",
  "counts": {
-  "postings_scanned": 6854,
-  "internships": 55,
-  "cyber": 3,
-  "tech": 8,
-  "jakarta": 48,
-  "melbourne": 6,
+  "postings_scanned": 6805,
+  "internships": 47,
+  "cyber": 2,
+  "tech": 4,
+  "jakarta": 41,
+  "melbourne": 5,
   "remote": 1,
   "by_type": {
-   "internship": 27,
+   "internship": 19,
    "entry": 28,
    "student": 0,
    "volunteer": 0
   },
-  "new": 1
+  "new": 0
  },
  "sources": [
   {
    "company": "3M",
    "ats": "workday",
    "slug": "3m|wd1|Search",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://3m.wd1.myworkdayjobs.com/wday/cxs/3m/Search/jobs) (https://3m.wd1.myworkdayjobs.com/wday/cxs/3m/Search/jobs)"
   },
   {
    "company": "99 Group (Rumah123)",
@@ -37,16 +37,16 @@
    "company": "Abbott",
    "ats": "workday",
    "slug": "abbott|wd5|abbottcareers",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://abbott.wd5.myworkdayjobs.com/wday/cxs/abbott/abbottcareers/jobs) (https://abbott.wd5.myworkdayjobs.com/wday/cxs/abbott/abbottcareers/jobs)"
   },
   {
    "company": "Agoda",
    "ats": "greenhouse",
    "slug": "agoda",
    "ok": true,
-   "postings": 329,
+   "postings": 322,
    "error": null
   },
   {
@@ -70,7 +70,7 @@
    "ats": "workable",
    "slug": "ajaib",
    "ok": true,
-   "postings": 97,
+   "postings": 98,
    "error": null
   },
   {
@@ -86,7 +86,7 @@
    "ats": "amazon",
    "slug": "amazon",
    "ok": true,
-   "postings": 99,
+   "postings": 98,
    "error": null
   },
   {
@@ -94,7 +94,7 @@
    "ats": "remoteboard",
    "slug": "arbeitnow",
    "ok": true,
-   "postings": 143,
+   "postings": 116,
    "error": null
   },
   {
@@ -166,7 +166,7 @@
    "ats": "smartrecruiters",
    "slug": "canva",
    "ok": true,
-   "postings": 35,
+   "postings": 36,
    "error": null
   },
   {
@@ -174,7 +174,7 @@
    "ats": "smartrecruiters",
    "slug": "carsales",
    "ok": true,
-   "postings": 14,
+   "postings": 10,
    "error": null
   },
   {
@@ -190,7 +190,7 @@
    "ats": "greenhouse",
    "slug": "datadog",
    "ok": true,
-   "postings": 392,
+   "postings": 391,
    "error": null
   },
   {
@@ -230,7 +230,7 @@
    "ats": "smartrecruiters",
    "slug": "grab",
    "ok": true,
-   "postings": 430,
+   "postings": 427,
    "error": null
   },
   {
@@ -238,7 +238,7 @@
    "ats": "greenhouse",
    "slug": "groupib",
    "ok": true,
-   "postings": 19,
+   "postings": 18,
    "error": null
   },
   {
@@ -286,7 +286,7 @@
    "ats": "lever",
    "slug": "kogan",
    "ok": true,
-   "postings": 20,
+   "postings": 18,
    "error": null
   },
   {
@@ -301,16 +301,16 @@
    "company": "Kyndryl",
    "ats": "workday",
    "slug": "kyndryl|wd5|KyndrylProfessionalCareers",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://kyndryl.wd5.myworkdayjobs.com/wday/cxs/kyndryl/KyndrylProfessionalCareers/jobs) (https://kyndryl.wd5.myworkdayjobs.com/wday/cxs/kyndryl/KyndrylProfessionalCareers/jobs)"
   },
   {
    "company": "Lalamove",
    "ats": "lever",
    "slug": "lalamove",
    "ok": true,
-   "postings": 138,
+   "postings": 137,
    "error": null
   },
   {
@@ -325,17 +325,17 @@
    "company": "Manulife",
    "ats": "workday",
    "slug": "manulife|wd3|MFCJH_Jobs",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://manulife.wd3.myworkdayjobs.com/wday/cxs/manulife/MFCJH_Jobs/jobs) (https://manulife.wd3.myworkdayjobs.com/wday/cxs/manulife/MFCJH_Jobs/jobs)"
+   "error": null
   },
   {
    "company": "Mastercard",
    "ats": "workday",
    "slug": "mastercard|wd1|CorporateCareers",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs) (https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs)"
   },
   {
    "company": "MongoDB",
@@ -349,9 +349,9 @@
    "company": "Motorola Solutions",
    "ats": "workday",
    "slug": "motorolasolutions|wd5|Careers",
-   "ok": true,
-   "postings": 1,
-   "error": null
+   "ok": false,
+   "postings": 0,
+   "error": "failed after 3 tries: HTTP 429 (https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/Careers/jobs) (https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/Careers/jobs)"
   },
   {
    "company": "Ninja Van",
@@ -374,7 +374,7 @@
    "ats": "greenhouse",
    "slug": "okx",
    "ok": true,
-   "postings": 402,
+   "postings": 400,
    "error": null
   },
   {
@@ -454,7 +454,7 @@
    "ats": "remoteboard",
    "slug": "remoteok",
    "ok": true,
-   "postings": 3,
+   "postings": 4,
    "error": null
   },
   {
@@ -494,7 +494,7 @@
    "ats": "smartrecruiters",
    "slug": "seek",
    "ok": true,
-   "postings": 36,
+   "postings": 37,
    "error": null
   },
   {
@@ -518,16 +518,16 @@
    "ats": "greenhouse",
    "slug": "stripe",
    "ok": true,
-   "postings": 750,
+   "postings": 751,
    "error": null
   },
   {
    "company": "Unilever",
    "ats": "workday",
    "slug": "unilever|wd3|Unilever_Experienced_Professionals",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs) (https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs)"
   },
   {
    "company": "Versent",
@@ -541,16 +541,16 @@
    "company": "Visa",
    "ats": "workday",
    "slug": "visa|wd5|Visa",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs) (https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs)"
   },
   {
    "company": "Xendit",
    "ats": "greenhouse",
    "slug": "xendit",
    "ok": true,
-   "postings": 19,
+   "postings": 18,
    "error": null
   },
   {
@@ -558,7 +558,7 @@
    "ats": "ashby",
    "slug": "xero",
    "ok": true,
-   "postings": 106,
+   "postings": 103,
    "error": null
   }
  ],
@@ -614,31 +614,6 @@
     "Asks for 2+ years of experience"
    ],
    "score": 69
-  },
-  {
-   "id": "workday:motorolasolutions:R71232",
-   "title": "Pre-Sales Engineer Intern",
-   "company": "Motorola Solutions",
-   "location": "Jakarta, Indonesia",
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Jakarta-Indonesia/Pre-Sales-Engineer-Intern_R71232",
-   "source": "workday",
-   "posted_at": "2026-12-01T03:17:38+00:00",
-   "text": "",
-   "origin": "Motorola Solutions",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-12-01T10:57:34+00:00",
-   "is_new": true,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "tech",
-   "timing": "unknown",
-   "flags": [],
-   "score": 59
   },
   {
    "id": "amazon:10616252",
@@ -708,38 +683,11 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 37 days ago"
+    "Posted 38 days ago"
    ],
    "category": "tech",
    "timing": "good",
    "flags": [],
-   "score": 44
-  },
-  {
-   "id": "lever:kogan:2a0b552a-2fa8-494c-8d5a-2ca42f91051f",
-   "title": "AI Intern",
-   "company": "Kogan",
-   "location": "South Melbourne, Victoria; AU",
-   "url": "https://jobs.lever.co/kogan/2a0b552a-2fa8-494c-8d5a-2ca42f91051f",
-   "source": "lever",
-   "posted_at": "2026-02-10T23:03:45+00:00",
-   "text": "Kogan.com is a pioneer of Australian eCommerce. Our vision is to leverage and build technology to deliver personalised, innovating and fast customer experiences and whilst doing so being pragmatic with our solutions, scalable with our architecture, strong with our quality and not being afraid to fail quickly.\n \nIn this role, you’ll work with our IT & AI Operations team to identify opportunities to automate repetitive tasks, build AI-powered tools and workflows, and improve how we work across Kogan.com. You’ll gain hands-on experience with large language models (LLMs), AI agents and emerging technologies, turning ideas into practical solutions that deliver real impact.\n\nWhat you'll do:\nAI Development: Build and test AI-powered tools, agents and automations to solve real business problems.\n Smart Automation: Work closely with our Systems Administrators to identify repetitive IT tasks and tickets, and develop automated workflows, shortcuts and AI-powered chatbots to resolve common issues.\n AI Integration: Support the integration of AI tools into existing systems and workflows to improve efficiency across the business.\n Prompt Engineering & Enablement : Help build and maintain internal prompt libraries, AI documentation and resources to support teams in using AI effectively and securely.\n Experimentation: Explore emerging AI technologies, LLMs and APIs, turning new ideas into practical solutions.\n Security & Responsible AI: Support secure AI development and deployment, with a focus on data privacy, cybersecurity and responsible AI practices.\n Testing & Troubleshooting: Test, troubleshoot and refine AI solutions to ensure they are reliable, secure and effective.\n Continuous Improvement: Bring fresh ideas, challenge existing processes and identify opportunities to work smarter through AI.\nWhat you'll need:\nThe Go-To Tech Person: You’re the person your friends and family call when their tech breaks. You love building computers, messing around with networks, or digging into software settings.\n AI Enthusiast: You don’t just use AI to write emails; you understand how LLMs work, you enjoy experimenting with prompt engineering, and you’ve played around with tools like Zapier, Make.com, Power Automate, or OpenAI APIs.\n Problem Solver & Analytical Thinker: You look at a repetitive problem and think, \"How can I write a script or build an automation so I never have to do this manually again?\" \n Keep it Real Communication: Excellent verbal and written communication. You can explain a technical solution to a non-technical person without using confusing jargon.\n Education: Currently studying or recently graduated with a degree/diploma in Information Technology, Computer Science, Data Analytics, or a related field.\nWhy Kogan.com?\nOur culture is unlike anywhere else and regardless of where you are in your career journey, we empower you to do your best work and have a big impact. Check us out https://devblog.kogan.com/  &  https://goodteams.app/teams/kogan.com .\n Work with an incredible team to solve important challenges, helping to drive Australia and New Zealand’s eCommerce future.\n Your role has a lot of ownership, autonomy and little red tape. You’ll be empowered to achieve positive outcomes and your work will have a real impact.\n You’ll be at the forefront of the eCommerce industry and be part of a company that are the Pioneers of eCommerce in Australia.\n Be an Intrepreneur, playing a hands on role in shaping our strategy at our HQ.\n Learning budget of $1000.\n A range of employee benefits such as; complimentary Kogan First Membership, team exclusive discounts, Health & Wellness program, Learning & Development and Lunch & Learns, Hackathons, Team member referral program, Company and team events and celebrations, community engagement (volunteering) and extensive career development opportunities plus loads more!\nTo find out more about how we work, our tech stack, processes and company culture, visit https://careers.kogan.com and https://devblog.k",
-   "origin": "Kogan",
-   "where": "melbourne",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "high",
-   "ghost_reasons": [
-    "Posted 298 days ago"
-   ],
-   "category": "cyber",
-   "timing": "unknown",
-   "flags": [
-    "Mentions final-year students or graduates; check eligibility"
-   ],
    "score": 44
   },
   {
@@ -760,7 +708,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 46 days ago"
+    "Posted 48 days ago"
    ],
    "category": "tech",
    "timing": "good",
@@ -768,90 +716,6 @@
     "Mentions final-year students or graduates; check eligibility"
    ],
    "score": 44
-  },
-  {
-   "id": "smartrecruiters:grab:744000163097869",
-   "title": "Intern [GIP] - Product Management & Product Design",
-   "company": "Grab",
-   "location": "Jakarta, Indonesia",
-   "url": "https://jobs.smartrecruiters.com/Grab/744000163097869-intern-gip-product-management-product-design",
-   "source": "smartrecruiters",
-   "posted_at": "2026-11-22T17:17:41+00:00",
-   "text": "Job Description\nGrab Internship Program Overview: \n The Grab Internship Program offers students and recent graduates the opportunity to work alongside teams driving Southeast Asia's leading everyday superapp. As an intern, you will not just observe—you will actively contribute to real business challenges, partner with cross-functional teams, and gain hands-on experience in how large-scale, tech-enabled operations run. Throughout the program, you will receive mentorship, project ownership, and exposure to Grab's culture of problem-solving and social impact.\n Be a part of an exciting internship from Jan - June 2027. Please note that the work placement for this position is based at our South Jakarta office.\n Get to Know the Role \n In this role, you will leverage data and metrics to drive product improvements and foster cross-functional collaboration toward delivering impactful solutions. You will partner closely with diverse teams across Engineering (Backend, Frontend, Mobile, QA), Product Design, and Product Development to build and enhance our technology.\n The Critical Tasks You Will Perform \n User & Market Discovery: Conduct user research, competitor teardowns, and data analyses to uncover pain points and evaluate product opportunities.\n Cross-Functional Collaboration: Partner closely with Software Engineers, QA, and Business Operations throughout sprint cycles to ensure seamless delivery and implementation.\n Experimentation & Iteration: Assist in tracking post-launch feature adoption, user feedback, and funnel metrics to drive continuous iterations.\n For Product Management Track: \n Draft structured Product Requirement Documents (PRDs) and user stories with clear acceptance criteria and success metrics.\n Work with analytics to analyze funnels, define business logic, and prioritize feature backlogs.\n Prepare product briefs, roadmap updates, and release notes for cross-functional stakeholders.\n For Product Design Track: \n Map user flows and design wireframes, high-fidelity UI screens, and interactive clickable prototypes in Figma.\n Apply and contribute to Grab's design system, ensuring visual consistency, accessibility (WCAG), and responsive layout standards.\n Plan and support usability testing sessions, synthesize qualitative feedback, and prepare design specs for engineering handoff.\nQualifications\nWhat Essential Skills You Will Need \n Minimum GPA of 3.25/4.00\n Final-year student or fresh graduate with a Bachelor's degree in Computer Science, Information Systems, Human-Computer Interaction (HCI), Visual Communication Design (DKV), Industrial Engineering, Business, or a related field.\n Demonstrated structured problem-solving, product intuition, and familiarity with data interpretation / spreadsheet modeling.\n Proficiency in Figma (components, auto-layout, prototyping).\n Strong proficiency in Google Sheets / Microsoft Excel; familiarity with Jira/Confluence is a plus.\n Excellent written and verbal communication skills in both English and Bahasa Indonesia; ability to articulate concepts clearly.\n High curiosity, adaptability to fast-paced agile environments, and commitment to a full-time onsite internship\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer our Interns:\n Comprehensive training and personal development programs: You will develop your soft skills and hard skills curated for you\n Mentoring by the Grab Leaders: You will be accompanied by a team of experienced leaders during the internship program\n Government Medical benefit: We have you covered with 3 BPJAMSOSTEK programs\n Engagement and networking activities: You will participate in fun & interactive engagements that not only entertain but also provide valuable networking opportunities\n Balancing personal commitments and life's demands are made easier with our Flex Work arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable wo",
-   "origin": "Grab",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T12:47:05+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "tech",
-   "timing": "long",
-   "flags": [
-    "Asks for 6 months; he's free about 3",
-    "Mentions final-year students or graduates; check eligibility"
-   ],
-   "score": 35
-  },
-  {
-   "id": "smartrecruiters:grab:744000163097849",
-   "title": "Intern [GIP] - Tech Engineering",
-   "company": "Grab",
-   "location": "Jakarta, Indonesia",
-   "url": "https://jobs.smartrecruiters.com/Grab/744000163097849-intern-gip-tech-engineering",
-   "source": "smartrecruiters",
-   "posted_at": "2026-11-22T17:16:48+00:00",
-   "text": "Job Description\nGrab Internship Program Overview: \n The Grab Internship Program offers students and recent graduates the opportunity to work alongside teams driving Southeast Asia's leading everyday superapp. As an intern, you will not just observe—you will actively contribute to real business challenges, partner with cross-functional teams, and gain hands-on experience in how large-scale, tech-enabled operations run. Throughout the program, you will receive mentorship, project ownership, and exposure to Grab's culture of problem-solving and social impact.\n Be a part of an exciting internship from Jan - June 2027. Please note that the work placement for this position is based at our South Jakarta office\n Get to Know the Role \n In this role, you will contribute directly to the software development lifecycle (SDLC) across our platform. Whether working on high-throughput backend services, interactive user interfaces, or core foundational infrastructure, you will design, implement, test, and deploy features under the mentorship of experienced software engineers. You will gain first-hand exposure to building resilient, scalable, and secure systems operating at regional scale.\n The Critical Tasks You Will Perform \n Feature Design & Development: Write clean, maintainable, testable, and well-documented code for backend microservices, web applications, or mobile features.\n System Architecture & Code Review: Participate in technical design discussions, requirement scoping, and peer code reviews to uphold Grab's high standards for code quality and reliability.\n Testing & Quality Assurance: Develop unit, integration, and end-to-end automated tests to ensure high test coverage and fault-tolerant releases.\n Troubleshooting & Performance Tuning: Assist in diagnosing bugs, investigating system bottlenecks, and optimizing query or service performance.\n CI/CD & Operational Hygiene: Learn and leverage modern deployment pipelines, monitoring systems (e.g., alerts, dashboards, logging), and containerized environments.\n Cross-Functional Collaboration: Partner closely with Product Managers, Quality Assurance (QA) engineers, and UI/UX designers to translate product specifications into robust technical implementations.\nQualifications\nWhat Essential Skills You Will Need \n Minimum GPA of 3.25/4.00\n Final-year student or fresh graduate with a Bachelor's degree in Computer Science, Software Engineering, Information Technology, Computer Engineering, or a related technical discipline\n Strong grasp of Data Structures, Algorithms, Object-Oriented Programming (OOP), concurrency concepts, and system design basics.\n Solid coding skills in at least one modern programming language (such as Go, Java, Python, C++, TypeScript, Swift, or Kotlin).\n Working knowledge of relational databases (e.g., MySQL, PostgreSQL) and SQL query writing.\n Ability to break down complex algorithmic problems logically and debug issues methodically.\n High curiosity, willingness to learn new technologies quickly, and commitment to a full-time onsite internship.\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer our Interns:\n Comprehensive training and personal development programs: You will develop your soft skills and hard skills curated for you\n Mentoring by the Grab Leaders: You will be accompanied by a team of experienced leaders during the internship program\n Government Medical benefit: We have you covered with 3 BPJAMSOSTEK programs\n Engagement and networking activities: You will participate in fun & interactive engagements that not only entertain but also provide valuable networking opportunities\n Balancing personal commitments and life's demands are made easier with our Flex Work arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all can",
-   "origin": "Grab",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T12:47:05+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "tech",
-   "timing": "long",
-   "flags": [
-    "Asks for 6 months; he's free about 3",
-    "Mentions final-year students or graduates; check eligibility"
-   ],
-   "score": 35
-  },
-  {
-   "id": "smartrecruiters:grab:744000163097779",
-   "title": "Intern [GIP] - Research & Data Analytics",
-   "company": "Grab",
-   "location": "Jakarta, Indonesia",
-   "url": "https://jobs.smartrecruiters.com/Grab/744000163097779-intern-gip-research-data-analytics",
-   "source": "smartrecruiters",
-   "posted_at": "2026-11-22T17:12:11+00:00",
-   "text": "Job Description\nGrab Internship Program Overview: \n The Grab Internship Program offers students and recent graduates the opportunity to work alongside teams driving Southeast Asia's leading everyday superapp. As an intern, you will not just observe—you will actively contribute to real business challenges, partner with cross-functional teams, and gain hands-on experience in how large-scale, tech-enabled operations run. Throughout the program, you will receive mentorship, project ownership, and exposure to Grab's culture of problem-solving and social impact.\n Be a part of an exciting internship from Jan - June 2027. Work placement may vary across Indonesia, ie, Jakarta, Medan, Surabaya, Bali, Semarang, Yogyakarta or where Grab operates.\n Get to Know the Role \n In this role, you will bridge market reality and data-driven product strategy. You will conduct primary and secondary market research, analyze large-scale datasets, and evaluate program performance across our core verticals (Mobility, Deliveries, and Financial Services). Your insights will directly influence upcoming feature developments, pilot launches, and business operations.\n The Critical Tasks You Will Perform \n Market & Product Research: Design and run qualitative and quantitative research studies (surveys, user interviews, competitive benchmarking) to identify user needs and market opportunities.\n Data Exploration & Analysis: Extract, clean, and analyze datasets to monitor key performance metrics, spot operational trends, and diagnose business anomalies.\n Actionable Insights & Recommendations: Translate raw findings into clear, structured reports, decks, and recommendations for product managers and business leads.\n Experimentation & Program Support: Support the pilot rollout of new product features or operational programs by tracking feedback and evaluating post-launch adoption.\n Dashboard & Reporting Hygiene: Assist in maintaining team tracking dashboards and data spreadsheets to keep business metrics transparent and accessible.\nQualifications\nWhat Essential Skills You Will Need \n Minimum GPA of 3.25/4.00\n Final-year student or fresh graduate with a Bachelor's degree in Economics, Statistics, Mathematics, Industrial Engineering, Business/Management, Computer Science, or a related quantitative field.\n Demonstrated ability to structure ambiguous business questions, interpret numbers, and draw logical conclusions from data.\n Strong hands-on capabilities in Microsoft Excel or Google Sheets (e.g., Pivot Tables, complex lookup formulas, data aggregation).\n Hands-on experience or coursework with SQL, Python, or R for data analysis.\n Familiarity with data visualization platforms (e.g., Tableau, Power BI, Looker Studio, Metabase).\n Strong written and verbal communication skills in both English and Bahasa Indonesia, with the ability to summarize findings clearly in slides/documents.\n Proactive mindset, eager to learn on the ground, comfortable collaborating across cross-functional teams, and committed to a full-time onsite internship\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For at Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nation",
-   "origin": "Grab",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T12:47:05+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "tech",
-   "timing": "long",
-   "flags": [
-    "Asks for 6 months; he's free about 3",
-    "Mentions final-year students or graduates; check eligibility"
-   ],
-   "score": 35
   },
   {
    "id": "smartrecruiters:grab:744000164490580",
@@ -1035,6 +899,31 @@
    "score": 24
   },
   {
+   "id": "successfactors:careers.ey.com:1427779133",
+   "title": "Climate Change and Sustainability Services - Associate",
+   "company": "EY",
+   "location": "Jakarta, ID, 12190",
+   "url": "https://careers.ey.com/ey/job/Jakarta-Climate-Change-and-Sustainability-Services-Associate-12190/1427779133/",
+   "source": "successfactors",
+   "posted_at": null,
+   "text": "EY’s global Climate Change and Sustainability Services (CCaSS) teams understand the evolving pressures surrounding sustainability and climate-related issues. As a response, CCaSS helps companies navigate these challenges by understanding and evaluating broader impacts and outcomes, identifying opportunities, and supporting the reporting of non-financial performance risks to their stakeholders. Our professionals are highly qualified and trained, with deep industry knowledge and a global presence. \n Join EY Indonesia’s CCaSS to be a member of a multidisciplinary team working to empower clients in understanding and managing their environmental and social impacts, as well as the risks and opportunities arising from climate change and sustainability issues. With long-term experience in the Indonesian market as sustainability professionals, being a part of the team will enable you to experience continuous professional development through diverse experiences, world-class learning, and individually tailored coaching. That’s how we develop outstanding leaders to deliver on our promises to our stakeholders, and in so doing, play a critical role in building a better working world for our people, our clients, and our communities.\n About the opportunity \n CCaSS is part of our Assurance group, which is one of the most trusted, respected, and influential organizations in the industry. As part of our team, you can take part in both advisory and assurance engagements, both enabling institutional progress in sustainability and ensuring the integrity of critical sustainability-related information. Our services span climate and decarbonization, sustainability, environment, health and safety (EHS), as well as sustainability reporting and assurance. \n Your key responsibilities \n You’ll spend most of your time assisting clients to identify, measure, and manage impact, risks, and opportunities as they transition their organizations in alignment with global and national climate ambitions. As a sustainability practitioner, the development of your skills and capabilities are important to us amid rapidly expanding science and knowledge in sustainability. You will also actively contribute to the growth and development of the CCaSS practice by taking operational responsibility and accountability for engagement team support and delivery. \n Skills and attributes for success  \n Assisting, analyzing, and conducting customized research to support clients in sustainability/ESG transformation, decarbonization, climate change risks and opportunities, EHS, sustainability reporting and other related services.\n Supporting and conducting assurance engagements over non-financial information and sustainability disclosures, including reporting prepared in accordance with GRI Standards, IFRS S1 and S2, TCFD, SASB, and other relevant frameworks.\n Assisting clients in enhancing their sustainability reporting through materiality assessments, gap assessments against applicable reporting standards and frameworks, benchmarking analyses, and recommendations to strengthen reporting processes, governance, risk management, and internal controls.\n Maintaining strong working relationships with key business decision-makers, both internally and externally.\n Communicating EY’s scope of services and supporting the delivery of CCaSS projects, with an emphasis on complex and/or specialized issues within assurance and advisory capacities.\n Identifying and communicating trends, developments, and key performance drivers relevant to clients, while demonstrating a deep understanding of the industry and marketplace.\n Supporting client relationships, business development activities, and account management initiatives through the development of thought leadership, client and internal materials, as well as training.\n To qualify for the role, you must have:  \n A Bachelor’s or Master’s degree in environmental studies /engineering /sustainable development /management or business with a sustainability ",
+   "origin": "EY",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 24
+  },
+  {
    "id": "successfactors:careers.ey.com:1243950601",
    "title": "Junior Consultant - Supply Chain & Operations",
    "company": "EY",
@@ -1059,31 +948,6 @@
    "flags": [
     "Mentions final-year students or graduates; check eligibility"
    ],
-   "score": 24
-  },
-  {
-   "id": "successfactors:careers.ey.com:1427779133",
-   "title": "Climate Change and Sustainability Services - Associate",
-   "company": "EY",
-   "location": "Jakarta, ID, 12190",
-   "url": "https://careers.ey.com/ey/job/Jakarta-Climate-Change-and-Sustainability-Services-Associate-12190/1427779133/",
-   "source": "successfactors",
-   "posted_at": null,
-   "text": "EY’s global Climate Change and Sustainability Services (CCaSS) teams understand the evolving pressures surrounding sustainability and climate-related issues. As a response, CCaSS helps companies navigate these challenges by understanding and evaluating broader impacts and outcomes, identifying opportunities, and supporting the reporting of non-financial performance risks to their stakeholders. Our professionals are highly qualified and trained, with deep industry knowledge and a global presence. \n Join EY Indonesia’s CCaSS to be a member of a multidisciplinary team working to empower clients in understanding and managing their environmental and social impacts, as well as the risks and opportunities arising from climate change and sustainability issues. With long-term experience in the Indonesian market as sustainability professionals, being a part of the team will enable you to experience continuous professional development through diverse experiences, world-class learning, and individually tailored coaching. That’s how we develop outstanding leaders to deliver on our promises to our stakeholders, and in so doing, play a critical role in building a better working world for our people, our clients, and our communities.\n About the opportunity \n CCaSS is part of our Assurance group, which is one of the most trusted, respected, and influential organizations in the industry. As part of our team, you can take part in both advisory and assurance engagements, both enabling institutional progress in sustainability and ensuring the integrity of critical sustainability-related information. Our services span climate and decarbonization, sustainability, environment, health and safety (EHS), as well as sustainability reporting and assurance. \n Your key responsibilities \n You’ll spend most of your time assisting clients to identify, measure, and manage impact, risks, and opportunities as they transition their organizations in alignment with global and national climate ambitions. As a sustainability practitioner, the development of your skills and capabilities are important to us amid rapidly expanding science and knowledge in sustainability. You will also actively contribute to the growth and development of the CCaSS practice by taking operational responsibility and accountability for engagement team support and delivery. \n Skills and attributes for success  \n Assisting, analyzing, and conducting customized research to support clients in sustainability/ESG transformation, decarbonization, climate change risks and opportunities, EHS, sustainability reporting and other related services.\n Supporting and conducting assurance engagements over non-financial information and sustainability disclosures, including reporting prepared in accordance with GRI Standards, IFRS S1 and S2, TCFD, SASB, and other relevant frameworks.\n Assisting clients in enhancing their sustainability reporting through materiality assessments, gap assessments against applicable reporting standards and frameworks, benchmarking analyses, and recommendations to strengthen reporting processes, governance, risk management, and internal controls.\n Maintaining strong working relationships with key business decision-makers, both internally and externally.\n Communicating EY’s scope of services and supporting the delivery of CCaSS projects, with an emphasis on complex and/or specialized issues within assurance and advisory capacities.\n Identifying and communicating trends, developments, and key performance drivers relevant to clients, while demonstrating a deep understanding of the industry and marketplace.\n Supporting client relationships, business development activities, and account management initiatives through the development of thought leadership, client and internal materials, as well as training.\n To qualify for the role, you must have:  \n A Bachelor’s or Master’s degree in environmental studies /engineering /sustainable development /management or business with a sustainability ",
-   "origin": "EY",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [],
    "score": 24
   },
   {
@@ -1249,7 +1113,7 @@
    "location": "JAKARTA GENERAL OFFICE",
    "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-GENERAL-OFFICE/P-G-Indonesia-Management-Internship---SALES_R000162235",
    "source": "workday",
-   "posted_at": "2026-11-05T03:17:09+00:00",
+   "posted_at": "2026-11-06T03:32:48+00:00",
    "text": "",
    "origin": "P&G",
    "where": "jakarta",
@@ -1274,7 +1138,7 @@
    "location": "JAKARTA PLANT",
    "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-PLANT/P-G-Indonesia-Management-Internship---PRODUCT-SUPPLY_R000162231",
    "source": "workday",
-   "posted_at": "2026-11-05T03:17:18+00:00",
+   "posted_at": "2026-11-06T03:32:57+00:00",
    "text": "",
    "origin": "P&G",
    "where": "jakarta",
@@ -1299,7 +1163,7 @@
    "location": "JAKARTA PLANT",
    "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-PLANT/PRIMA-Internship-Program_R000160622",
    "source": "workday",
-   "posted_at": "2026-11-20T03:17:27+00:00",
+   "posted_at": "2026-11-20T03:33:06+00:00",
    "text": "",
    "origin": "P&G",
    "where": "jakarta",
@@ -1324,7 +1188,7 @@
    "location": "JAKARTA GENERAL OFFICE",
    "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-GENERAL-OFFICE/PEAKathon-2026---Business-Case-Competition---Management-Internship-Pathway_R000162972",
    "source": "workday",
-   "posted_at": "2026-11-19T03:17:36+00:00",
+   "posted_at": "2026-11-19T03:33:15+00:00",
    "text": "",
    "origin": "P&G",
    "where": "jakarta",
@@ -1451,60 +1315,6 @@
    "score": 10
   },
   {
-   "id": "smartrecruiters:grab:744000159780229",
-   "title": "Fleet Assessor Associate",
-   "company": "Grab",
-   "location": "BSD, Tangerang, Indonesia, BSD, Tangerang",
-   "url": "https://jobs.smartrecruiters.com/Grab/744000159780229-fleet-assessor-associate",
-   "source": "smartrecruiters",
-   "posted_at": "2026-11-05T04:27:07+00:00",
-   "text": "Job Description\nGet to Know the Team \n We are Grab Rentals ID. We provide fleet supply to Grab, serving the non bank-able partner to work as Grab's driver-partner. In the Fleet team, we identify opportunities to maintain the competitive cost to serve through maintenance strategy, strategic partnership and excellence process in vehicle operating process. We are serving 11 cities and in Jabodetabek we have 5 different pool locations.\n Get to Know the Role \n We are seeking a Fleet Assessor Associate to join our team in our BSD Pool, Tangerang, Indonesia. In this role, you will be responsible for conducting comprehensive assessments and inspections of fleet vehicles to ensure compliance with maintenance standards, safety regulations, and operational requirements. You will play a critical role in maintaining the integrity and performance of our fleet operations through evaluation and documentation. You will report to the Assistant Manager of Fleet Insurance & Disposal.\n The Critical Tasks You Will Perform \n Conduct assessments of vehicle condition, performance, and maintenance needs using diagnostic tools and established safety standards.\n Promptly detect mechanical issues, wear, and potential safety risks to support interventions.\n Ensure all fleet vehicles align with industry safety regulations and organizational policies.\n Systematically organize and update inspection data and findings within fleet management systems for complete transparency.\n Track operational patterns to uncover opportunities for fleet-wide efficiency, safety enhancements, and preventative care.\n Share diagnostic findings and recommended corrective actions openly with team members to resolve issues.\n Manage inspection schedules thoughtfully to ensure all evaluations are completed within agreed-upon timelines.\n Prepare clear, accessible reports and presentations that support informed decision-making across diverse organizational teams.\nQualifications\nWhat Essential Skills You Will Need \n Bachelor's degree in Automotive / Mechanical Engineering, Business Administration or related technical field.\n At least 3 years of experience in fleet assessment, vehicle operations, or structured vehicle inspections.\n Comfortable understanding automotive systems, troubleshooting mechanical issues, and operating diagnostic tools safely.\n Working knowledge of vehicle maintenance standards, safety guidelines, and compliance frameworks.\n Proficiency in navigating fleet management platforms, logging inspection data, and using workplace computer systems.\n High level of accuracy and care when evaluating vehicles, tracking findings, and organizing records.\n Willing to be based in BSD Pool, Tangerang.\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
-   "origin": "Grab",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [
-    "Asks for 3+ years of experience"
-   ],
-   "score": 9
-  },
-  {
-   "id": "lever:lalamove:c92476da-6e88-4fb5-804c-229f3909e603",
-   "title": "Driver Operations Associate (Longhaul Delivery)",
-   "company": "Lalamove",
-   "location": "Jakarta; ID",
-   "url": "https://jobs.lever.co/lalamove/c92476da-6e88-4fb5-804c-229f3909e603",
-   "source": "lever",
-   "posted_at": "2026-11-05T10:23:53+00:00",
-   "text": "What you'll do\nMonitor and analyze daily, weekly, and monthly metrics performance\n Create and execute driver activation initiatives to increase active drivers, including communications, campaign, incentives, bonuses.\n Work closely with Demand teams to ensure order fulfillment, projects & maintain supply reliability.\n Monitor active driver performance and provide insight & recommendation to improve supply which includes, but not limited to, long-distance delivery performance\n Lead a small team to achieve metrics targets and deliver excellent execution.\n Initiate driver engagement initiatives such as: (targeted communication, incentives, or campaigns) to improve order response rate / fulfillment\nWhat we seek\nStrong communication and interpersonal skills.\n Analytic and problem-solving mindset with the ability to act quickly on operational issues.\n Ability to multitask and thrive in a fast-paced environment.\n Strong sense of ownership, attention to detail, and ability to collaborate across teams.\n Comfortable communicating with drivers.\nWhat you'll need\nBachelor’s degree from a reputable university, preferably in Management, Operations, or related fields.\n Minimum 1-2 years of experience in operations, logistics, supply management, ride-hailing or related industries\n Good written and verbal communication skills in English.\n Proficiency in Google Spreadsheets and Slides.\nTo all candidates- Lalamove respects your privacy and is committed to protecting your personal data.\nThis Notice will inform you how we will use your personal data, explain your privacy rights and the protection you have by the law when you apply to join us. Please take time to read and understand this Notice. Candidate Privacy Notice: https://www.lalamove.com/en-hk/candidate-privacy-notice\n\nUntuk semua kandidat- Lalamove menghormati privasi Anda dan berkomitmen untuk melindungi data pribadi Anda. Pemberitahuan ini akan memberi tahu Anda bagaimana kami akan menggunakan data pribadi Anda, menjelaskan hak privasi Anda dan perlindungan hukum yang Anda miliki saat Anda mendaftar untuk bergabung dengan kami. Mohon luangkan waktu untuk membaca dan memahami Pemberitahuan ini. Pemberitahuan Privasi Kandidat: https://www.lalamove.com/id/candidate-privacy-notice",
-   "origin": "Lalamove",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [
-    "Asks for 2+ years of experience"
-   ],
-   "score": 9
-  },
-  {
    "id": "smartrecruiters:grab:744000156278269",
    "title": "Financial, Planning and Analysis Associate",
    "company": "Grab",
@@ -1522,7 +1332,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 47 days ago"
+    "Posted 48 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1547,7 +1357,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 54 days ago"
+    "Posted 55 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1629,7 +1439,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 64 days ago"
+    "Posted 65 days ago"
    ],
    "category": "other",
    "timing": "good",
@@ -1656,7 +1466,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 40 days ago"
+    "Posted 41 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1666,86 +1476,29 @@
    "score": 1
   },
   {
-   "id": "smartrecruiters:grab:744000163097839",
-   "title": "Intern [GIP] - Commercial & Business Development",
+   "id": "smartrecruiters:grab:744000159780229",
+   "title": "Fleet Assessor Associate",
    "company": "Grab",
-   "location": "Jakarta, Indonesia",
-   "url": "https://jobs.smartrecruiters.com/Grab/744000163097839-intern-gip-commercial-business-development",
+   "location": "BSD, Tangerang, Indonesia, BSD, Tangerang",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000159780229-fleet-assessor-associate",
    "source": "smartrecruiters",
-   "posted_at": "2026-11-22T17:15:18+00:00",
-   "text": "Job Description\nGrab Internship Program Overview: \n The Grab Internship Program offers students and recent graduates the opportunity to work alongside teams driving Southeast Asia's leading everyday superapp. As an intern, you will not just observe—you will actively contribute to real business challenges, partner with cross-functional teams, and gain hands-on experience in how large-scale, tech-enabled operations run. Throughout the program, you will receive mentorship, project ownership, and exposure to Grab's culture of problem-solving and social impact.\n Be a part of an exciting internship from Jan - June 2027. Work placement may vary across Indonesia, ie, Jakarta, Medan, Surabaya, Bali, Semarang, Yogyakarta or where Grab operates.\n Get to Know the Role \n We are seeking energetic, relationship-oriented, and commercially savvy interns to join our Commercial & Business Development talent pool. In this role, you will support teams responsible for acquiring, onboarding, and growing our partner ecosystem (merchants, corporate clients, advertisers, and strategic brand partners). You will assist in market research, lead generation, partner pitch preparations, and campaign execution to help drive top-line business growth across Grab's verticals.\n The Critical Tasks You Will Perform \n Find New Business Opportunities (Lead Generation): Research market trends and competitors to identify potential partners and business leads across various industries.\n Pitch & Proposal Support: Support the team in building presentation decks and partnership proposals for prospective clients and merchant partners.\n Coordinate Partner Onboarding: Help guide new partners through the signup process, manage basic contract paperwork, and ensure their accounts get set up smoothly.\n Track Campaign Performance: Monitor promotional campaigns, track key numbers (like sales, voucher redemptions, and ROI), and compile summary reports on how campaigns performed.\n Keep Data & Pipelines Organized: Maintain up-to-date records of leads, meeting notes, and deal progress in our internal tracking sheets and CRM tools.\nQualifications\nWhat Essential Skills You Will Need \n Minimum GPA of 3.25/4.00\n Final-year student or fresh graduate with a Bachelor's or Master's degree in Business, Management, Economics, Marketing, Communications, International Relations, or a related field.\n Strong interpersonal, negotiation, and verbal/written communication skills (both in English and Bahasa Indonesia).\n Commercial curiosity with an analytical approach to evaluating business numbers and customer trends.\n High resilience, self-motivation, and comfort in reaching out to internal and external stakeholders.\n Proficiency in presentation and spreadsheet tools (Google Slides/Sheets or MS PowerPoint/Excel).\n Available for a full-time commitment during the internship period\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer our Interns:\n Comprehensive training and personal development programs: You will develop your soft skills and hard skills curated for you\n Mentoring by the Grab Leaders: You will be accompanied by a team of experienced leaders during the internship program\n Government Medical benefit: We have you covered with 3 BPJAMSOSTEK programs\n Engagement and networking activities: You will participate in fun & interactive engagements that not only entertain but also provide valuable networking opportunities\n Balancing personal commitments and life's demands are made easier with our Flex Work arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them",
+   "posted_at": "2026-11-05T04:27:07+00:00",
+   "text": "Job Description\nGet to Know the Team \n We are Grab Rentals ID. We provide fleet supply to Grab, serving the non bank-able partner to work as Grab's driver-partner. In the Fleet team, we identify opportunities to maintain the competitive cost to serve through maintenance strategy, strategic partnership and excellence process in vehicle operating process. We are serving 11 cities and in Jabodetabek we have 5 different pool locations.\n Get to Know the Role \n We are seeking a Fleet Assessor Associate to join our team in our BSD Pool, Tangerang, Indonesia. In this role, you will be responsible for conducting comprehensive assessments and inspections of fleet vehicles to ensure compliance with maintenance standards, safety regulations, and operational requirements. You will play a critical role in maintaining the integrity and performance of our fleet operations through evaluation and documentation. You will report to the Assistant Manager of Fleet Insurance & Disposal.\n The Critical Tasks You Will Perform \n Conduct assessments of vehicle condition, performance, and maintenance needs using diagnostic tools and established safety standards.\n Promptly detect mechanical issues, wear, and potential safety risks to support interventions.\n Ensure all fleet vehicles align with industry safety regulations and organizational policies.\n Systematically organize and update inspection data and findings within fleet management systems for complete transparency.\n Track operational patterns to uncover opportunities for fleet-wide efficiency, safety enhancements, and preventative care.\n Share diagnostic findings and recommended corrective actions openly with team members to resolve issues.\n Manage inspection schedules thoughtfully to ensure all evaluations are completed within agreed-upon timelines.\n Prepare clear, accessible reports and presentations that support informed decision-making across diverse organizational teams.\nQualifications\nWhat Essential Skills You Will Need \n Bachelor's degree in Automotive / Mechanical Engineering, Business Administration or related technical field.\n At least 3 years of experience in fleet assessment, vehicle operations, or structured vehicle inspections.\n Comfortable understanding automotive systems, troubleshooting mechanical issues, and operating diagnostic tools safely.\n Working knowledge of vehicle maintenance standards, safety guidelines, and compliance frameworks.\n Proficiency in navigating fleet management platforms, logging inspection data, and using workplace computer systems.\n High level of accuracy and care when evaluating vehicles, tracking findings, and organizing records.\n Willing to be based in BSD Pool, Tangerang.\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
    "origin": "Grab",
    "where": "jakarta",
    "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T12:47:05+00:00",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
    "is_new": false,
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Mentions a talent pool: may collect CVs rather than fill one role"
+    "Posted 31 days ago"
    ],
    "category": "other",
-   "timing": "long",
+   "timing": "unknown",
    "flags": [
-    "Asks for 6 months; he's free about 3",
-    "Mentions final-year students or graduates; check eligibility"
-   ],
-   "score": 0
-  },
-  {
-   "id": "smartrecruiters:grab:744000163097829",
-   "title": "Intern [GIP] - Corporate Functions",
-   "company": "Grab",
-   "location": "Jakarta, Indonesia",
-   "url": "https://jobs.smartrecruiters.com/Grab/744000163097829-intern-gip-corporate-functions",
-   "source": "smartrecruiters",
-   "posted_at": "2026-11-22T17:14:41+00:00",
-   "text": "Job Description\nGrab Internship Program Overview: \n The Grab Internship Program offers students and recent graduates the opportunity to work alongside teams driving Southeast Asia's leading everyday superapp. As an intern, you will not just observe—you will actively contribute to real business challenges, partner with cross-functional teams, and gain hands-on experience in how large-scale, tech-enabled operations run. Throughout the program, you will receive mentorship, project ownership, and exposure to Grab's culture of problem-solving and social impact.\n Be a part of an exciting internship from Jan - June 2027. Work placement may vary across Indonesia, ie, Jakarta, Medan, Surabaya, Bali, Semarang, Yogyakarta or where Grab operates.\n Get to Know the Role \n We are looking for proactive, detail-oriented, and communicative interns to join our Corporate Functions talent pool. In this role, you will be placed within one of our core corporate teams—such as People Operations / HR, Finance & Procurement, Corporate Affairs / Public Relations, Legal and Data Privacy Office. You will partner closely with business leaders and internal stakeholders to support administrative excellence, project coordination, and the smooth execution of organizational initiatives that keep Grab running effectively.\n The Critical Tasks You Will Perform \n Operational & Administrative Suppor t: Assist in day-to-day corporate operations, record keeping, workflow documentation, and vendor/contract administration within your assigned function.\n Data & Reporting Assistance: Help compile, track, and update internal databases, headcount trackers, budget sheets, or departmental performance dashboards.\n Cross-Functional Project Coordination: Support departmental projects, town halls, internal campaigns, or employee engagement initiatives by tracking action items and timelines.\n Stakeholder Communication: Draft internal memos, briefing decks, FAQs, or email communications tailored to internal Grabbers or external partners.\n Process Optimization Support: Identify opportunities to streamline administrative routines, reduce turnaround times, and improve internal service delivery.\nQualifications\nWhat Essential Skills You Will Need \n Minimum GPA of 3.25/4.00\n Final-year student or fresh graduate with a Bachelor's or Master's degree in Business Administration, Human Resources, Accounting, Finance, Law, Communications, Psychology, or a related discipline.\n Strong interpersonal and organizational skills with high attention to detail.\n Clear and professional verbal and written communication skills (in English and Bahasa Indonesia).\n Strong sense of discretion and integrity when handling sensitive or confidential corporate data.\n Proficiency in standard productivity tools (Google Workspace: Docs, Sheets, Slides, or Microsoft Office).\n Available for a full-time commitment during the internship period\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer our Interns:\n Comprehensive training and personal development programs: You will develop your soft skills and hard skills curated for you\n Mentoring by the Grab Leaders: You will be accompanied by a team of experienced leaders during the internship program\n Government Medical benefit: We have you covered with 3 BPJAMSOSTEK programs\n Engagement and networking activities: You will participate in fun & interactive engagements that not only entertain but also provide valuable networking opportunities\n Balancing personal commitments and life's demands are made easier with our Flex Work arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or dis",
-   "origin": "Grab",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T12:47:05+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "medium",
-   "ghost_reasons": [
-    "Mentions a talent pool: may collect CVs rather than fill one role"
-   ],
-   "category": "other",
-   "timing": "long",
-   "flags": [
-    "Asks for 6 months; he's free about 3",
-    "Mentions final-year students or graduates; check eligibility"
-   ],
-   "score": 0
-  },
-  {
-   "id": "smartrecruiters:grab:744000163097819",
-   "title": "Intern [GIP] - Operations, Project & Process Management",
-   "company": "Grab",
-   "location": "Jakarta, Indonesia",
-   "url": "https://jobs.smartrecruiters.com/Grab/744000163097819-intern-gip-operations-project-process-management",
-   "source": "smartrecruiters",
-   "posted_at": "2026-11-22T17:13:31+00:00",
-   "text": "Job Description\nGrab Internship Program Overview: \n The Grab Internship Program offers students and recent graduates the opportunity to work alongside teams driving Southeast Asia's leading everyday superapp. As an intern, you will not just observe—you will actively contribute to real business challenges, partner with cross-functional teams, and gain hands-on experience in how large-scale, tech-enabled operations run. Throughout the program, you will receive mentorship, project ownership, and exposure to Grab's culture of problem-solving and social impact.\n Be a part of an exciting internship from Jan - June 2027. Work placement may vary across Indonesia, ie, Jakarta, Medan, Surabaya, Bali, Semarang, Yogyakarta or where Grab operates.\n Get to Know the Role \n We are seeking proactive, structured, and curious interns to join our Operations, Project & Process Management talent pool. In this role, you will support teams in optimizing daily operational workflows, driving project milestones, and identifying opportunities to enhance efficiency across business units (e.g., Deliveries, Mobility, Merchant Operations, or Central Operations). You will help transform data and operational observations into structured processes and actionable improvements.\n The Critical Tasks You Will Perform \n Project Tracking & Execution: Assist project leads in coordinating timelines, tracking deliverables, and monitoring project milestones across cross-functional stakeholders.\n Process Review & Mapping: Document current standard operating procedures (SOPs), map end-to-end workflows, and help identify operational bottlenecks or inefficiencies.\n Operational Data Support: Collect, clean, and organize operational performance metrics to track baseline SLAs, KPI health, and process turnaround times.\n Continuous Improvement Support: Support the rollout of operational enhancement initiatives, pilot programs, or operational tools designed to improve user or partner experiences.\n Stakeholder Coordination: Coordinate regular check-ins, prepare meeting notes, track action items, and synthesize operational updates into structured decks or summaries.\nQualifications\nWhat Essential Skills You Will Need \n Minimum GPA of 3.25/4.00\n Final-year student or fresh graduate with a Bachelor's degree in Business Administration, Industrial Engineering, Operations Management, Management Information Systems, or a related field.\n Strong structured thinking and problem-solving mindset with high attention to detail.\n Solid written and verbal communication skills to work effectively with diverse teams.\n Proficiency in productivity and collaboration tools (Google Workspace: Sheets/Docs/Slides, or MS Excel/PowerPoint).\n Familiarity with data analysis tools or visualization platforms (e.g., basic SQL, Tableau, Power BI).\n Adaptability and eagerness to learn fast in a dynamic, fast-paced environment.\n Available for a full-time commitment during the internship period .\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer our Interns:\n Comprehensive training and personal development programs: You will develop your soft skills and hard skills curated for you\n Mentoring by the Grab Leaders: You will be accompanied by a team of experienced leaders during the internship program\n Government Medical benefit: We have you covered with 3 BPJAMSOSTEK programs\n Engagement and networking activities: You will participate in fun & interactive engagements that not only entertain but also provide valuable networking opportunities\n Balancing personal commitments and life's demands are made easier with our Flex Work arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, f",
-   "origin": "Grab",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T12:47:05+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "medium",
-   "ghost_reasons": [
-    "Mentions a talent pool: may collect CVs rather than fill one role"
-   ],
-   "category": "other",
-   "timing": "long",
-   "flags": [
-    "Asks for 6 months; he's free about 3",
-    "Mentions final-year students or graduates; check eligibility"
+    "Asks for 3+ years of experience"
    ],
    "score": 0
   },
@@ -1767,7 +1520,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 37 days ago"
+    "Posted 38 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1794,7 +1547,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 44 days ago"
+    "Posted 45 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1821,7 +1574,34 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 211 days ago"
+    "Posted 212 days ago"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [
+    "Asks for 2+ years of experience"
+   ],
+   "score": 0
+  },
+  {
+   "id": "lever:lalamove:c92476da-6e88-4fb5-804c-229f3909e603",
+   "title": "Driver Operations Associate (Longhaul Delivery)",
+   "company": "Lalamove",
+   "location": "Jakarta; ID",
+   "url": "https://jobs.lever.co/lalamove/c92476da-6e88-4fb5-804c-229f3909e603",
+   "source": "lever",
+   "posted_at": "2026-11-05T10:23:53+00:00",
+   "text": "What you'll do\nMonitor and analyze daily, weekly, and monthly metrics performance\n Create and execute driver activation initiatives to increase active drivers, including communications, campaign, incentives, bonuses.\n Work closely with Demand teams to ensure order fulfillment, projects & maintain supply reliability.\n Monitor active driver performance and provide insight & recommendation to improve supply which includes, but not limited to, long-distance delivery performance\n Lead a small team to achieve metrics targets and deliver excellent execution.\n Initiate driver engagement initiatives such as: (targeted communication, incentives, or campaigns) to improve order response rate / fulfillment\nWhat we seek\nStrong communication and interpersonal skills.\n Analytic and problem-solving mindset with the ability to act quickly on operational issues.\n Ability to multitask and thrive in a fast-paced environment.\n Strong sense of ownership, attention to detail, and ability to collaborate across teams.\n Comfortable communicating with drivers.\nWhat you'll need\nBachelor’s degree from a reputable university, preferably in Management, Operations, or related fields.\n Minimum 1-2 years of experience in operations, logistics, supply management, ride-hailing or related industries\n Good written and verbal communication skills in English.\n Proficiency in Google Spreadsheets and Slides.\nTo all candidates- Lalamove respects your privacy and is committed to protecting your personal data.\nThis Notice will inform you how we will use your personal data, explain your privacy rights and the protection you have by the law when you apply to join us. Please take time to read and understand this Notice. Candidate Privacy Notice: https://www.lalamove.com/en-hk/candidate-privacy-notice\n\nUntuk semua kandidat- Lalamove menghormati privasi Anda dan berkomitmen untuk melindungi data pribadi Anda. Pemberitahuan ini akan memberi tahu Anda bagaimana kami akan menggunakan data pribadi Anda, menjelaskan hak privasi Anda dan perlindungan hukum yang Anda miliki saat Anda mendaftar untuk bergabung dengan kami. Mohon luangkan waktu untuk membaca dan memahami Pemberitahuan ini. Pemberitahuan Privasi Kandidat: https://www.lalamove.com/id/candidate-privacy-notice",
+   "origin": "Lalamove",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "medium",
+   "ghost_reasons": [
+    "Posted 31 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1848,7 +1628,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 2056 days ago"
+    "Posted 2057 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1875,7 +1655,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 38 days ago"
+    "Posted 39 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1957,7 +1737,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 33 days ago"
+    "Posted 34 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1984,7 +1764,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 419 days ago"
+    "Posted 420 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -2011,7 +1791,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 46 days ago"
+    "Posted 47 days ago"
    ],
    "category": "other",
    "timing": "long",
@@ -2061,6 +1841,60 @@
   },
   {
    "ids": [
+    "smartrecruiters:grab:744000163097839"
+   ],
+   "company": "Grab",
+   "title": "Intern [GIP] - Commercial & Business Development",
+   "closed_at": "2026-12-07T03:32:31+00:00",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000163097839-intern-gip-commercial-business-development"
+  },
+  {
+   "ids": [
+    "smartrecruiters:grab:744000163097829"
+   ],
+   "company": "Grab",
+   "title": "Intern [GIP] - Corporate Functions",
+   "closed_at": "2026-12-07T03:32:31+00:00",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000163097829-intern-gip-corporate-functions"
+  },
+  {
+   "ids": [
+    "smartrecruiters:grab:744000163097819"
+   ],
+   "company": "Grab",
+   "title": "Intern [GIP] - Operations, Project & Process Management",
+   "closed_at": "2026-12-07T03:32:31+00:00",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000163097819-intern-gip-operations-project-process-management"
+  },
+  {
+   "ids": [
+    "smartrecruiters:grab:744000163097869"
+   ],
+   "company": "Grab",
+   "title": "Intern [GIP] - Product Management & Product Design",
+   "closed_at": "2026-12-07T03:32:31+00:00",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000163097869-intern-gip-product-management-product-design"
+  },
+  {
+   "ids": [
+    "smartrecruiters:grab:744000163097779"
+   ],
+   "company": "Grab",
+   "title": "Intern [GIP] - Research & Data Analytics",
+   "closed_at": "2026-12-07T03:32:31+00:00",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000163097779-intern-gip-research-data-analytics"
+  },
+  {
+   "ids": [
+    "smartrecruiters:grab:744000163097849"
+   ],
+   "company": "Grab",
+   "title": "Intern [GIP] - Tech Engineering",
+   "closed_at": "2026-12-07T03:32:31+00:00",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000163097849-intern-gip-tech-engineering"
+  },
+  {
+   "ids": [
     "smartrecruiters:grab:744000152827460"
    ],
    "company": "Grab",
@@ -2079,12 +1913,12 @@
   },
   {
    "ids": [
-    "workday:motorolasolutions:R68934"
+    "lever:kogan:2a0b552a-2fa8-494c-8d5a-2ca42f91051f"
    ],
-   "company": "Motorola Solutions",
-   "title": "Graduate Engineer",
-   "closed_at": "2026-12-06T03:17:05+00:00",
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Melbourne-Australia/Graduate-Engineer_R68934"
+   "company": "Kogan",
+   "title": "AI Intern",
+   "closed_at": "2026-12-07T03:32:31+00:00",
+   "url": "https://jobs.lever.co/kogan/2a0b552a-2fa8-494c-8d5a-2ca42f91051f"
   },
   {
    "ids": [
