@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-07T03:32:31+00:00",
+ "generated_at": "2026-12-08T07:44:22+00:00",
  "counts": {
-  "postings_scanned": 6805,
-  "internships": 47,
+  "postings_scanned": 6793,
+  "internships": 50,
   "cyber": 2,
   "tech": 4,
-  "jakarta": 41,
+  "jakarta": 44,
   "melbourne": 5,
   "remote": 1,
   "by_type": {
-   "internship": 19,
-   "entry": 28,
+   "internship": 20,
+   "entry": 30,
    "student": 0,
    "volunteer": 0
   },
-  "new": 0
+  "new": 5
  },
  "sources": [
   {
@@ -46,23 +46,23 @@
    "ats": "greenhouse",
    "slug": "agoda",
    "ok": true,
-   "postings": 322,
+   "postings": 309,
    "error": null
   },
   {
    "company": "AIA",
    "ats": "workday",
    "slug": "aia|wd3|External",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://aia.wd3.myworkdayjobs.com/wday/cxs/aia/External/jobs) (https://aia.wd3.myworkdayjobs.com/wday/cxs/aia/External/jobs)"
   },
   {
    "company": "Airwallex",
    "ats": "ashby",
    "slug": "airwallex",
    "ok": true,
-   "postings": 519,
+   "postings": 513,
    "error": null
   },
   {
@@ -86,7 +86,7 @@
    "ats": "amazon",
    "slug": "amazon",
    "ok": true,
-   "postings": 98,
+   "postings": 102,
    "error": null
   },
   {
@@ -94,7 +94,7 @@
    "ats": "remoteboard",
    "slug": "arbeitnow",
    "ok": true,
-   "postings": 116,
+   "postings": 113,
    "error": null
   },
   {
@@ -118,7 +118,7 @@
    "ats": "greenhouse",
    "slug": "binance",
    "ok": true,
-   "postings": 222,
+   "postings": 227,
    "error": null
   },
   {
@@ -142,7 +142,7 @@
    "ats": "greenhouse",
    "slug": "block",
    "ok": true,
-   "postings": 178,
+   "postings": 177,
    "error": null
   },
   {
@@ -150,7 +150,7 @@
    "ats": "teamtailor",
    "slug": "bobobox",
    "ok": true,
-   "postings": 47,
+   "postings": 45,
    "error": null
   },
   {
@@ -166,7 +166,7 @@
    "ats": "smartrecruiters",
    "slug": "canva",
    "ok": true,
-   "postings": 36,
+   "postings": 37,
    "error": null
   },
   {
@@ -174,7 +174,7 @@
    "ats": "smartrecruiters",
    "slug": "carsales",
    "ok": true,
-   "postings": 10,
+   "postings": 11,
    "error": null
   },
   {
@@ -182,7 +182,7 @@
    "ats": "greenhouse",
    "slug": "cultureamp",
    "ok": true,
-   "postings": 22,
+   "postings": 21,
    "error": null
   },
   {
@@ -190,7 +190,7 @@
    "ats": "greenhouse",
    "slug": "datadog",
    "ok": true,
-   "postings": 391,
+   "postings": 390,
    "error": null
   },
   {
@@ -230,7 +230,7 @@
    "ats": "smartrecruiters",
    "slug": "grab",
    "ok": true,
-   "postings": 427,
+   "postings": 428,
    "error": null
   },
   {
@@ -310,7 +310,7 @@
    "ats": "lever",
    "slug": "lalamove",
    "ok": true,
-   "postings": 137,
+   "postings": 138,
    "error": null
   },
   {
@@ -325,9 +325,9 @@
    "company": "Manulife",
    "ats": "workday",
    "slug": "manulife|wd3|MFCJH_Jobs",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://manulife.wd3.myworkdayjobs.com/wday/cxs/manulife/MFCJH_Jobs/jobs) (https://manulife.wd3.myworkdayjobs.com/wday/cxs/manulife/MFCJH_Jobs/jobs)"
   },
   {
    "company": "Mastercard",
@@ -342,7 +342,7 @@
    "ats": "greenhouse",
    "slug": "mongodb",
    "ok": true,
-   "postings": 432,
+   "postings": 435,
    "error": null
   },
   {
@@ -366,7 +366,7 @@
    "ats": "lever",
    "slug": "nium",
    "ok": true,
-   "postings": 39,
+   "postings": 37,
    "error": null
   },
   {
@@ -374,7 +374,7 @@
    "ats": "greenhouse",
    "slug": "okx",
    "ok": true,
-   "postings": 400,
+   "postings": 408,
    "error": null
   },
   {
@@ -413,9 +413,9 @@
    "company": "Pfizer",
    "ats": "workday",
    "slug": "pfizer|wd1|PfizerCareers",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs) (https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs)"
+   "error": null
   },
   {
    "company": "PwC (campus)",
@@ -438,7 +438,7 @@
    "ats": "successfactors",
    "slug": "careers.reckitt.com",
    "ok": true,
-   "postings": 0,
+   "postings": 1,
    "error": null
   },
   {
@@ -454,7 +454,7 @@
    "ats": "remoteboard",
    "slug": "remoteok",
    "ok": true,
-   "postings": 4,
+   "postings": 3,
    "error": null
   },
   {
@@ -494,7 +494,7 @@
    "ats": "smartrecruiters",
    "slug": "seek",
    "ok": true,
-   "postings": 37,
+   "postings": 38,
    "error": null
   },
   {
@@ -502,7 +502,7 @@
    "ats": "ashby",
    "slug": "sophos",
    "ok": true,
-   "postings": 91,
+   "postings": 94,
    "error": null
   },
   {
@@ -518,7 +518,7 @@
    "ats": "greenhouse",
    "slug": "stripe",
    "ok": true,
-   "postings": 751,
+   "postings": 741,
    "error": null
   },
   {
@@ -541,9 +541,9 @@
    "company": "Visa",
    "ats": "workday",
    "slug": "visa|wd5|Visa",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs) (https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs)"
+   "error": null
   },
   {
    "company": "Xendit",
@@ -558,7 +558,7 @@
    "ats": "ashby",
    "slug": "xero",
    "ok": true,
-   "postings": 103,
+   "postings": 102,
    "error": null
   }
  ],
@@ -613,32 +613,7 @@
    "flags": [
     "Asks for 2+ years of experience"
    ],
-   "score": 69
-  },
-  {
-   "id": "amazon:10616252",
-   "title": "Critical Infrastructure Engineer Intern, Fielding Engineering",
-   "company": "PT Amazon Data Services Indonesia",
-   "location": "Jakarta, JABODETABEK, IDN; ID, Jakarta",
-   "url": "https://www.amazon.jobs/en/jobs/10616252/critical-infrastructure-engineer-intern-fielding-engineering",
-   "source": "amazon",
-   "posted_at": "2026-11-30T00:00:00+00:00",
-   "text": "*Internship period : 1 June 2027 to 4 Sep 2027\nEvery day across the world we develop the ideas, services and products that make life easier for tens of millions of customers, and make good things happen faster. From providing Earth’s Biggest Selection of products to developing ground breaking software and devices that change entire industries. Amazon is a place of invention and progressive thinking.\nAs a Critical Infrastructure Engineer Intern, you will engage with an experienced cross-disciplinary staff to provide full life-cycle support to AWS Data Centers from design inception through site improvement and maintenance. You will be the ‘go to’ engineering resource for your region when technical advice is needed, and will use your subject matter expertise and engage with diverse teams.\nEach day you will interact with different teams responsible for all aspects of the data centers. You will prioritize your activities to support data center capacity availability and safety focusing on the actions that are most impactful. You will have the opportunity to work on projects locally and globally.\nIf this sounds exciting to you - come build the future with us!\nKey job responsibilities\nPerform design and equipment submittal review for new Data Centers in your region.\nTroubleshoot, conduct Root Cause Analysis (RCA) and create Corrective Action (CA) documentation for site/equipment failures.\nDirectly support operational issues with ad-hoc training, complex operating procedure reviews, including critical equipment, and event support.\nInterface with internal data center design engineering team, server hardware team, environmental health and safety team to promote standards that maintain consistency and reliability in services delivered.\nWork on concurrent projects, sometimes in multiple geographical regions.\n#auta-idn #auta-asean - Currently pursuing Bachelor/Master degree\n- Studying Electrical Engineering, Mechanical Engineering or Structural Engineering or other equivalent technical discipline Previous knowledge of Power Systems, Fluid Dynamics and/or Thermodynamics\n- Candidates must be able to legally work in Indonesia\n- Candidates must be able to commit full-time internship\n- Excellent written and verbal English/Indonesian communication skills - Previous knowledge of HVAC systems Coursework in commercial/industrial power systems and/or mechanical systems\n- Experience using a variety of web based and other software tools for calculation and data processing\n- Strong analytic and problem-solving skills\nOur inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.",
-   "origin": "Amazon / AWS",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-12-01T10:57:34+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "tech",
-   "timing": "unknown",
-   "flags": [],
-   "score": 59
+   "score": 64
   },
   {
    "id": "successfactors:careers.ey.com:1073580001",
@@ -654,6 +629,31 @@
    "work_mode": "onsite",
    "role_type": "entry",
    "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "tech",
+   "timing": "unknown",
+   "flags": [],
+   "score": 54
+  },
+  {
+   "id": "amazon:10616252",
+   "title": "Critical Infrastructure Engineer Intern, Fielding Engineering",
+   "company": "PT Amazon Data Services Indonesia",
+   "location": "Jakarta, JABODETABEK, IDN; ID, Jakarta",
+   "url": "https://www.amazon.jobs/en/jobs/10616252/critical-infrastructure-engineer-intern-fielding-engineering",
+   "source": "amazon",
+   "posted_at": "2026-11-30T00:00:00+00:00",
+   "text": "*Internship period : 1 June 2027 to 4 Sep 2027\nEvery day across the world we develop the ideas, services and products that make life easier for tens of millions of customers, and make good things happen faster. From providing Earth’s Biggest Selection of products to developing ground breaking software and devices that change entire industries. Amazon is a place of invention and progressive thinking.\nAs a Critical Infrastructure Engineer Intern, you will engage with an experienced cross-disciplinary staff to provide full life-cycle support to AWS Data Centers from design inception through site improvement and maintenance. You will be the ‘go to’ engineering resource for your region when technical advice is needed, and will use your subject matter expertise and engage with diverse teams.\nEach day you will interact with different teams responsible for all aspects of the data centers. You will prioritize your activities to support data center capacity availability and safety focusing on the actions that are most impactful. You will have the opportunity to work on projects locally and globally.\nIf this sounds exciting to you - come build the future with us!\nKey job responsibilities\nPerform design and equipment submittal review for new Data Centers in your region.\nTroubleshoot, conduct Root Cause Analysis (RCA) and create Corrective Action (CA) documentation for site/equipment failures.\nDirectly support operational issues with ad-hoc training, complex operating procedure reviews, including critical equipment, and event support.\nInterface with internal data center design engineering team, server hardware team, environmental health and safety team to promote standards that maintain consistency and reliability in services delivered.\nWork on concurrent projects, sometimes in multiple geographical regions.\n#auta-idn #auta-asean - Currently pursuing Bachelor/Master degree\n- Studying Electrical Engineering, Mechanical Engineering or Structural Engineering or other equivalent technical discipline Previous knowledge of Power Systems, Fluid Dynamics and/or Thermodynamics\n- Candidates must be able to legally work in Indonesia\n- Candidates must be able to commit full-time internship\n- Excellent written and verbal English/Indonesian communication skills - Previous knowledge of HVAC systems Coursework in commercial/industrial power systems and/or mechanical systems\n- Experience using a variety of web based and other software tools for calculation and data processing\n- Strong analytic and problem-solving skills\nOur inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.",
+   "origin": "Amazon / AWS",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-12-01T10:57:34+00:00",
    "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
@@ -683,7 +683,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 38 days ago"
+    "Posted 39 days ago"
    ],
    "category": "tech",
    "timing": "good",
@@ -708,7 +708,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 48 days ago"
+    "Posted 49 days ago"
    ],
    "category": "tech",
    "timing": "good",
@@ -740,33 +740,6 @@
    "category": "other",
    "timing": "unknown",
    "flags": [],
-   "score": 29
-  },
-  {
-   "id": "workable:ajaib:A5210FB53F",
-   "title": "Graphic Designer Intern",
-   "company": "Ajaib",
-   "location": "Jakarta, Indonesia",
-   "url": "https://apply.workable.com/j/A5210FB53F",
-   "source": "workable",
-   "posted_at": "2026-11-30T00:00:00+00:00",
-   "text": "Getting to Know Ajaib \n We’ve been experiencing hyper-growth the past year, becoming Indonesia's 7th Unicorn Startup and the first Investment Fintech Unicorn in South East Asia 2,5 years after Ajaib first launched. With the global financial technology market expected to grow gradually, we aim to make stock trading accessible for millennials through our mobile-first approach.  In 2022, we opened our new head office in the Indonesia Stock Exchange Building, and we’re just getting started!\n The three principles, or what we call as 3DNAs became the foundation and sets the guideline for the Magician belief system: Everyone is an owner, Growth Mindset, and A Will to Win\n Job Description \n Create engaging visual content for social media and internal campaigns\n Conceptualize and design creative assets including posters, infographics, and presentation materials\n Assist in developing design concepts and layouts aligned with brand guidelines\n Support in photo and video editing, retouching, and optimizing for various platforms\n Collaborate with the People team to maintain a consistent visual identity across all channels\n Stay updated with design trends and suggest fresh ideas to enhance brand visuals\n Requirements \n Fresh graduate or final year student in Art/Design or equivalent\n Able to work well in a team, also independently\n Proficiency using FIGMA or Adobe illustrator \n Experience in creating animation or illustration is preferred\n Good understanding of design process, and have a good sense of style\n Familiarity with Google Sites design and page creation is a plus\n Benefits \n Join us as we make magic happen to increase Indonesia’s financial inclusion!",
-   "origin": "Ajaib",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-12-01T10:57:34+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [
-    "Mentions final-year students or graduates; check eligibility"
-   ],
    "score": 29
   },
   {
@@ -849,6 +822,33 @@
    "score": 25
   },
   {
+   "id": "workable:ajaib:A5210FB53F",
+   "title": "Graphic Designer Intern",
+   "company": "Ajaib",
+   "location": "Jakarta, Indonesia",
+   "url": "https://apply.workable.com/j/A5210FB53F",
+   "source": "workable",
+   "posted_at": "2026-11-30T00:00:00+00:00",
+   "text": "Getting to Know Ajaib \n We’ve been experiencing hyper-growth the past year, becoming Indonesia's 7th Unicorn Startup and the first Investment Fintech Unicorn in South East Asia 2,5 years after Ajaib first launched. With the global financial technology market expected to grow gradually, we aim to make stock trading accessible for millennials through our mobile-first approach.  In 2022, we opened our new head office in the Indonesia Stock Exchange Building, and we’re just getting started!\n The three principles, or what we call as 3DNAs became the foundation and sets the guideline for the Magician belief system: Everyone is an owner, Growth Mindset, and A Will to Win\n Job Description \n Create engaging visual content for social media and internal campaigns\n Conceptualize and design creative assets including posters, infographics, and presentation materials\n Assist in developing design concepts and layouts aligned with brand guidelines\n Support in photo and video editing, retouching, and optimizing for various platforms\n Collaborate with the People team to maintain a consistent visual identity across all channels\n Stay updated with design trends and suggest fresh ideas to enhance brand visuals\n Requirements \n Fresh graduate or final year student in Art/Design or equivalent\n Able to work well in a team, also independently\n Proficiency using FIGMA or Adobe illustrator \n Experience in creating animation or illustration is preferred\n Good understanding of design process, and have a good sense of style\n Familiarity with Google Sites design and page creation is a plus\n Benefits \n Join us as we make magic happen to increase Indonesia’s financial inclusion!",
+   "origin": "Ajaib",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-12-01T10:57:34+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [
+    "Mentions final-year students or graduates; check eligibility"
+   ],
+   "score": 24
+  },
+  {
    "id": "successfactors:careers.ey.com:1442246633",
    "title": "CBS - Finance - Account Receivable (AR) Associate",
    "company": "EY",
@@ -899,31 +899,6 @@
    "score": 24
   },
   {
-   "id": "successfactors:careers.ey.com:1427779133",
-   "title": "Climate Change and Sustainability Services - Associate",
-   "company": "EY",
-   "location": "Jakarta, ID, 12190",
-   "url": "https://careers.ey.com/ey/job/Jakarta-Climate-Change-and-Sustainability-Services-Associate-12190/1427779133/",
-   "source": "successfactors",
-   "posted_at": null,
-   "text": "EY’s global Climate Change and Sustainability Services (CCaSS) teams understand the evolving pressures surrounding sustainability and climate-related issues. As a response, CCaSS helps companies navigate these challenges by understanding and evaluating broader impacts and outcomes, identifying opportunities, and supporting the reporting of non-financial performance risks to their stakeholders. Our professionals are highly qualified and trained, with deep industry knowledge and a global presence. \n Join EY Indonesia’s CCaSS to be a member of a multidisciplinary team working to empower clients in understanding and managing their environmental and social impacts, as well as the risks and opportunities arising from climate change and sustainability issues. With long-term experience in the Indonesian market as sustainability professionals, being a part of the team will enable you to experience continuous professional development through diverse experiences, world-class learning, and individually tailored coaching. That’s how we develop outstanding leaders to deliver on our promises to our stakeholders, and in so doing, play a critical role in building a better working world for our people, our clients, and our communities.\n About the opportunity \n CCaSS is part of our Assurance group, which is one of the most trusted, respected, and influential organizations in the industry. As part of our team, you can take part in both advisory and assurance engagements, both enabling institutional progress in sustainability and ensuring the integrity of critical sustainability-related information. Our services span climate and decarbonization, sustainability, environment, health and safety (EHS), as well as sustainability reporting and assurance. \n Your key responsibilities \n You’ll spend most of your time assisting clients to identify, measure, and manage impact, risks, and opportunities as they transition their organizations in alignment with global and national climate ambitions. As a sustainability practitioner, the development of your skills and capabilities are important to us amid rapidly expanding science and knowledge in sustainability. You will also actively contribute to the growth and development of the CCaSS practice by taking operational responsibility and accountability for engagement team support and delivery. \n Skills and attributes for success  \n Assisting, analyzing, and conducting customized research to support clients in sustainability/ESG transformation, decarbonization, climate change risks and opportunities, EHS, sustainability reporting and other related services.\n Supporting and conducting assurance engagements over non-financial information and sustainability disclosures, including reporting prepared in accordance with GRI Standards, IFRS S1 and S2, TCFD, SASB, and other relevant frameworks.\n Assisting clients in enhancing their sustainability reporting through materiality assessments, gap assessments against applicable reporting standards and frameworks, benchmarking analyses, and recommendations to strengthen reporting processes, governance, risk management, and internal controls.\n Maintaining strong working relationships with key business decision-makers, both internally and externally.\n Communicating EY’s scope of services and supporting the delivery of CCaSS projects, with an emphasis on complex and/or specialized issues within assurance and advisory capacities.\n Identifying and communicating trends, developments, and key performance drivers relevant to clients, while demonstrating a deep understanding of the industry and marketplace.\n Supporting client relationships, business development activities, and account management initiatives through the development of thought leadership, client and internal materials, as well as training.\n To qualify for the role, you must have:  \n A Bachelor’s or Master’s degree in environmental studies /engineering /sustainable development /management or business with a sustainability ",
-   "origin": "EY",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [],
-   "score": 24
-  },
-  {
    "id": "successfactors:careers.ey.com:1243950601",
    "title": "Junior Consultant - Supply Chain & Operations",
    "company": "EY",
@@ -948,6 +923,31 @@
    "flags": [
     "Mentions final-year students or graduates; check eligibility"
    ],
+   "score": 24
+  },
+  {
+   "id": "successfactors:careers.ey.com:1427779133",
+   "title": "Climate Change and Sustainability Services - Associate",
+   "company": "EY",
+   "location": "Jakarta, ID, 12190",
+   "url": "https://careers.ey.com/ey/job/Jakarta-Climate-Change-and-Sustainability-Services-Associate-12190/1427779133/",
+   "source": "successfactors",
+   "posted_at": null,
+   "text": "EY’s global Climate Change and Sustainability Services (CCaSS) teams understand the evolving pressures surrounding sustainability and climate-related issues. As a response, CCaSS helps companies navigate these challenges by understanding and evaluating broader impacts and outcomes, identifying opportunities, and supporting the reporting of non-financial performance risks to their stakeholders. Our professionals are highly qualified and trained, with deep industry knowledge and a global presence. \n Join EY Indonesia’s CCaSS to be a member of a multidisciplinary team working to empower clients in understanding and managing their environmental and social impacts, as well as the risks and opportunities arising from climate change and sustainability issues. With long-term experience in the Indonesian market as sustainability professionals, being a part of the team will enable you to experience continuous professional development through diverse experiences, world-class learning, and individually tailored coaching. That’s how we develop outstanding leaders to deliver on our promises to our stakeholders, and in so doing, play a critical role in building a better working world for our people, our clients, and our communities.\n About the opportunity \n CCaSS is part of our Assurance group, which is one of the most trusted, respected, and influential organizations in the industry. As part of our team, you can take part in both advisory and assurance engagements, both enabling institutional progress in sustainability and ensuring the integrity of critical sustainability-related information. Our services span climate and decarbonization, sustainability, environment, health and safety (EHS), as well as sustainability reporting and assurance. \n Your key responsibilities \n You’ll spend most of your time assisting clients to identify, measure, and manage impact, risks, and opportunities as they transition their organizations in alignment with global and national climate ambitions. As a sustainability practitioner, the development of your skills and capabilities are important to us amid rapidly expanding science and knowledge in sustainability. You will also actively contribute to the growth and development of the CCaSS practice by taking operational responsibility and accountability for engagement team support and delivery. \n Skills and attributes for success  \n Assisting, analyzing, and conducting customized research to support clients in sustainability/ESG transformation, decarbonization, climate change risks and opportunities, EHS, sustainability reporting and other related services.\n Supporting and conducting assurance engagements over non-financial information and sustainability disclosures, including reporting prepared in accordance with GRI Standards, IFRS S1 and S2, TCFD, SASB, and other relevant frameworks.\n Assisting clients in enhancing their sustainability reporting through materiality assessments, gap assessments against applicable reporting standards and frameworks, benchmarking analyses, and recommendations to strengthen reporting processes, governance, risk management, and internal controls.\n Maintaining strong working relationships with key business decision-makers, both internally and externally.\n Communicating EY’s scope of services and supporting the delivery of CCaSS projects, with an emphasis on complex and/or specialized issues within assurance and advisory capacities.\n Identifying and communicating trends, developments, and key performance drivers relevant to clients, while demonstrating a deep understanding of the industry and marketplace.\n Supporting client relationships, business development activities, and account management initiatives through the development of thought leadership, client and internal materials, as well as training.\n To qualify for the role, you must have:  \n A Bachelor’s or Master’s degree in environmental studies /engineering /sustainable development /management or business with a sustainability ",
+   "origin": "EY",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
    "score": 24
   },
   {
@@ -1026,6 +1026,87 @@
    "timing": "unknown",
    "flags": [],
    "score": 24
+  },
+  {
+   "id": "successfactors:careers.reckitt.com:1460461033",
+   "title": "Human Resources Intern",
+   "company": "Reckitt",
+   "location": "Jakarta Raya, Jawa, ID, N/A",
+   "url": "https://careers.reckitt.com/job/Jakarta-Raya-Human-Resources-Intern-Jawa-NA/1460461033/",
+   "source": "successfactors",
+   "posted_at": "2026-11-25T00:00:00+00:00",
+   "text": "Human Resources Intern, Placement Head Office Jakarta. \n As an intern under HR function, you’ll have the opportunity to gain an extensive view of how the Human Resources team partners the business and speeds up your career! You will have full involvement from Day 1 on key HR processes and activities. The focus will be on ‘learning through doing’ but with the support and mentoring of our experienced team. \n In summary, you will: \n Learning and Development (Training) – in charge of event management and coordination for the Learning & Development activities that are organized under Human Resources program. In scope but not limited to: In house Program “Jam Belajar”, L&D Trackers and Reporting, Speed Mentoring\n Employee Engagement and Communication – Prepare communication materials such as emails & newsletters to inform stakeholders about upcoming activities and driving employee engagement activities. In scope but not limited to: Wellbeing Activities, Events & Townhalls\n External Recognition – in charge for the implementation of employee and external recognition program.\n Organize and maintain HR documents and databases, ensuring all information is accurate and up to date.\n Perform ad-hoc assigned projects* as required in a high-quality, timely basis.\n The experience we're looking for :\n Final-year student (6th semester or above) from any major.\n Familiarity with design and content creation tools such as Canva, CapCut, or similar platforms is an advantage.\n Highly proactive, independent and initiative.\n Strong written and verbal communication skills in English and Bahasa Indonesia.\n Proactive, detail-oriented, and eager to learn.\n Strong problem-solving and analytical skills.\n Able to handle changing task priorities and work situations.\n Recruitment Process: CV Screening -> HR Interview -> User Interview -> Offering.",
+   "origin": "Reckitt",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-11-25T04:54:20+00:00",
+   "is_new": true,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [
+    "Mentions final-year students or graduates; check eligibility"
+   ],
+   "score": 24
+  },
+  {
+   "id": "smartrecruiters:grab:744000165713239",
+   "title": "Finance Associate, RTR - General Ledger",
+   "company": "Grab",
+   "location": "Jakarta, Indonesia",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000165713239-finance-associate-rtr-general-ledger",
+   "source": "smartrecruiters",
+   "posted_at": "2026-12-07T10:05:33+00:00",
+   "text": "Job Description\nGet to Know the Team: \n You will be a key member of the Record-to-Report (RTR) function, specifically within the General Ledger (GL) team. The RTR team is part of the Shared Service Centre and report to Regional.\n Get to Know the Role: \n As an RTR General Ledger Associate, you are more than just working with numbers. Your day-to-day responsibilities will include journal entry postings, account reconciliations, Analysis, and ensuring the accuracy and completeness of financial records. You will reporting to Finance Manager, RTR - General Ledger and work onsite at our Jakarta office.\n The Critical Tasks You Will Perform \n Manage general ledger and month-end closing processes within the Record-to-Report (RTR) cycle for assigned Grab services. Collaborate closely with sub-ledger teams, including AP, AR, Intercompany, and Fixed Assets, to ensure accurate financial reporting.\n Prepare the fluctuation analysis from the month-end-close result.\n Maintain and reconcile BS accounts listing.\n You will partner with Country Controllers, Tax, FP&A, and regional controllers to make sure everyone is working with the same consistent data.\n Facilitate seamless internal and external audits through thorough documentation, account analysis, and timely responses to auditor inquiries.\n Demonstrate good adaptability and an eagerness to leverage company-provided AI tools to enhance, automate, and streamline day-to-day accounting workflows.\nQualifications\nWhat Essential Skills You Will Need : \n Education : Bachelor's degree in Accounting\n Professional Experience : 3+ years of experience in Accounting Field.\n Technical Skill : Strong command of end-to-end General Ledger processes, including month-end/year-end closing, journal entry preparation, and balance sheet reconciliations with variance analysis. Solid working knowledge of PSAK/IFRS accounting standards, internal controls, audit readiness, as well as intercompany accounting and tax reconciliations (VAT & WHT)\n Systems & Tools: Proficient in ERP/EPM systems (Oracle ERP experience is a plus) and advanced Microsoft Excel skill.\n Soft Skills : Managing excellent communication, stakeholder management, project management, and problem-solving skills.\n Language : English proficiency is required.\n Innovation: We value adaptability, Business process improvement, and an eagerness to explore AI tools to help enhance and streamline our accounting workflows.\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
+   "origin": "Grab",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-12-08T07:44:22+00:00",
+   "is_new": true,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [
+    "Asks for 3+ years of experience"
+   ],
+   "score": 19
+  },
+  {
+   "id": "smartrecruiters:grab:744000165695350",
+   "title": "Associate, GrabMart Merchant Marketing",
+   "company": "Grab",
+   "location": "Jakarta, Indonesia",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000165695350-associate-grabmart-merchant-marketing",
+   "source": "smartrecruiters",
+   "posted_at": "2026-12-07T08:51:04+00:00",
+   "text": "Job Description\nGet to Know the Team \n The GrabMart Marketing team is responsible for all marketing activities related to GrabMart and Special Projects. We drive growth for the business and we are looking for someone who wants to make a meaningful impact.\n Get to Know the Role \n We are looking for a Marketing Associate to translate strategy into execution planning. You will be responsible for designing Mart marketing brand campaigns, marketing offline activity, branding and sponsorship then monitoring its efficiency. You will work with multiple partners to ensure good Grab presence in nationwide-level and competitor analysis. Reporting to the Manager, you will be based onsite in our Jakarta Head Office\n The Critical Tasks You Will Perform \n Develop merchant marketing plans to achieve GrabMart merchant acquisition target and manage FMCG portfolios, identifying priority merchant segments and tailoring value propositions to attract them to the platform.\n Create long-tail merchant participation in campaigns by developing clear campaign propositions, coordinating communications, and working with other teams to improve enrollment and execution.\n Manage FMCG marketing packages that help brands and merchants participate in relevant campaigns, coordinating package design, timelines, placements, and supporting materials with teams.\n Shape GrabMall GTM plans, including double-date tentpole events and category campaigns, to strengthen merchant participation and deliver compelling customer propositions.\n Partner with Operations, Partnership and Commercial team to build an acquisition pipeline and deliver a smooth merchant onboarding and marketing activation experience.\n Manage campaign calendars and launch readiness across Marketing, Sales, Creative, Media, and Operations to ensure campaigns are coordinated and delivered.\n Track merchant participation and campaign performance; provide regular reporting and recommendations to improve future acquisition, packages, and campaign execution.\nQualifications\nWhat Essential Skills You Will Need \n Bachelor's Degree in Communications, PR, Marketing, or another related field\n 2+ years of working experience in a related field such as Marketing/Communications\n Capable to work with people at all levels, to motivate and empower whenever necessary\n Proficient in Google Sheets, Google Slides, and other system/tools to help implementation and tracking\n Experience in coordination of projects\n Capability to converse in English for daily conversation\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
+   "origin": "Grab",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-12-08T07:44:22+00:00",
+   "is_new": true,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [
+    "Asks for 2+ years of experience"
+   ],
+   "score": 19
   },
   {
    "id": "smartrecruiters:grab:744000164947209",
@@ -1113,7 +1194,7 @@
    "location": "JAKARTA GENERAL OFFICE",
    "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-GENERAL-OFFICE/P-G-Indonesia-Management-Internship---SALES_R000162235",
    "source": "workday",
-   "posted_at": "2026-11-06T03:32:48+00:00",
+   "posted_at": "2026-11-07T07:44:36+00:00",
    "text": "",
    "origin": "P&G",
    "where": "jakarta",
@@ -1138,7 +1219,7 @@
    "location": "JAKARTA PLANT",
    "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-PLANT/P-G-Indonesia-Management-Internship---PRODUCT-SUPPLY_R000162231",
    "source": "workday",
-   "posted_at": "2026-11-06T03:32:57+00:00",
+   "posted_at": "2026-11-07T07:44:45+00:00",
    "text": "",
    "origin": "P&G",
    "where": "jakarta",
@@ -1163,7 +1244,7 @@
    "location": "JAKARTA PLANT",
    "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-PLANT/PRIMA-Internship-Program_R000160622",
    "source": "workday",
-   "posted_at": "2026-11-20T03:33:06+00:00",
+   "posted_at": "2026-11-20T07:44:54+00:00",
    "text": "",
    "origin": "P&G",
    "where": "jakarta",
@@ -1188,7 +1269,7 @@
    "location": "JAKARTA GENERAL OFFICE",
    "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-GENERAL-OFFICE/PEAKathon-2026---Business-Case-Competition---Management-Internship-Pathway_R000162972",
    "source": "workday",
-   "posted_at": "2026-11-19T03:33:15+00:00",
+   "posted_at": "2026-11-19T07:45:04+00:00",
    "text": "",
    "origin": "P&G",
    "where": "jakarta",
@@ -1205,6 +1286,60 @@
    "timing": "unknown",
    "flags": [],
    "score": 19
+  },
+  {
+   "id": "smartrecruiters:grab:744000165686740",
+   "title": "City Associate Mataram",
+   "company": "Grab",
+   "location": "Mataram, Indonesia",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000165686740-city-associate-mataram",
+   "source": "smartrecruiters",
+   "posted_at": "2026-12-07T07:58:41+00:00",
+   "text": "Job Description\nGet to Know the Team \n We're the creative powerhouses behind Grab's presence in Southern Sumatra. Our secret sauce? We blend hard data insights with real on-the-ground knowledge and local market intelligence to fuel bold, creative initiatives that actually move the needle. If you're excited about turning numbers into stories and stories into action, this is it!\n Get to Know the Role \n As a City Associate, you will help support the daily operations, contributing to the development and improvement of our vibrant city of Lampung. You will be directly report to the Manager. The role will be onsite and you will be based in Mataram\n The Critical Tasks You Will Perform \n Assist in coordinating and managing multiple city projects.\n Implement and oversee the operational strategy at the city level, focusing on enhancing both mobility and delivery services to meet local demands.\n Oversee the entire lifecycle management of Grab Driver Partners, from the initial recruitment and onboarding process to ongoing engagement and support activities.\n Lead project management efforts by breaking down complex problems, formulating hypotheses, conducting tests, and guiding projects through to successful implementation while ensuring that outcomes are sustainable.\n Collaborate with specialized teams to launch and promote new products and services that meet customer needs and enhance user experience.\nQualifications\nWhat Essential Skills You Will Need \n A minimum of Bachelors/Master's degree, preferably in management, analytics, business or engineering, or any relevant experiences.\n 2+ years of experience in city management or in the field of sales/revenue generator.\n Experienced in leading teams and the ability to connect with people across teams/functions\n Experience and exposure to business process management, identifying, assessing, and controlling risk, and successful initiatives execution\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
+   "origin": "Grab",
+   "where": "indonesia",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-12-08T07:44:22+00:00",
+   "is_new": true,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [
+    "Asks for 2+ years of experience"
+   ],
+   "score": 14
+  },
+  {
+   "id": "smartrecruiters:grab:744000165685680",
+   "title": "City Associate Pematang Siantar",
+   "company": "Grab",
+   "location": "Pematang Siantar, Indonesia",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000165685680-city-associate-pematang-siantar",
+   "source": "smartrecruiters",
+   "posted_at": "2026-12-07T07:56:38+00:00",
+   "text": "Job Description\nGet to Know the Team \n We're the creative powerhouses behind Grab's presence in Northern Sumatran. Our secret sauce? We blend hard data insights with real on-the-ground knowledge and local market intelligence to fuel bold, creative initiatives that actually move the needle. If you're excited about turning numbers into stories and stories into action, this is it!\n Get to Know the Role \n As a City Associate, you will help support the daily operations, contributing to the development and improvement of our vibrant city of Lampung. You will be directly report to the Manager. The role will be onsite and you will be based in Pematang Siantar.\n The Critical Tasks You Will Perform \n Assist in coordinating and managing multiple city projects.\n Implement and oversee the operational strategy at the city level, focusing on enhancing both mobility and delivery services to meet local demands.\n Oversee the entire lifecycle management of Grab Driver Partners, from the initial recruitment and onboarding process to ongoing engagement and support activities.\n Lead project management efforts by breaking down complex problems, formulating hypotheses, conducting tests, and guiding projects through to successful implementation while ensuring that outcomes are sustainable.\n Collaborate with specialized teams to launch and promote new products and services that meet customer needs and enhance user experience.\nQualifications\nWhat Essential Skills You Will Need \n A minimum of Bachelors/Master's degree, preferably in management, analytics, business or engineering, or any relevant experiences.\n 2+ years of experience in city management or in the field of sales/revenue generator.\n Experienced in leading teams and the ability to connect with people across teams/functions\n Experience and exposure to business process management, identifying, assessing, and controlling risk, and successful initiatives execution\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
+   "origin": "Grab",
+   "where": "indonesia",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-12-08T07:44:22+00:00",
+   "is_new": true,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [
+    "Asks for 2+ years of experience"
+   ],
+   "score": 14
   },
   {
    "id": "smartrecruiters:grab:744000163377740",
@@ -1230,33 +1365,6 @@
    "timing": "unknown",
    "flags": [
     "Asks for 5+ years of experience"
-   ],
-   "score": 14
-  },
-  {
-   "id": "smartrecruiters:grab:744000163137314",
-   "title": "Fleet Management Associate",
-   "company": "Grab",
-   "location": "BSD, Tangerang, Indonesia, BSD, Tangerang",
-   "url": "https://jobs.smartrecruiters.com/Grab/744000163137314-fleet-management-associate",
-   "source": "smartrecruiters",
-   "posted_at": "2026-11-23T04:08:00+00:00",
-   "text": "Uraian Pekerjaan\nGet to Know the Team \n Join the ID rental fleet team! In fleet team We identify opportunities, fleet supply, maintenance strategies, and secure asset deals with both internal and external partners. As a Fleet team, We manage all vehicle assets spread into different pool location, in Jabo we have 6 different pool locations (BSD, Cimanggis, Cakung, Cinangka, Jurumudi and Hankam). Based in our Cimanggis Pool , you will report to Fleet management lead and ensure daily operation running well.\n Get to Know the Role \n You will support the aftersales operations, especially on vehicle maintenance, body repair, process engineering, and data analysis. This role is crucial for ensuring customer satisfaction and operational efficiency.\n The Critical Tasks You Will Perform \n Manage fleet and pool operations with a focus on continuous improvement.\n Ensure accuracy in technical data and analysis.\n Identify operational efficiencies while standardizing processes and Goals.\n Maintain relationships with partners, including vendors and suppliers.\n Monitor and improve Service level agreement performance to align with needs.\nKualifikasi\nWhat Essential Skills You Will Need \n Bachelor's degree in Business Administration, Engineering, or related field with a technical automotive background (especially 4W vehicles).\n 2 years of experience in aftersales management, car workshops, general and body repair, and vehicle maintenance\n Prior exposure in data analysis, reporting, and process engineering.\n Proficiency in mechanical and technical automotive processes, standards, and tools (e.g., grouping items/parts)\n Willing to work onsite in Cimanggis Pool\nInformasi Tambahan\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
-   "origin": "Grab",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [
-    "Asks for 2+ years of experience"
    ],
    "score": 14
   },
@@ -1315,6 +1423,33 @@
    "score": 10
   },
   {
+   "id": "smartrecruiters:grab:744000163137314",
+   "title": "Fleet Management Associate",
+   "company": "Grab",
+   "location": "BSD, Tangerang, Indonesia, BSD, Tangerang",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000163137314-fleet-management-associate",
+   "source": "smartrecruiters",
+   "posted_at": "2026-11-23T04:08:00+00:00",
+   "text": "Uraian Pekerjaan\nGet to Know the Team \n Join the ID rental fleet team! In fleet team We identify opportunities, fleet supply, maintenance strategies, and secure asset deals with both internal and external partners. As a Fleet team, We manage all vehicle assets spread into different pool location, in Jabo we have 6 different pool locations (BSD, Cimanggis, Cakung, Cinangka, Jurumudi and Hankam). Based in our Cimanggis Pool , you will report to Fleet management lead and ensure daily operation running well.\n Get to Know the Role \n You will support the aftersales operations, especially on vehicle maintenance, body repair, process engineering, and data analysis. This role is crucial for ensuring customer satisfaction and operational efficiency.\n The Critical Tasks You Will Perform \n Manage fleet and pool operations with a focus on continuous improvement.\n Ensure accuracy in technical data and analysis.\n Identify operational efficiencies while standardizing processes and Goals.\n Maintain relationships with partners, including vendors and suppliers.\n Monitor and improve Service level agreement performance to align with needs.\nKualifikasi\nWhat Essential Skills You Will Need \n Bachelor's degree in Business Administration, Engineering, or related field with a technical automotive background (especially 4W vehicles).\n 2 years of experience in aftersales management, car workshops, general and body repair, and vehicle maintenance\n Prior exposure in data analysis, reporting, and process engineering.\n Proficiency in mechanical and technical automotive processes, standards, and tools (e.g., grouping items/parts)\n Willing to work onsite in Cimanggis Pool\nInformasi Tambahan\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
+   "origin": "Grab",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [
+    "Asks for 2+ years of experience"
+   ],
+   "score": 9
+  },
+  {
    "id": "smartrecruiters:grab:744000156278269",
    "title": "Financial, Planning and Analysis Associate",
    "company": "Grab",
@@ -1332,7 +1467,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 48 days ago"
+    "Posted 49 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1357,7 +1492,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 55 days ago"
+    "Posted 56 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1365,6 +1500,60 @@
     "Mentions final-year students or graduates; check eligibility"
    ],
    "score": 6
+  },
+  {
+   "id": "lever:kogan:73459c41-5840-4df6-a7d8-816f37d26145",
+   "title": "Customer Service Representative - Part Time",
+   "company": "Kogan",
+   "location": "South Melbourne, Victoria; AU",
+   "url": "https://jobs.lever.co/kogan/73459c41-5840-4df6-a7d8-816f37d26145",
+   "source": "lever",
+   "posted_at": "2026-10-02T05:30:22+00:00",
+   "text": "We're looking for  customer-centric and solutions-focused team members to help drive the Kogan.com experience! Our Customer Care team is our direct eyes and ears to our customers, and the feedback that they receive helps us to constantly improve the Kogan.com customer experience. By striving to make every customer experience a positive one, they're able to facilitate the growth of our business!  \n \nIn this role, you’ll be responsible for delivering an outstanding customer experience by resolving queries, supporting best practice, and acting as a strong advocate for our customers.\n \nWhether you're a recent graduate to kick off their career or have a passion for tech and exceptional customer experiences, this is a fantastic role to work within a dynamic, fast-paced and innovative space and be part of an iconic, ASX listed eCommerce business!\n\nWe're open to Part Time - minimum 3 days per week for this role. \n\nIn this role you'll be responsible for:\nTaking ownership of escalated customer queries and issues, ensuring timely and effective resolution via Salesforce, SAP, phone and other systems.\n Providing one-on-one support to customers via email and phone, always representing Kogan.com with professionalism and empathy.\n Processing customer refunds, credits and replacements accurately and efficiently.\n Liaising with freight carriers to ensure prompt and reliable delivery of orders.\n Collaborating with internal teams to resolve queries and identify opportunities to improve the customer experience.\n Staying up to date with Kogan.com products and trends to provide informed advice to customers.\n Contributing to the smooth operation of the Customer Care team by ensuring all tasks are completed with accuracy and efficiency.\n Assisting with the creation, testing, documentation and rollout of new processes\n Supporting training and development by assisting with onboarding, shadow sessions, and capability building for overseas agents.\nTo be successful in this role, you should be:\nA University Degree will be highly regarded \n Customer centric and willing to go above and beyond to ensure our customers have an exceptional experience\n An effective and empathetic communicator. You'll be able to articulately and clearly engage via different channels, including phone and email\n Tech-savvy and ability to use various IT and cloud-based tools to improve efficiency and productivity\n Have an excellent attention to detail, with an ability to move through volume tasks with accuracy and efficiency\n An excellent multitasker  – you’ll be managing multiple projects and priorities at once, keeping everything on track without missing a beat\n Ready to challenge, be challenged, and work within our highly disruptive business model.\nWhy Kogan.com?\nWork with an incredible team to solve important challenges, helping to drive Australia and New Zealand’s eCommerce future\n Your role has a lot of ownership, autonomy and little red tape\n You’ll be empowered to achieve positive outcomes and your work will have a real impact\n You’ll be at the forefront of the eCommerce industry  with us and be part of a company that are the Pioneers of eCommerce in Australia\n Be an Intrepreneur, playing a hands on role in shaping our strategy at our HQ\n A range of employee benefits such as; complimentary Kogan First Membership, team exclusive discounts, Health & Wellness program, Learning & Development and Lunch & Learns, Hackathons, Team member referral program, Company and team events and celebrations, community engagement (volunteering) and extensive career development opportunities plus loads more!\nTo apply\n \nExpress your interest in this opportunity by uploading your CV and Cover Letter, outlining your interest in the position and how you think you can help grow the Kogan business.\n \nHot tip, generic Cover Letters won’t cut it here! Stand out with an application that shows a deep knowledge of the Kogan.com business and how we operate, to allow yours to be looked upon more favourably.\n \n",
+   "origin": "Kogan",
+   "where": "melbourne",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "high",
+   "ghost_reasons": [
+    "Posted 67 days ago"
+   ],
+   "category": "other",
+   "timing": "good",
+   "flags": [
+    "Mentions final-year students or graduates; check eligibility"
+   ],
+   "score": 2
+  },
+  {
+   "id": "teamtailor:bobobox:1f855918-0387-4c2c-a67d-d8f9d8b5f670",
+   "title": "On The Job Training - Trainee Staff Bobopod Malioboro",
+   "company": "Bobobox",
+   "location": "Gedong Tengen, Indonesia",
+   "url": "https://bobobox.teamtailor.com/jobs/8620732-on-the-job-training-trainee-staff-bobopod-malioboro",
+   "source": "teamtailor",
+   "posted_at": "2026-10-27T08:41:37+07:00",
+   "text": "Our On the Job Training (OJT) programme at Bobopod Malioboro gives SMA/SMK students and recent graduates hands-on experience in both Front Office and Housekeeping, working alongside our hosts in a tech-driven capsule hotel.\n What you will do: \n Front Office: Guest Experience & Hospitality \n Assist the main host in welcoming guests during check-in and check-out using the Bobobox HCS system.\n Support the main host in greeting guests and verifying reservations in a professional and courteous manner.\n Help respond promptly and professionally to guest inquiries, complaints and special requests, under supervision.\n Operate guest-facing technology (self check-in, smart door access, room control system) with help from the main host.\n Help guests use the Bobobox app and digital platforms for booking, payment and feedback, and encourage them to share feedback.\n Housekeeping: Room & Facility Care \n Clean and prepare pods to Bobobox cleanliness and hygiene standards.\n Deep-clean pods as scheduled (including walls, flooring, air vents and control panels).\n Keep public areas (communal spaces, hallways, reception, bathrooms) clean and tidy, and restock toiletries, tissues and other guest supplies.\n Handle pod interiors and control panels with care, and follow sanitisation procedures, especially for high-touch surfaces.\n Use cleaning chemicals and tools safely and follow all health, safety and hygiene rules.\n Greet and assist guests during cleaning rounds, and respond to requests for extra amenities, linens or urgent cleaning.\n You will fit in this job if you: \n Are an SMA/SMK student or recent graduate, ideally from a Hospitality or Tourism programme.\n Have basic computer skills and can use hospitality software, mobile apps and smart devices.\n Communicate clearly in Bahasa Indonesia and have basic English; other languages are a plus.\n Are friendly, professional and guest-oriented.\n Are flexible, proactive and willing to work shifts, weekends and public holidays.\n Adapt quickly to new procedures and technology, and are eager to learn.\n What we offer: \n Pocket allowance of Rp500,000/month\n Certificate on completion of the programme\n Mentorship\n Career opportunities\n Placement: Bobopod Malioboro, Yogyakarta",
+   "origin": "Bobobox",
+   "where": "indonesia",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-11-23T14:04:15+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "medium",
+   "ghost_reasons": [
+    "Posted 42 days ago"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [
+    "Mentions final-year students or graduates; check eligibility"
+   ],
+   "score": 1
   },
   {
    "id": "smartrecruiters:grab:744000163097879",
@@ -1392,88 +1581,7 @@
     "Asks for 6 months; he's free about 3",
     "Mentions final-year students or graduates; check eligibility"
    ],
-   "score": 5
-  },
-  {
-   "id": "smartrecruiters:carsales:744000163104419",
-   "title": "Media Solutions Specialist (Part Time 16-month Contract)",
-   "company": "carsales",
-   "location": "Melbourne, VIC, Australia, Hybrid",
-   "url": "https://jobs.smartrecruiters.com/carsales/744000163104419-media-solutions-specialist-part-time-16-month-contract-",
-   "source": "smartrecruiters",
-   "posted_at": "2026-11-22T23:18:58+00:00",
-   "text": "Job Description\nWhat you'll be doing: \n You'll join the Commercial Solutions team, focused on delivering value to our customers through full-funnel solutions, and get hands-on exposure to campaign implementation, product launches, project management and cross-functional stakeholder management.\n Reporting to the Sales Enablement Manager, the Commercial Solutions Specialist works with internal and external stakeholders to develop tailored campaigns and integrated media solutions across Commercial Content, OEM Services, GTM and Ad Specs. You'll manage implementation, set up effective processes and support campaign delivery, so every solution sold is brought to life and delivers the best value for our clients.\n Work with Sales, FUSE, Creative, Editorial and Content teams to manage end-to-end delivery of sponsored, bespoke and commercial content campaigns, from initial proposal through to implementation and final campaign reporting.\n Keep campaign processes smooth for both sales teams and clients, supporting implementation, delivery and reporting.\n Collaborate with Media Product, Sales Enablement and Media Sales teams to support the rollout of new and existing media products.\n Support Go-To-Market (GTM) activity for new product launches, including maintaining collateral, supporting sales enablement resources and keeping the Mindtickle asset library up to date.\n Work cross-functionally with Sales, Dev and Product to support OEM services beyond media, including OEM listing rules, VIN Block, CPO and other operational OEM programs.\n Provide product knowledge across the carsales suite and verticals to support sales enablement and sales teams.\n Collaborate with Product, Creative, DIT/DST, Editorial and Sales teams to identify opportunities to grow revenue, market share and profitability across the portfolio.\n Maintain and update ad specifications and the master MI sheet so they stay accurate, consistent and clear across the portfolio.\n Establish, improve and streamline internal processes to support efficient campaign delivery and reduce manual workload.\n Identify opportunities to improve workflows through stronger cross-functional processes and the use of AI tools.\nQualifications\nWhat we're looking for: \n Experience in a sales, media, product or integration team within media, advertising, marketing or publishing.\n A strong written and verbal communicator, comfortable working with and influencing teams across the business to deliver to a deadline.\n Exceptional organisational skills and the ability to prioritise multiple projects with varied timelines.\n Experience developing and delivering successful client solutions, campaigns and partnerships.\n An understanding of the commercial outcomes needed to win client business, and how to work within a team to get there.\n Outstanding general computer skills, with a strong ability to produce polished, well-presented documents and presentations.\n Sound knowledge of advertising and media, integrated marketing, content and data.\n An eye for detail and an acumen for numbers, with strong presentation and communication skills.\nAdditional Information\nA few other things we want you to know...  \n As an equal opportunity employer, carsales welcomes applications from individuals of all backgrounds, identities, abilities, and life experiences. We are committed to fostering a diverse and inclusive workplace where everyone feels valued and supported. \n If you have a disability or require adjustments to participate fully in the recruitment process, please let us know - we’re here to support you. \n We understand the importance of work-life balance and offer flexible working arrangements, including part-time options. If you’d like to explore this, just ask during the process. \n We’re also a proud Circle Back Initiative employer, which means we commit to responding to every applicant. \n Successful candidates joining the carsales team will need to complete a National Police Record check and must have full-time Austra",
-   "origin": "carsales",
-   "where": "melbourne",
-   "work_mode": "hybrid",
-   "role_type": "entry",
-   "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "long",
-   "flags": [
-    "Asks for 16 months; he's free about 3"
-   ],
-   "score": 5
-  },
-  {
-   "id": "lever:kogan:73459c41-5840-4df6-a7d8-816f37d26145",
-   "title": "Customer Service Representative - Part Time",
-   "company": "Kogan",
-   "location": "South Melbourne, Victoria; AU",
-   "url": "https://jobs.lever.co/kogan/73459c41-5840-4df6-a7d8-816f37d26145",
-   "source": "lever",
-   "posted_at": "2026-10-02T05:30:22+00:00",
-   "text": "We're looking for  customer-centric and solutions-focused team members to help drive the Kogan.com experience! Our Customer Care team is our direct eyes and ears to our customers, and the feedback that they receive helps us to constantly improve the Kogan.com customer experience. By striving to make every customer experience a positive one, they're able to facilitate the growth of our business!  \n \nIn this role, you’ll be responsible for delivering an outstanding customer experience by resolving queries, supporting best practice, and acting as a strong advocate for our customers.\n \nWhether you're a recent graduate to kick off their career or have a passion for tech and exceptional customer experiences, this is a fantastic role to work within a dynamic, fast-paced and innovative space and be part of an iconic, ASX listed eCommerce business!\n\nWe're open to Part Time - minimum 3 days per week for this role. \n\nIn this role you'll be responsible for:\nTaking ownership of escalated customer queries and issues, ensuring timely and effective resolution via Salesforce, SAP, phone and other systems.\n Providing one-on-one support to customers via email and phone, always representing Kogan.com with professionalism and empathy.\n Processing customer refunds, credits and replacements accurately and efficiently.\n Liaising with freight carriers to ensure prompt and reliable delivery of orders.\n Collaborating with internal teams to resolve queries and identify opportunities to improve the customer experience.\n Staying up to date with Kogan.com products and trends to provide informed advice to customers.\n Contributing to the smooth operation of the Customer Care team by ensuring all tasks are completed with accuracy and efficiency.\n Assisting with the creation, testing, documentation and rollout of new processes\n Supporting training and development by assisting with onboarding, shadow sessions, and capability building for overseas agents.\nTo be successful in this role, you should be:\nA University Degree will be highly regarded \n Customer centric and willing to go above and beyond to ensure our customers have an exceptional experience\n An effective and empathetic communicator. You'll be able to articulately and clearly engage via different channels, including phone and email\n Tech-savvy and ability to use various IT and cloud-based tools to improve efficiency and productivity\n Have an excellent attention to detail, with an ability to move through volume tasks with accuracy and efficiency\n An excellent multitasker  – you’ll be managing multiple projects and priorities at once, keeping everything on track without missing a beat\n Ready to challenge, be challenged, and work within our highly disruptive business model.\nWhy Kogan.com?\nWork with an incredible team to solve important challenges, helping to drive Australia and New Zealand’s eCommerce future\n Your role has a lot of ownership, autonomy and little red tape\n You’ll be empowered to achieve positive outcomes and your work will have a real impact\n You’ll be at the forefront of the eCommerce industry  with us and be part of a company that are the Pioneers of eCommerce in Australia\n Be an Intrepreneur, playing a hands on role in shaping our strategy at our HQ\n A range of employee benefits such as; complimentary Kogan First Membership, team exclusive discounts, Health & Wellness program, Learning & Development and Lunch & Learns, Hackathons, Team member referral program, Company and team events and celebrations, community engagement (volunteering) and extensive career development opportunities plus loads more!\nTo apply\n \nExpress your interest in this opportunity by uploading your CV and Cover Letter, outlining your interest in the position and how you think you can help grow the Kogan business.\n \nHot tip, generic Cover Letters won’t cut it here! Stand out with an application that shows a deep knowledge of the Kogan.com business and how we operate, to allow yours to be looked upon more favourably.\n \n",
-   "origin": "Kogan",
-   "where": "melbourne",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "high",
-   "ghost_reasons": [
-    "Posted 65 days ago"
-   ],
-   "category": "other",
-   "timing": "good",
-   "flags": [
-    "Mentions final-year students or graduates; check eligibility"
-   ],
-   "score": 2
-  },
-  {
-   "id": "teamtailor:bobobox:1f855918-0387-4c2c-a67d-d8f9d8b5f670",
-   "title": "On The Job Training - Trainee Staff Bobopod Malioboro",
-   "company": "Bobobox",
-   "location": "Gedong Tengen, Indonesia",
-   "url": "https://bobobox.teamtailor.com/jobs/8620732-on-the-job-training-trainee-staff-bobopod-malioboro",
-   "source": "teamtailor",
-   "posted_at": "2026-10-27T08:41:37+07:00",
-   "text": "Our On the Job Training (OJT) programme at Bobopod Malioboro gives SMA/SMK students and recent graduates hands-on experience in both Front Office and Housekeeping, working alongside our hosts in a tech-driven capsule hotel.\n What you will do: \n Front Office: Guest Experience & Hospitality \n Assist the main host in welcoming guests during check-in and check-out using the Bobobox HCS system.\n Support the main host in greeting guests and verifying reservations in a professional and courteous manner.\n Help respond promptly and professionally to guest inquiries, complaints and special requests, under supervision.\n Operate guest-facing technology (self check-in, smart door access, room control system) with help from the main host.\n Help guests use the Bobobox app and digital platforms for booking, payment and feedback, and encourage them to share feedback.\n Housekeeping: Room & Facility Care \n Clean and prepare pods to Bobobox cleanliness and hygiene standards.\n Deep-clean pods as scheduled (including walls, flooring, air vents and control panels).\n Keep public areas (communal spaces, hallways, reception, bathrooms) clean and tidy, and restock toiletries, tissues and other guest supplies.\n Handle pod interiors and control panels with care, and follow sanitisation procedures, especially for high-touch surfaces.\n Use cleaning chemicals and tools safely and follow all health, safety and hygiene rules.\n Greet and assist guests during cleaning rounds, and respond to requests for extra amenities, linens or urgent cleaning.\n You will fit in this job if you: \n Are an SMA/SMK student or recent graduate, ideally from a Hospitality or Tourism programme.\n Have basic computer skills and can use hospitality software, mobile apps and smart devices.\n Communicate clearly in Bahasa Indonesia and have basic English; other languages are a plus.\n Are friendly, professional and guest-oriented.\n Are flexible, proactive and willing to work shifts, weekends and public holidays.\n Adapt quickly to new procedures and technology, and are eager to learn.\n What we offer: \n Pocket allowance of Rp500,000/month\n Certificate on completion of the programme\n Mentorship\n Career opportunities\n Placement: Bobopod Malioboro, Yogyakarta",
-   "origin": "Bobobox",
-   "where": "indonesia",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T14:04:15+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "medium",
-   "ghost_reasons": [
-    "Posted 41 days ago"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [
-    "Mentions final-year students or graduates; check eligibility"
-   ],
-   "score": 1
+   "score": 0
   },
   {
    "id": "smartrecruiters:grab:744000159780229",
@@ -1493,34 +1601,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 31 days ago"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [
-    "Asks for 3+ years of experience"
-   ],
-   "score": 0
-  },
-  {
-   "id": "smartrecruiters:grab:744000158439469",
-   "title": "KAM GrabFood, Associate",
-   "company": "Grab",
-   "location": "Jakarta, Indonesia",
-   "url": "https://jobs.smartrecruiters.com/Grab/744000158439469-kam-grabfood-associate",
-   "source": "smartrecruiters",
-   "posted_at": "2026-10-29T05:18:57+00:00",
-   "text": "Job Description\nGet to Know the Team \n GrabFood Commercial is a team responsible for growing existing partners' business. We make critical decisions to serve the lives of merchant partners and provide the best offers for our consumers. If this excites you, you should join our team!\n Get to Know the Role \n GrabFood Commercial is a team responsible for growing existing partners' business. We make critical decisions to serve the lives of merchant partners and provide the best offers for our consumers.\n We're looking for people who love being challenged and are excited by the idea of growing Merchant Organization. You will report to National KAM GrabFood, Manager, and will work fully on-site in Jakarta office.\n The Critical Tasks You Will Perform \n Be the primary contact for merchants, engaging them to understand their needs, gather feedback, and provide solutions that build mutual business growth.\n Design and implement compelling co-marketing campaigns in partnership with merchants to deliver value to customers and enhance partner revenue streams.\n Use a data-driven approach to analyze partner performance, forecast Return on investment, and provide actionable insights on main metrics to increase basket size and customer loyalty.\n Be the internal advocate for merchant success, collaborating with Strategy, Growth, Marketing, and Operations teams to provide a seamless and the best partner experience.\n Deepen strategic partnerships by identifying and capitalizing on synergistic opportunities across the Grab ecosystem, including Grab Dine-Out, GrabAds, GrabExpress, and Grab For Business.\nQualifications\nWhat Essential Skills You Will Need \n 3+ years of experience in a commercial role such as Business Development, Sales, or Account Management within the technology, startup, or financial services sectors.\n Experience managing a client or account portfolio to improved revenue targets.\n Expertise in managing the full sales cycle, including qualifying prospects, assessing product fit, and identifying growth opportunities.\n Experience using data analysis to inform strategy, guide decision-making, and build compelling business cases.\n Experience developing scalable processes to manage partner relationships, ensuring a high-quality experience from initial outreach to ongoing engagement.\n Proficiency in English.\n Direct experience with the on-demand delivery industry—especially food or grocery delivery.\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
-   "origin": "Grab",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "medium",
-   "ghost_reasons": [
-    "Posted 38 days ago"
+    "Posted 33 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1547,7 +1628,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 45 days ago"
+    "Posted 47 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1574,7 +1655,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 212 days ago"
+    "Posted 213 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1601,7 +1682,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 31 days ago"
+    "Posted 32 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1628,7 +1709,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 2057 days ago"
+    "Posted 2059 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1655,7 +1736,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 39 days ago"
+    "Posted 40 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1720,33 +1801,6 @@
    "score": 0
   },
   {
-   "id": "teamtailor:bobobox:8e53ce1e-d3df-465f-b3d5-8283af2fccad",
-   "title": "Customer Care Unit Associate",
-   "company": "Bobobox",
-   "location": "Kecamatan Cicendo, Indonesia",
-   "url": "https://bobobox.teamtailor.com/jobs/8647657-customer-care-unit-associate",
-   "source": "teamtailor",
-   "posted_at": "2026-11-02T11:14:57+07:00",
-   "text": "The Customer Care Associate ensures Bobobox guests and customers receive excellent service throughout standard operating hours. This role focuses on handling guest inquiries and concerns through chat channels, managing guest reviews across various platforms, and providing timely and professional support across all Bobobox products. The role also contributes to service improvement by identifying recurring guest concerns and collaborating with relevant teams to enhance the overall customer experience. \n What you will do: \n Handle guest inquiries, concerns, and requests through chat channels, as well as manage guest reviews across platforms such as Google Reviews, Online Travel Agencies (OTAs), and TripAdvisor, ensuring timely, accurate, and professional responses. \n Resolve guest issues in accordance with established service standards and company policies, while assessing case urgency and escalating complex or sensitive cases to the relevant teams with clear information for follow-up. \n Identify recurring guest concerns and service gaps, and collaborate with branches and cross-functional teams to support service and operational improvements. \n Support assigned operational tasks, internal projects, administrative activities, and reporting responsibilities, while managing priorities effectively to ensure timely completion. \n You will fit in this job if you: \n Bachelor’s degree in Hospitality, Tourism, Business, Communication, or a related field (or equivalent experience). \n Minimum 1 year of experience in a customer support or customer-facing role (e.g., front office, call center, or guest services). \n Background or experience in the hospitality industry (e.g., hotel, travel, or accommodation services) is strongly preferred. \n Excellent communication, problem-solving, and prioritization skills, with the ability to handle multiple guest concerns professionally. \n Familiarity with hospitality technology, customer service platforms, or review management platforms is preferred. \n Working primarily on regular business days, with flexibility to provide coverage on weekends and public holidays according to the assigned work schedule.",
-   "origin": "Bobobox",
-   "where": "indonesia",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "medium",
-   "ghost_reasons": [
-    "Posted 34 days ago"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [
-    "Asks for 1+ years of experience"
-   ],
-   "score": 0
-  },
-  {
    "id": "teamtailor:bobobox:45712f63-10d0-4493-817d-7d65ccd67e87",
    "title": "On the Job Training - Trainee Staff (Jakarta)",
    "company": "Bobobox",
@@ -1764,12 +1818,39 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 420 days ago"
+    "Posted 421 days ago"
    ],
    "category": "other",
    "timing": "unknown",
    "flags": [
     "Mentions final-year students or graduates; check eligibility"
+   ],
+   "score": 0
+  },
+  {
+   "id": "smartrecruiters:carsales:744000163104419",
+   "title": "Media Solutions Specialist (Part Time 16-month Contract)",
+   "company": "carsales",
+   "location": "Melbourne, VIC, Australia, Hybrid",
+   "url": "https://jobs.smartrecruiters.com/carsales/744000163104419-media-solutions-specialist-part-time-16-month-contract-",
+   "source": "smartrecruiters",
+   "posted_at": "2026-11-22T23:18:58+00:00",
+   "text": "Job Description\nWhat you'll be doing: \n You'll join the Commercial Solutions team, focused on delivering value to our customers through full-funnel solutions, and get hands-on exposure to campaign implementation, product launches, project management and cross-functional stakeholder management.\n Reporting to the Sales Enablement Manager, the Commercial Solutions Specialist works with internal and external stakeholders to develop tailored campaigns and integrated media solutions across Commercial Content, OEM Services, GTM and Ad Specs. You'll manage implementation, set up effective processes and support campaign delivery, so every solution sold is brought to life and delivers the best value for our clients.\n Work with Sales, FUSE, Creative, Editorial and Content teams to manage end-to-end delivery of sponsored, bespoke and commercial content campaigns, from initial proposal through to implementation and final campaign reporting.\n Keep campaign processes smooth for both sales teams and clients, supporting implementation, delivery and reporting.\n Collaborate with Media Product, Sales Enablement and Media Sales teams to support the rollout of new and existing media products.\n Support Go-To-Market (GTM) activity for new product launches, including maintaining collateral, supporting sales enablement resources and keeping the Mindtickle asset library up to date.\n Work cross-functionally with Sales, Dev and Product to support OEM services beyond media, including OEM listing rules, VIN Block, CPO and other operational OEM programs.\n Provide product knowledge across the carsales suite and verticals to support sales enablement and sales teams.\n Collaborate with Product, Creative, DIT/DST, Editorial and Sales teams to identify opportunities to grow revenue, market share and profitability across the portfolio.\n Maintain and update ad specifications and the master MI sheet so they stay accurate, consistent and clear across the portfolio.\n Establish, improve and streamline internal processes to support efficient campaign delivery and reduce manual workload.\n Identify opportunities to improve workflows through stronger cross-functional processes and the use of AI tools.\nQualifications\nWhat we're looking for: \n Experience in a sales, media, product or integration team within media, advertising, marketing or publishing.\n A strong written and verbal communicator, comfortable working with and influencing teams across the business to deliver to a deadline.\n Exceptional organisational skills and the ability to prioritise multiple projects with varied timelines.\n Experience developing and delivering successful client solutions, campaigns and partnerships.\n An understanding of the commercial outcomes needed to win client business, and how to work within a team to get there.\n Outstanding general computer skills, with a strong ability to produce polished, well-presented documents and presentations.\n Sound knowledge of advertising and media, integrated marketing, content and data.\n An eye for detail and an acumen for numbers, with strong presentation and communication skills.\nAdditional Information\nA few other things we want you to know...  \n As an equal opportunity employer, carsales welcomes applications from individuals of all backgrounds, identities, abilities, and life experiences. We are committed to fostering a diverse and inclusive workplace where everyone feels valued and supported. \n If you have a disability or require adjustments to participate fully in the recruitment process, please let us know - we’re here to support you. \n We understand the importance of work-life balance and offer flexible working arrangements, including part-time options. If you’d like to explore this, just ask during the process. \n We’re also a proud Circle Back Initiative employer, which means we commit to responding to every applicant. \n Successful candidates joining the carsales team will need to complete a National Police Record check and must have full-time Austra",
+   "origin": "carsales",
+   "where": "melbourne",
+   "work_mode": "hybrid",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "long",
+   "flags": [
+    "Asks for 16 months; he's free about 3"
    ],
    "score": 0
   },
@@ -1791,7 +1872,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 47 days ago"
+    "Posted 48 days ago"
    ],
    "category": "other",
    "timing": "long",
@@ -1811,6 +1892,15 @@
    "title": "DEX-Nexthink Support Engineer",
    "closed_at": "2026-12-06T03:17:05+00:00",
    "url": "https://remoteOK.com/remote-jobs/remote-dex-nexthink-support-engineer-anovia-1138425"
+  },
+  {
+   "ids": [
+    "teamtailor:bobobox:8e53ce1e-d3df-465f-b3d5-8283af2fccad"
+   ],
+   "company": "Bobobox",
+   "title": "Customer Care Unit Associate",
+   "closed_at": "2026-12-08T07:44:22+00:00",
+   "url": "https://bobobox.teamtailor.com/jobs/8647657-customer-care-unit-associate"
   },
   {
    "ids": [
@@ -1895,6 +1985,15 @@
   },
   {
    "ids": [
+    "smartrecruiters:grab:744000158439469"
+   ],
+   "company": "Grab",
+   "title": "KAM GrabFood, Associate",
+   "closed_at": "2026-12-08T07:44:22+00:00",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000158439469-kam-grabfood-associate"
+  },
+  {
+   "ids": [
     "smartrecruiters:grab:744000152827460"
    ],
    "company": "Grab",
@@ -1928,15 +2027,6 @@
    "title": "P&G Indonesia Management Internship - BRAND",
    "closed_at": "2026-12-03T21:34:59+00:00",
    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/JAKARTA-GENERAL-OFFICE/P-G-Indonesia-Management-Internship---BRAND_R000162236"
-  },
-  {
-   "ids": [
-    "successfactors:careers.reckitt.com:1460461033"
-   ],
-   "company": "Reckitt",
-   "title": "Human Resources Intern",
-   "closed_at": "2026-12-01T10:57:34+00:00",
-   "url": "https://careers.reckitt.com/job/Jakarta-Raya-Human-Resources-Intern-Jawa-NA/1460461033/"
   },
   {
    "ids": [
