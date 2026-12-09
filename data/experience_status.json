@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-08T07:45:31+00:00",
+ "checked_at": "2026-12-09T06:48:12+00:00",
  "status": {
   "https://picoctf.org/": "ok",
   "https://ctftime.org/event/list/upcoming": "ok",
@@ -24,7 +24,7 @@
   "https://msa.monash.edu/jobs": "ok",
   "https://www.volunteer.com.au/": "unknown",
   "https://probonoaustralia.com.au/": "ok",
-  "https://www.redcross.org.au/volunteer/": "ok",
+  "https://www.redcross.org.au/volunteer/": "unknown",
   "https://beconnected.esafety.gov.au/": "ok",
   "https://owasp.org/www-chapter-melbourne/": "ok",
   "https://www.aisa.org.au/": "ok",
@@ -34,7 +34,7 @@
   "https://www.nexon.com.au/careers": "unknown",
   "https://relawantik.or.id/": "ok",
   "https://www.indorelawan.org/": "ok",
-  "https://siberkreasi.id/": "unknown",
+  "https://siberkreasi.id/": "ok",
   "https://itsec.asia/": "ok",
   "https://www.defenxor.com/": "ok",
   "https://spentera.id/": "ok",

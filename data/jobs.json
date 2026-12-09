@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-08T07:44:22+00:00",
+ "generated_at": "2026-12-09T06:47:13+00:00",
  "counts": {
-  "postings_scanned": 6793,
-  "internships": 50,
+  "postings_scanned": 6817,
+  "internships": 46,
   "cyber": 2,
-  "tech": 4,
-  "jakarta": 44,
+  "tech": 5,
+  "jakarta": 39,
   "melbourne": 5,
-  "remote": 1,
+  "remote": 2,
   "by_type": {
-   "internship": 20,
-   "entry": 30,
+   "internship": 15,
+   "entry": 31,
    "student": 0,
    "volunteer": 0
   },
-  "new": 5
+  "new": 1
  },
  "sources": [
   {
@@ -37,16 +37,16 @@
    "company": "Abbott",
    "ats": "workday",
    "slug": "abbott|wd5|abbottcareers",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://abbott.wd5.myworkdayjobs.com/wday/cxs/abbott/abbottcareers/jobs) (https://abbott.wd5.myworkdayjobs.com/wday/cxs/abbott/abbottcareers/jobs)"
+   "error": null
   },
   {
    "company": "Agoda",
    "ats": "greenhouse",
    "slug": "agoda",
    "ok": true,
-   "postings": 309,
+   "postings": 301,
    "error": null
   },
   {
@@ -62,7 +62,7 @@
    "ats": "ashby",
    "slug": "airwallex",
    "ok": true,
-   "postings": 513,
+   "postings": 518,
    "error": null
   },
   {
@@ -70,7 +70,7 @@
    "ats": "workable",
    "slug": "ajaib",
    "ok": true,
-   "postings": 98,
+   "postings": 99,
    "error": null
   },
   {
@@ -86,7 +86,7 @@
    "ats": "amazon",
    "slug": "amazon",
    "ok": true,
-   "postings": 102,
+   "postings": 93,
    "error": null
   },
   {
@@ -94,7 +94,7 @@
    "ats": "remoteboard",
    "slug": "arbeitnow",
    "ok": true,
-   "postings": 113,
+   "postings": 141,
    "error": null
   },
   {
@@ -118,7 +118,7 @@
    "ats": "greenhouse",
    "slug": "binance",
    "ok": true,
-   "postings": 227,
+   "postings": 225,
    "error": null
   },
   {
@@ -142,7 +142,7 @@
    "ats": "greenhouse",
    "slug": "block",
    "ok": true,
-   "postings": 177,
+   "postings": 183,
    "error": null
   },
   {
@@ -150,7 +150,7 @@
    "ats": "teamtailor",
    "slug": "bobobox",
    "ok": true,
-   "postings": 45,
+   "postings": 46,
    "error": null
   },
   {
@@ -166,7 +166,7 @@
    "ats": "smartrecruiters",
    "slug": "canva",
    "ok": true,
-   "postings": 37,
+   "postings": 38,
    "error": null
   },
   {
@@ -182,7 +182,7 @@
    "ats": "greenhouse",
    "slug": "cultureamp",
    "ok": true,
-   "postings": 21,
+   "postings": 22,
    "error": null
   },
   {
@@ -190,7 +190,7 @@
    "ats": "greenhouse",
    "slug": "datadog",
    "ok": true,
-   "postings": 390,
+   "postings": 396,
    "error": null
   },
   {
@@ -230,7 +230,7 @@
    "ats": "smartrecruiters",
    "slug": "grab",
    "ok": true,
-   "postings": 428,
+   "postings": 425,
    "error": null
   },
   {
@@ -238,7 +238,7 @@
    "ats": "greenhouse",
    "slug": "groupib",
    "ok": true,
-   "postings": 18,
+   "postings": 21,
    "error": null
   },
   {
@@ -270,7 +270,7 @@
    "ats": "smartrecruiters",
    "slug": "judobank",
    "ok": true,
-   "postings": 16,
+   "postings": 15,
    "error": null
   },
   {
@@ -310,7 +310,7 @@
    "ats": "lever",
    "slug": "lalamove",
    "ok": true,
-   "postings": 138,
+   "postings": 139,
    "error": null
   },
   {
@@ -333,9 +333,9 @@
    "company": "Mastercard",
    "ats": "workday",
    "slug": "mastercard|wd1|CorporateCareers",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs) (https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs)"
+   "error": null
   },
   {
    "company": "MongoDB",
@@ -349,16 +349,16 @@
    "company": "Motorola Solutions",
    "ats": "workday",
    "slug": "motorolasolutions|wd5|Careers",
-   "ok": false,
-   "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/Careers/jobs) (https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/Careers/jobs)"
+   "ok": true,
+   "postings": 1,
+   "error": null
   },
   {
    "company": "Ninja Van",
    "ats": "lever",
    "slug": "ninjavan",
    "ok": true,
-   "postings": 122,
+   "postings": 120,
    "error": null
   },
   {
@@ -374,7 +374,7 @@
    "ats": "greenhouse",
    "slug": "okx",
    "ok": true,
-   "postings": 408,
+   "postings": 403,
    "error": null
   },
   {
@@ -382,7 +382,7 @@
    "ats": "workday",
    "slug": "pg|wd5|1000",
    "ok": true,
-   "postings": 4,
+   "postings": 0,
    "error": null
   },
   {
@@ -454,7 +454,7 @@
    "ats": "remoteboard",
    "slug": "remoteok",
    "ok": true,
-   "postings": 3,
+   "postings": 4,
    "error": null
   },
   {
@@ -494,7 +494,7 @@
    "ats": "smartrecruiters",
    "slug": "seek",
    "ok": true,
-   "postings": 38,
+   "postings": 40,
    "error": null
   },
   {
@@ -502,7 +502,7 @@
    "ats": "ashby",
    "slug": "sophos",
    "ok": true,
-   "postings": 94,
+   "postings": 93,
    "error": null
   },
   {
@@ -518,7 +518,7 @@
    "ats": "greenhouse",
    "slug": "stripe",
    "ok": true,
-   "postings": 741,
+   "postings": 738,
    "error": null
   },
   {
@@ -558,7 +558,7 @@
    "ats": "ashby",
    "slug": "xero",
    "ok": true,
-   "postings": 102,
+   "postings": 107,
    "error": null
   }
  ],
@@ -586,7 +586,7 @@
    "category": "cyber",
    "timing": "unknown",
    "flags": [],
-   "score": 74
+   "score": 69
   },
   {
    "id": "smartrecruiters:seek:744000164224389",
@@ -616,19 +616,19 @@
    "score": 64
   },
   {
-   "id": "successfactors:careers.ey.com:1073580001",
-   "title": "CBS - Internal Audit (System & Procedure) Associate",
-   "company": "EY",
-   "location": "Jakarta, ID, 12190",
-   "url": "https://careers.ey.com/ey/job/Jakarta-CBS-Internal-Audit-%28System-&-Procedure%29-Associate-12190/1073580001/",
-   "source": "successfactors",
-   "posted_at": null,
-   "text": "Join our Core Business Services (CBS) team and you will help support the important business enablement functions that keep our organization running strong. As a CBS professional, you will work across teams to provide the knowledge, resources and tools that help EY deliver exceptional quality service to our clients, win in the marketplace and support EY’s growth and profitability. Major teams within CBS include Finance, Asset Management, Information Technology, Talent, Legal, Brand Marketing and Communications, Business Development, and Risk Management.",
-   "origin": "EY",
+   "id": "workday:motorolasolutions:R71232",
+   "title": "Pre-Sales Engineer Intern",
+   "company": "Motorola Solutions",
+   "location": "Jakarta, Indonesia",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Jakarta-Indonesia/Pre-Sales-Engineer-Intern_R71232",
+   "source": "workday",
+   "posted_at": "2026-12-01T06:47:46+00:00",
+   "text": "",
+   "origin": "Motorola Solutions",
    "where": "jakarta",
    "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-11-23T16:46:43+00:00",
+   "role_type": "internship",
+   "first_seen": "2026-12-01T10:57:34+00:00",
    "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
@@ -638,7 +638,7 @@
    "category": "tech",
    "timing": "unknown",
    "flags": [],
-   "score": 54
+   "score": 59
   },
   {
    "id": "amazon:10616252",
@@ -666,6 +666,31 @@
    "score": 54
   },
   {
+   "id": "successfactors:careers.ey.com:1073580001",
+   "title": "CBS - Internal Audit (System & Procedure) Associate",
+   "company": "EY",
+   "location": "Jakarta, ID, 12190",
+   "url": "https://careers.ey.com/ey/job/Jakarta-CBS-Internal-Audit-%28System-&-Procedure%29-Associate-12190/1073580001/",
+   "source": "successfactors",
+   "posted_at": null,
+   "text": "Join our Core Business Services (CBS) team and you will help support the important business enablement functions that keep our organization running strong. As a CBS professional, you will work across teams to provide the knowledge, resources and tools that help EY deliver exceptional quality service to our clients, win in the marketplace and support EY’s growth and profitability. Major teams within CBS include Finance, Asset Management, Information Technology, Talent, Legal, Brand Marketing and Communications, Business Development, and Risk Management.",
+   "origin": "EY",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "tech",
+   "timing": "unknown",
+   "flags": [],
+   "score": 49
+  },
+  {
    "id": "workable:ajaib:F9B5CD37E4",
    "title": "Product Manager Internship",
    "company": "Ajaib",
@@ -683,7 +708,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 39 days ago"
+    "Posted 40 days ago"
    ],
    "category": "tech",
    "timing": "good",
@@ -708,7 +733,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 49 days ago"
+    "Posted 50 days ago"
    ],
    "category": "tech",
    "timing": "good",
@@ -849,185 +874,6 @@
    "score": 24
   },
   {
-   "id": "successfactors:careers.ey.com:1442246633",
-   "title": "CBS - Finance - Account Receivable (AR) Associate",
-   "company": "EY",
-   "location": "Jakarta, ID, 12190",
-   "url": "https://careers.ey.com/ey/job/Jakarta-CBS-Finance-Account-Receivable-%28AR%29-Associate-12190/1442246633/",
-   "source": "successfactors",
-   "posted_at": null,
-   "text": "Join our Core Business Services (CBS) team and you will help support the important business enablement functions that keep our organization running strong. As a CBS professional, you will work across teams to provide the knowledge, resources and tools that help EY deliver exceptional quality service to our clients, win in the marketplace and support EY’s growth and profitability. Major teams within CBS include Finance, Information Technology, Talent, Legal, Brand Marketing and Communications, Business Development, and Risk Management.\nJoin our Finance team and you will help enable EY client account teams and management to run the business effectively, by participating in one of our services (i.e. Billing, Payroll, Account Payable, etc). You’ll help to improve engagement profitability, manage enterprise wide risk and support market development activities. You will support EY planning, reporting and forecasting and analysis, or help EY people manage day-to-day activities, such as managing engagements, process and auditing time and expense or invoice processing. You’ll also work with other parts of our organisation, sharing your financial experience and insights to achieve specific goals. You’ll get all the support you need to stay on top of regulations — and the advice and help you‘ll need to meet your own professional goals.\nWith so many offerings, you have the opportunity to develop your career through a broad scope of engagements, mentoring and formal learning. That’s how we develop outstanding leaders who team to deliver on our promises to all of our stakeholders, and in so doing, play a critical role in building a better working world for our people, for our clients and for our communities. Sound interesting? Well this is just the beginning. Because whenever you join, however long you stay, the exceptional EY experience lasts a lifetime.\n Job Description :\n Prepare and issue client invoices accurately and in a timely manner.Monitor and maintain accounts receivable records to ensure all payments are properly recorded and reconciled.\n Follow up on outstanding invoices and coordinate with clients to ensure timely collection of payments.Investigate and resolve billing discrepancies, payment issues, and account-related inquiries.\n Prepare aging reports and analyze overdue accounts to support collection efforts and minimize bad debt risks.\n Collaborate with internal teams to ensure accurate billing information and proper revenue recognition.\n Assist in month-end and year-end closing activities, including reconciliations and receivable reporting.\n Maintain compliance with company policies, accounting standards, and internal controls while supporting continuous process improvement initiatives.\n Requirements:\n Candidate must possess at least a Bachelor's Degree in Accounting, Finance, or related field with a minimum GPA of 3.20 out of 4.00 from reputable universities (local or overseas).\n Have strong knowledge of Accounts Receivable processes, invoicing, collections, and reconciliation.Proficient in Microsoft Excel, including financial formulas and data analysis.\n Have good communication and interpersonal skills, with the ability to interact effectively with clients and internal stakeholders.\n Ability to communicate both written and oral in English.\n Have a strong understanding of accounting principles and financial reporting.\n Detail-oriented, organized, and able to work under tight deadlines.",
-   "origin": "EY",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [],
-   "score": 24
-  },
-  {
-   "id": "successfactors:careers.ey.com:1032490801",
-   "title": "Risk Transformation (FSO) - Junior Consultant",
-   "company": "EY",
-   "location": "Jakarta, ID, 12190",
-   "url": "https://careers.ey.com/ey/job/Jakarta-Risk-Transformation-%28FSO%29-Junior-Consultant-12190/1032490801/",
-   "source": "successfactors",
-   "posted_at": null,
-   "text": "Who we are",
-   "origin": "EY",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [],
-   "score": 24
-  },
-  {
-   "id": "successfactors:careers.ey.com:1243950601",
-   "title": "Junior Consultant - Supply Chain & Operations",
-   "company": "EY",
-   "location": "Jakarta, ID, 12190",
-   "url": "https://careers.ey.com/ey/job/Jakarta-Junior-Consultant-Supply-Chain-&-Operations-12190/1243950601/",
-   "source": "successfactors",
-   "posted_at": null,
-   "text": "EY Consulting is global practice with more than 70,000 people around the globe. We are building a better working world by transforming businesses through the power of people, technology and innovation. Our client-centric approach focuses on driving long-term value for our clients by solving their most strategic problems, and our consulting services are recognized by the global analyst community and our 25+ alliance partners. EY Consulting is made up of three sub-service lines: Business Consulting, Technology Consulting and People Advisory Services.\n What you will do \n As a member of the Business Consulting, you will contribute technically to Consulting client engagements and internal projects including business development. An important part of your role will be to actively establish internal and external professional relationships. You will also assist in identifying potential business opportunities for Ernst & Young within existing engagements and escalate these as appropriate.\n Our consultants are creative, analytical, self-driven, effective collaborators and leaders who work seamlessly within integrated teams in different environments. You will have access to world class methods and knowledge, and innovative EY learning program (such as EY Tech MBA) with the opportunity to build a better working world.\n As a Junior Consultant in our Consulting - Supply Chain & Operations team, you will gain the opportunity to work on projects across  Supply Chain , Procurement , Operational Excellence , and Manufacturing Excellence . If you already have experience in these areas, we would love to hear about it. If not, show us your potential to grow into a strong consultant in these fields—and we will provide the support and development to help you get there.\n Responsibilities, Qualifications, Certifications\n Client delivery responsibilities \n Contribute to engagement team to integrate client’s strategy and technology.\n Participate as a fieldwork team member in Consulting engagements for supply chain and operation management.\n Work effectively as a team member, sharing responsibility, providing support, maintaining communication, and updating senior team members on progress.\n Leverage data and technology to assist senior team members in providing innovative solutions to client’s challenges.\n Assist in preparing high quality work products for clients and other related parties in timely manner.\n Anticipate and identify risks within engagements and raise any issues with senior members of the team.\n Develop and maintain productive working relationships with client personnel.\n Qualifications: \n Have a bachelor’s degree in the areas of Industrial Engineering / Business Administration / Operation Management . Master’s degree will be an advantage.\n Fresh graduate with limited working experience.\n Min GPA 3.20 out of 4.00 from reputable universities.\n Understanding on the principles of business management.\n Excellent communication, presentation, and interpersonal skills.\n Fluency in Indonesia and proficiency in English is a mandatory, both verbal and written.\n Fluency in using key Microsoft Office.\n Have high ability to work individually and collaboratively with others.\n Have high ability to work effectively under pressure and meet established goals and objectives within the specified deadline.\n Highly motivated and a strong drive to learn including independent learning.\n Ability to work across different disciplines, move into new challenges and develop a robust understanding of different industries.\n Why work with us \n EY values:\n People who demonstrate integrity, respect, teaming and inclusiveness\n People with energy, enthusiasm and the courage to lead\n People who build relationships based on doing the right thing\n Diversity and inclusiveness are core to who we are and how we work\n EY amplifies social impact through EY Ripples\n EY enables rapid upskills of our people for hot skills required to enable the business and our clients through EY Badges",
-   "origin": "EY",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [
-    "Mentions final-year students or graduates; check eligibility"
-   ],
-   "score": 24
-  },
-  {
-   "id": "successfactors:careers.ey.com:1427779133",
-   "title": "Climate Change and Sustainability Services - Associate",
-   "company": "EY",
-   "location": "Jakarta, ID, 12190",
-   "url": "https://careers.ey.com/ey/job/Jakarta-Climate-Change-and-Sustainability-Services-Associate-12190/1427779133/",
-   "source": "successfactors",
-   "posted_at": null,
-   "text": "EY’s global Climate Change and Sustainability Services (CCaSS) teams understand the evolving pressures surrounding sustainability and climate-related issues. As a response, CCaSS helps companies navigate these challenges by understanding and evaluating broader impacts and outcomes, identifying opportunities, and supporting the reporting of non-financial performance risks to their stakeholders. Our professionals are highly qualified and trained, with deep industry knowledge and a global presence. \n Join EY Indonesia’s CCaSS to be a member of a multidisciplinary team working to empower clients in understanding and managing their environmental and social impacts, as well as the risks and opportunities arising from climate change and sustainability issues. With long-term experience in the Indonesian market as sustainability professionals, being a part of the team will enable you to experience continuous professional development through diverse experiences, world-class learning, and individually tailored coaching. That’s how we develop outstanding leaders to deliver on our promises to our stakeholders, and in so doing, play a critical role in building a better working world for our people, our clients, and our communities.\n About the opportunity \n CCaSS is part of our Assurance group, which is one of the most trusted, respected, and influential organizations in the industry. As part of our team, you can take part in both advisory and assurance engagements, both enabling institutional progress in sustainability and ensuring the integrity of critical sustainability-related information. Our services span climate and decarbonization, sustainability, environment, health and safety (EHS), as well as sustainability reporting and assurance. \n Your key responsibilities \n You’ll spend most of your time assisting clients to identify, measure, and manage impact, risks, and opportunities as they transition their organizations in alignment with global and national climate ambitions. As a sustainability practitioner, the development of your skills and capabilities are important to us amid rapidly expanding science and knowledge in sustainability. You will also actively contribute to the growth and development of the CCaSS practice by taking operational responsibility and accountability for engagement team support and delivery. \n Skills and attributes for success  \n Assisting, analyzing, and conducting customized research to support clients in sustainability/ESG transformation, decarbonization, climate change risks and opportunities, EHS, sustainability reporting and other related services.\n Supporting and conducting assurance engagements over non-financial information and sustainability disclosures, including reporting prepared in accordance with GRI Standards, IFRS S1 and S2, TCFD, SASB, and other relevant frameworks.\n Assisting clients in enhancing their sustainability reporting through materiality assessments, gap assessments against applicable reporting standards and frameworks, benchmarking analyses, and recommendations to strengthen reporting processes, governance, risk management, and internal controls.\n Maintaining strong working relationships with key business decision-makers, both internally and externally.\n Communicating EY’s scope of services and supporting the delivery of CCaSS projects, with an emphasis on complex and/or specialized issues within assurance and advisory capacities.\n Identifying and communicating trends, developments, and key performance drivers relevant to clients, while demonstrating a deep understanding of the industry and marketplace.\n Supporting client relationships, business development activities, and account management initiatives through the development of thought leadership, client and internal materials, as well as training.\n To qualify for the role, you must have:  \n A Bachelor’s or Master’s degree in environmental studies /engineering /sustainable development /management or business with a sustainability ",
-   "origin": "EY",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [],
-   "score": 24
-  },
-  {
-   "id": "successfactors:careers.ey.com:1268656101",
-   "title": "Mandarin-Speaking Junior Tax Consultant",
-   "company": "EY",
-   "location": "Jakarta, ID, 12190",
-   "url": "https://careers.ey.com/ey/job/Jakarta-Mandarin-Speaking-Junior-Tax-Consultant-12190/1268656101/",
-   "source": "successfactors",
-   "posted_at": null,
-   "text": "As a member of staff within the Tax practice, you'll join a globally-integrated team that helps leading organizations identify risk areas and sustainable planning opportunities for indirect taxes throughout the tax life cycle. Your work will impact to client needs. You'll assist in devising and providing recommendations to address a wide range of issues and problems. In doing so, you'll help clients meet their compliance obligations and business goals around the world.\n In Tax, we have more than 35,000 people globally who help our clients understand and manage their tax compliance and reporting obligations responsibly and proactively. We help them assess, improve and monitor their tax function’s processes, controls and risk management and maintain effective relationships with the tax authorities.\n Tax has sub-service lines which cover a wide range of issues: Business Tax Services, Global Compliance and Reporting, Human Capital, Indirect Tax, International Tax and Transaction Services.\n Client responsibilities  \n Work effectively as a member of a worldwide network of professional advisors, sharing responsibility, providing support, maintaining communication and updating senior team members on progress\n Collaborate with a team of tax professionals to combine diverse cross-border  experience with local tax knowledge across a broad spectrum of industries  \n Participate and assist in preparing for meetings with management teams\n Assist in preparing reports and schedules that will be delivered to clients and other parties\n Develop and maintain productive working relationships with client personnel\n Build strong internal relationships within Tax and across other service lines \n People responsibilities  \n Contribute to people initiatives, including recruiting and retaining tax professionals\n Maintain an educational program to develop personal skills on an ongoing basis\n Understand and follow workplace policies and procedures\n Requirements \n Bachelor's Degree, preferably in Accounting, Fiscal Administration, Finance, Business, Economics  from reputable overseas or local Universities, with minimum GPA 3.20 out of 4.00 or equivalent.\n Proficient in Mandarin, English, and Indonesian, both verbal and written. \n Brevet certification will be a distinct advantage\n Should be capable of working effectively under pressure and meeting established goals & objectives within the specific deadline, while maintaining high quality at all times.\n Excellent communication, presentation and interpersonal skills in dealing with people at all professional levels will also be highly valued.\n Should be proactive, highly motivated and able to work effectively in a team.\n Familiarity with MS Office application (Excel, Word, PowerPoint) is essential.\n Experience in a similar role in another reputable accounting firm will be a distinct advantage.",
-   "origin": "EY",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [],
-   "score": 24
-  },
-  {
-   "id": "successfactors:jobs.sea.deloitte.com:1369912066",
-   "title": "A&A - Intern - Audit",
-   "company": "Deloitte (SEA)",
-   "location": "Jakarta, ID",
-   "url": "https://jobs.sea.deloitte.com/job/Jakarta-A&A-Intern-Audit/1369912066/",
-   "source": "successfactors",
-   "posted_at": null,
-   "text": "What impact will you make? \nAt Deloitte, we offer a unique and exceptional career experience to inspire and empower talents like you to make an impact that matters for our clients, people and community. Whatever your aspirations, Deloitte offers you a highly inclusive, collaborative workplace and unrivalled opportunities to realize your full potential. We are always looking for people with the relentless energy to push themselves further, and to find new avenues and unique ways to reach our shared goals.\nSo what are you waiting for? Join the winning team now.\n Work you’ll do \n Assisting audit staff in performing vouching procedures and preparing audit working papers in accordance with the firm’s audit methodology;\n Performing basic analytical reviews and documentation of audit evidence under supervision;\n Supporting the team in administrative tasks, including working paper filing, documentation management, and audit file organization;\n Assisting in data compilation and reconciliation from client-provided information;\n Participating in internal discussions and learning sessions related to audit methodology, accounting standards, and firm procedures; and\n Maintaining confidentiality and professional conduct throughout the engagement.\n Requirements \n A final year Accountancy student from a reputable university \n Excellent academic result (minimum GPA 3.00) \n Strong initiative and motivation \n Good analytical and problem solving ability \n Ability to prioritize tasks and work on multiple assignment under tight time deadlines \n Able to work in team \n Good interpersonal skill \n Proficient in English, both spoken and written \n Computer literate; Microsoft Office, internet, etc \n Available to join January 4, 2027 - April 30, 2027 \n Due to volume of applications, we regret only shortlisted candidates will be notified.",
-   "origin": "Deloitte (SEA)",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T14:04:15+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [
-    "Mentions final-year students or graduates; check eligibility"
-   ],
-   "score": 24
-  },
-  {
-   "id": "successfactors:jobs.sea.deloitte.com:1367043266",
-   "title": "A&A - Internal Audit - Intern",
-   "company": "Deloitte (SEA)",
-   "location": "Jakarta, ID",
-   "url": "https://jobs.sea.deloitte.com/job/Jakarta-A&A-Internal-Audit-Intern/1367043266/",
-   "source": "successfactors",
-   "posted_at": null,
-   "text": "Title: Service Line (based in ) – Intern \n Are you ready to unleash your potential? \nAt Deloitte, our purpose is to make an impact that matters for our clients, our people, and the communities we serve. \nWe believe we have a responsibility to be a force for good, and WorldImpact is our portfolio of initiatives focused on making a tangible impact on society’s biggest challenges and creating a better future. We strive to advise clients on how to deliver purpose-led growth and embed more equitable, inclusive as well as sustainable business practices. \nHence, we seek talented individuals driven to excel and innovate, working together to achieve our shared goals. \nWe are committed to creating positive work experiences that foster a culture of respect and inclusion, where diverse perspectives are celebrated, and everyone is recognised for their contributions.\nReady to unleash your potential with us? Join the winning team now!\n Work you’ll do \n Internal Control over Financial Reporting \n Deliver Internal Control over Financial Reporting (ICOFR) engagement to a diverse portfolio of clients.\n  Support client in designing robust internal control, as well ass documenting the required documentation referring to applicable regulation and best practices.\n Identify risk and control of client’s process, as well as providing clear and actionable recommendation for any identified deficiencies.\n Conduct interim and yead-end testing for the ICOFR implementation.\n Support client in providing clear and comprehensive report of ICOFR effectiveness.\n Supporting the implementation financial and management reporting system\n IT General Control \n Perform IT controls assessment based on Risk Control Matrices (RCM) in ITGC area.\n Support team in identifying updates required for the existing RCM.\n Proactively assist the team in various aspects of the project.\n Prepare workpapers and deliverables.\n Contribute to the development of your own and team’s technical skill.\n Keep up to date with local and national technology, business and economic issues.\n Adhere to compliance and IT risk management matters.\n Your role as a leader \nAt Deloitte, we believe in the importance of empowering our people to be leaders at all levels. We connect our purpose and shared values to identify issues as well as to make an impact that matters to our clients, people and the communities. Additionally, Intern  across our Firm are expected to:\n Demonstrate a strong commitment to personal learning and development.\n Understand how our daily work contributes to the priorities of the team and business.\n Understand the set expectations and demonstrate accountability in keeping personal performance on track.\n Actively focus on developing effective communications and relationship-building skills with stakeholders, clients and team.\n Demonstrate an appreciation for working with others.\n Understand what is fundamental to Deloitte’s success as a business.\n Demonstrate integrity and an awareness of strengths, differences, and personal impact.\n Develop their understanding of Deloitte and offer a fresh perspective.\n Requirements \n - Bachelor Degree in Accounting/Computer Science/Information Technology or equivalent (min. GPA 3.00)\n- Strong understanding of COSO Internal Control Framework, PCAOB 2201 ICOFR, and Risk Management\n - Have interest in IT audit/IT assurance/IT assessment and familiar with general IT controls (GITC) \n - Excellent analytical skill\n - Fluent in English\n - Have interest in IT audit/IT assurance/IT assessment and familiar with general IT controls (GITC) \n Due to volume of applications, we regret only shortlisted candidates will be notified. Candidates will only be contacted by authorized Deloitte Recruiters via firm’s business contact number or business email address.",
-   "origin": "Deloitte (SEA)",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T14:04:15+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [],
-   "score": 24
-  },
-  {
    "id": "successfactors:careers.reckitt.com:1460461033",
    "title": "Human Resources Intern",
    "company": "Reckitt",
@@ -1041,7 +887,7 @@
    "work_mode": "onsite",
    "role_type": "internship",
    "first_seen": "2026-11-25T04:54:20+00:00",
-   "is_new": true,
+   "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -1068,7 +914,7 @@
    "work_mode": "onsite",
    "role_type": "entry",
    "first_seen": "2026-12-08T07:44:22+00:00",
-   "is_new": true,
+   "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -1095,7 +941,7 @@
    "work_mode": "onsite",
    "role_type": "entry",
    "first_seen": "2026-12-08T07:44:22+00:00",
-   "is_new": true,
+   "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -1188,15 +1034,169 @@
    "score": 19
   },
   {
-   "id": "workday:pg:R000162235",
-   "title": "P&G Indonesia Management Internship - SALES",
-   "company": "P&G",
-   "location": "JAKARTA GENERAL OFFICE",
-   "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-GENERAL-OFFICE/P-G-Indonesia-Management-Internship---SALES_R000162235",
-   "source": "workday",
-   "posted_at": "2026-11-07T07:44:36+00:00",
-   "text": "",
-   "origin": "P&G",
+   "id": "successfactors:careers.ey.com:1442246633",
+   "title": "CBS - Finance - Account Receivable (AR) Associate",
+   "company": "EY",
+   "location": "Jakarta, ID, 12190",
+   "url": "https://careers.ey.com/ey/job/Jakarta-CBS-Finance-Account-Receivable-%28AR%29-Associate-12190/1442246633/",
+   "source": "successfactors",
+   "posted_at": null,
+   "text": "Join our Core Business Services (CBS) team and you will help support the important business enablement functions that keep our organization running strong. As a CBS professional, you will work across teams to provide the knowledge, resources and tools that help EY deliver exceptional quality service to our clients, win in the marketplace and support EY’s growth and profitability. Major teams within CBS include Finance, Information Technology, Talent, Legal, Brand Marketing and Communications, Business Development, and Risk Management.\nJoin our Finance team and you will help enable EY client account teams and management to run the business effectively, by participating in one of our services (i.e. Billing, Payroll, Account Payable, etc). You’ll help to improve engagement profitability, manage enterprise wide risk and support market development activities. You will support EY planning, reporting and forecasting and analysis, or help EY people manage day-to-day activities, such as managing engagements, process and auditing time and expense or invoice processing. You’ll also work with other parts of our organisation, sharing your financial experience and insights to achieve specific goals. You’ll get all the support you need to stay on top of regulations — and the advice and help you‘ll need to meet your own professional goals.\nWith so many offerings, you have the opportunity to develop your career through a broad scope of engagements, mentoring and formal learning. That’s how we develop outstanding leaders who team to deliver on our promises to all of our stakeholders, and in so doing, play a critical role in building a better working world for our people, for our clients and for our communities. Sound interesting? Well this is just the beginning. Because whenever you join, however long you stay, the exceptional EY experience lasts a lifetime.\n Job Description :\n Prepare and issue client invoices accurately and in a timely manner.Monitor and maintain accounts receivable records to ensure all payments are properly recorded and reconciled.\n Follow up on outstanding invoices and coordinate with clients to ensure timely collection of payments.Investigate and resolve billing discrepancies, payment issues, and account-related inquiries.\n Prepare aging reports and analyze overdue accounts to support collection efforts and minimize bad debt risks.\n Collaborate with internal teams to ensure accurate billing information and proper revenue recognition.\n Assist in month-end and year-end closing activities, including reconciliations and receivable reporting.\n Maintain compliance with company policies, accounting standards, and internal controls while supporting continuous process improvement initiatives.\n Requirements:\n Candidate must possess at least a Bachelor's Degree in Accounting, Finance, or related field with a minimum GPA of 3.20 out of 4.00 from reputable universities (local or overseas).\n Have strong knowledge of Accounts Receivable processes, invoicing, collections, and reconciliation.Proficient in Microsoft Excel, including financial formulas and data analysis.\n Have good communication and interpersonal skills, with the ability to interact effectively with clients and internal stakeholders.\n Ability to communicate both written and oral in English.\n Have a strong understanding of accounting principles and financial reporting.\n Detail-oriented, organized, and able to work under tight deadlines.",
+   "origin": "EY",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 19
+  },
+  {
+   "id": "successfactors:careers.ey.com:1032490801",
+   "title": "Risk Transformation (FSO) - Junior Consultant",
+   "company": "EY",
+   "location": "Jakarta, ID, 12190",
+   "url": "https://careers.ey.com/ey/job/Jakarta-Risk-Transformation-%28FSO%29-Junior-Consultant-12190/1032490801/",
+   "source": "successfactors",
+   "posted_at": null,
+   "text": "Who we are",
+   "origin": "EY",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 19
+  },
+  {
+   "id": "successfactors:careers.ey.com:1243950601",
+   "title": "Junior Consultant - Supply Chain & Operations",
+   "company": "EY",
+   "location": "Jakarta, ID, 12190",
+   "url": "https://careers.ey.com/ey/job/Jakarta-Junior-Consultant-Supply-Chain-&-Operations-12190/1243950601/",
+   "source": "successfactors",
+   "posted_at": null,
+   "text": "EY Consulting is global practice with more than 70,000 people around the globe. We are building a better working world by transforming businesses through the power of people, technology and innovation. Our client-centric approach focuses on driving long-term value for our clients by solving their most strategic problems, and our consulting services are recognized by the global analyst community and our 25+ alliance partners. EY Consulting is made up of three sub-service lines: Business Consulting, Technology Consulting and People Advisory Services.\n What you will do \n As a member of the Business Consulting, you will contribute technically to Consulting client engagements and internal projects including business development. An important part of your role will be to actively establish internal and external professional relationships. You will also assist in identifying potential business opportunities for Ernst & Young within existing engagements and escalate these as appropriate.\n Our consultants are creative, analytical, self-driven, effective collaborators and leaders who work seamlessly within integrated teams in different environments. You will have access to world class methods and knowledge, and innovative EY learning program (such as EY Tech MBA) with the opportunity to build a better working world.\n As a Junior Consultant in our Consulting - Supply Chain & Operations team, you will gain the opportunity to work on projects across  Supply Chain , Procurement , Operational Excellence , and Manufacturing Excellence . If you already have experience in these areas, we would love to hear about it. If not, show us your potential to grow into a strong consultant in these fields—and we will provide the support and development to help you get there.\n Responsibilities, Qualifications, Certifications\n Client delivery responsibilities \n Contribute to engagement team to integrate client’s strategy and technology.\n Participate as a fieldwork team member in Consulting engagements for supply chain and operation management.\n Work effectively as a team member, sharing responsibility, providing support, maintaining communication, and updating senior team members on progress.\n Leverage data and technology to assist senior team members in providing innovative solutions to client’s challenges.\n Assist in preparing high quality work products for clients and other related parties in timely manner.\n Anticipate and identify risks within engagements and raise any issues with senior members of the team.\n Develop and maintain productive working relationships with client personnel.\n Qualifications: \n Have a bachelor’s degree in the areas of Industrial Engineering / Business Administration / Operation Management . Master’s degree will be an advantage.\n Fresh graduate with limited working experience.\n Min GPA 3.20 out of 4.00 from reputable universities.\n Understanding on the principles of business management.\n Excellent communication, presentation, and interpersonal skills.\n Fluency in Indonesia and proficiency in English is a mandatory, both verbal and written.\n Fluency in using key Microsoft Office.\n Have high ability to work individually and collaboratively with others.\n Have high ability to work effectively under pressure and meet established goals and objectives within the specified deadline.\n Highly motivated and a strong drive to learn including independent learning.\n Ability to work across different disciplines, move into new challenges and develop a robust understanding of different industries.\n Why work with us \n EY values:\n People who demonstrate integrity, respect, teaming and inclusiveness\n People with energy, enthusiasm and the courage to lead\n People who build relationships based on doing the right thing\n Diversity and inclusiveness are core to who we are and how we work\n EY amplifies social impact through EY Ripples\n EY enables rapid upskills of our people for hot skills required to enable the business and our clients through EY Badges",
+   "origin": "EY",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [
+    "Mentions final-year students or graduates; check eligibility"
+   ],
+   "score": 19
+  },
+  {
+   "id": "successfactors:careers.ey.com:1427779133",
+   "title": "Climate Change and Sustainability Services - Associate",
+   "company": "EY",
+   "location": "Jakarta, ID, 12190",
+   "url": "https://careers.ey.com/ey/job/Jakarta-Climate-Change-and-Sustainability-Services-Associate-12190/1427779133/",
+   "source": "successfactors",
+   "posted_at": null,
+   "text": "EY’s global Climate Change and Sustainability Services (CCaSS) teams understand the evolving pressures surrounding sustainability and climate-related issues. As a response, CCaSS helps companies navigate these challenges by understanding and evaluating broader impacts and outcomes, identifying opportunities, and supporting the reporting of non-financial performance risks to their stakeholders. Our professionals are highly qualified and trained, with deep industry knowledge and a global presence. \n Join EY Indonesia’s CCaSS to be a member of a multidisciplinary team working to empower clients in understanding and managing their environmental and social impacts, as well as the risks and opportunities arising from climate change and sustainability issues. With long-term experience in the Indonesian market as sustainability professionals, being a part of the team will enable you to experience continuous professional development through diverse experiences, world-class learning, and individually tailored coaching. That’s how we develop outstanding leaders to deliver on our promises to our stakeholders, and in so doing, play a critical role in building a better working world for our people, our clients, and our communities.\n About the opportunity \n CCaSS is part of our Assurance group, which is one of the most trusted, respected, and influential organizations in the industry. As part of our team, you can take part in both advisory and assurance engagements, both enabling institutional progress in sustainability and ensuring the integrity of critical sustainability-related information. Our services span climate and decarbonization, sustainability, environment, health and safety (EHS), as well as sustainability reporting and assurance. \n Your key responsibilities \n You’ll spend most of your time assisting clients to identify, measure, and manage impact, risks, and opportunities as they transition their organizations in alignment with global and national climate ambitions. As a sustainability practitioner, the development of your skills and capabilities are important to us amid rapidly expanding science and knowledge in sustainability. You will also actively contribute to the growth and development of the CCaSS practice by taking operational responsibility and accountability for engagement team support and delivery. \n Skills and attributes for success  \n Assisting, analyzing, and conducting customized research to support clients in sustainability/ESG transformation, decarbonization, climate change risks and opportunities, EHS, sustainability reporting and other related services.\n Supporting and conducting assurance engagements over non-financial information and sustainability disclosures, including reporting prepared in accordance with GRI Standards, IFRS S1 and S2, TCFD, SASB, and other relevant frameworks.\n Assisting clients in enhancing their sustainability reporting through materiality assessments, gap assessments against applicable reporting standards and frameworks, benchmarking analyses, and recommendations to strengthen reporting processes, governance, risk management, and internal controls.\n Maintaining strong working relationships with key business decision-makers, both internally and externally.\n Communicating EY’s scope of services and supporting the delivery of CCaSS projects, with an emphasis on complex and/or specialized issues within assurance and advisory capacities.\n Identifying and communicating trends, developments, and key performance drivers relevant to clients, while demonstrating a deep understanding of the industry and marketplace.\n Supporting client relationships, business development activities, and account management initiatives through the development of thought leadership, client and internal materials, as well as training.\n To qualify for the role, you must have:  \n A Bachelor’s or Master’s degree in environmental studies /engineering /sustainable development /management or business with a sustainability ",
+   "origin": "EY",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 19
+  },
+  {
+   "id": "successfactors:careers.ey.com:1268656101",
+   "title": "Mandarin-Speaking Junior Tax Consultant",
+   "company": "EY",
+   "location": "Jakarta, ID, 12190",
+   "url": "https://careers.ey.com/ey/job/Jakarta-Mandarin-Speaking-Junior-Tax-Consultant-12190/1268656101/",
+   "source": "successfactors",
+   "posted_at": null,
+   "text": "As a member of staff within the Tax practice, you'll join a globally-integrated team that helps leading organizations identify risk areas and sustainable planning opportunities for indirect taxes throughout the tax life cycle. Your work will impact to client needs. You'll assist in devising and providing recommendations to address a wide range of issues and problems. In doing so, you'll help clients meet their compliance obligations and business goals around the world.\n In Tax, we have more than 35,000 people globally who help our clients understand and manage their tax compliance and reporting obligations responsibly and proactively. We help them assess, improve and monitor their tax function’s processes, controls and risk management and maintain effective relationships with the tax authorities.\n Tax has sub-service lines which cover a wide range of issues: Business Tax Services, Global Compliance and Reporting, Human Capital, Indirect Tax, International Tax and Transaction Services.\n Client responsibilities  \n Work effectively as a member of a worldwide network of professional advisors, sharing responsibility, providing support, maintaining communication and updating senior team members on progress\n Collaborate with a team of tax professionals to combine diverse cross-border  experience with local tax knowledge across a broad spectrum of industries  \n Participate and assist in preparing for meetings with management teams\n Assist in preparing reports and schedules that will be delivered to clients and other parties\n Develop and maintain productive working relationships with client personnel\n Build strong internal relationships within Tax and across other service lines \n People responsibilities  \n Contribute to people initiatives, including recruiting and retaining tax professionals\n Maintain an educational program to develop personal skills on an ongoing basis\n Understand and follow workplace policies and procedures\n Requirements \n Bachelor's Degree, preferably in Accounting, Fiscal Administration, Finance, Business, Economics  from reputable overseas or local Universities, with minimum GPA 3.20 out of 4.00 or equivalent.\n Proficient in Mandarin, English, and Indonesian, both verbal and written. \n Brevet certification will be a distinct advantage\n Should be capable of working effectively under pressure and meeting established goals & objectives within the specific deadline, while maintaining high quality at all times.\n Excellent communication, presentation and interpersonal skills in dealing with people at all professional levels will also be highly valued.\n Should be proactive, highly motivated and able to work effectively in a team.\n Familiarity with MS Office application (Excel, Word, PowerPoint) is essential.\n Experience in a similar role in another reputable accounting firm will be a distinct advantage.",
+   "origin": "EY",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 19
+  },
+  {
+   "id": "successfactors:jobs.sea.deloitte.com:1369912066",
+   "title": "A&A - Intern - Audit",
+   "company": "Deloitte (SEA)",
+   "location": "Jakarta, ID",
+   "url": "https://jobs.sea.deloitte.com/job/Jakarta-A&A-Intern-Audit/1369912066/",
+   "source": "successfactors",
+   "posted_at": null,
+   "text": "What impact will you make? \nAt Deloitte, we offer a unique and exceptional career experience to inspire and empower talents like you to make an impact that matters for our clients, people and community. Whatever your aspirations, Deloitte offers you a highly inclusive, collaborative workplace and unrivalled opportunities to realize your full potential. We are always looking for people with the relentless energy to push themselves further, and to find new avenues and unique ways to reach our shared goals.\nSo what are you waiting for? Join the winning team now.\n Work you’ll do \n Assisting audit staff in performing vouching procedures and preparing audit working papers in accordance with the firm’s audit methodology;\n Performing basic analytical reviews and documentation of audit evidence under supervision;\n Supporting the team in administrative tasks, including working paper filing, documentation management, and audit file organization;\n Assisting in data compilation and reconciliation from client-provided information;\n Participating in internal discussions and learning sessions related to audit methodology, accounting standards, and firm procedures; and\n Maintaining confidentiality and professional conduct throughout the engagement.\n Requirements \n A final year Accountancy student from a reputable university \n Excellent academic result (minimum GPA 3.00) \n Strong initiative and motivation \n Good analytical and problem solving ability \n Ability to prioritize tasks and work on multiple assignment under tight time deadlines \n Able to work in team \n Good interpersonal skill \n Proficient in English, both spoken and written \n Computer literate; Microsoft Office, internet, etc \n Available to join January 4, 2027 - April 30, 2027 \n Due to volume of applications, we regret only shortlisted candidates will be notified.",
+   "origin": "Deloitte (SEA)",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-11-23T14:04:15+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [
+    "Mentions final-year students or graduates; check eligibility"
+   ],
+   "score": 19
+  },
+  {
+   "id": "successfactors:jobs.sea.deloitte.com:1367043266",
+   "title": "A&A - Internal Audit - Intern",
+   "company": "Deloitte (SEA)",
+   "location": "Jakarta, ID",
+   "url": "https://jobs.sea.deloitte.com/job/Jakarta-A&A-Internal-Audit-Intern/1367043266/",
+   "source": "successfactors",
+   "posted_at": null,
+   "text": "Title: Service Line (based in ) – Intern \n Are you ready to unleash your potential? \nAt Deloitte, our purpose is to make an impact that matters for our clients, our people, and the communities we serve. \nWe believe we have a responsibility to be a force for good, and WorldImpact is our portfolio of initiatives focused on making a tangible impact on society’s biggest challenges and creating a better future. We strive to advise clients on how to deliver purpose-led growth and embed more equitable, inclusive as well as sustainable business practices. \nHence, we seek talented individuals driven to excel and innovate, working together to achieve our shared goals. \nWe are committed to creating positive work experiences that foster a culture of respect and inclusion, where diverse perspectives are celebrated, and everyone is recognised for their contributions.\nReady to unleash your potential with us? Join the winning team now!\n Work you’ll do \n Internal Control over Financial Reporting \n Deliver Internal Control over Financial Reporting (ICOFR) engagement to a diverse portfolio of clients.\n  Support client in designing robust internal control, as well ass documenting the required documentation referring to applicable regulation and best practices.\n Identify risk and control of client’s process, as well as providing clear and actionable recommendation for any identified deficiencies.\n Conduct interim and yead-end testing for the ICOFR implementation.\n Support client in providing clear and comprehensive report of ICOFR effectiveness.\n Supporting the implementation financial and management reporting system\n IT General Control \n Perform IT controls assessment based on Risk Control Matrices (RCM) in ITGC area.\n Support team in identifying updates required for the existing RCM.\n Proactively assist the team in various aspects of the project.\n Prepare workpapers and deliverables.\n Contribute to the development of your own and team’s technical skill.\n Keep up to date with local and national technology, business and economic issues.\n Adhere to compliance and IT risk management matters.\n Your role as a leader \nAt Deloitte, we believe in the importance of empowering our people to be leaders at all levels. We connect our purpose and shared values to identify issues as well as to make an impact that matters to our clients, people and the communities. Additionally, Intern  across our Firm are expected to:\n Demonstrate a strong commitment to personal learning and development.\n Understand how our daily work contributes to the priorities of the team and business.\n Understand the set expectations and demonstrate accountability in keeping personal performance on track.\n Actively focus on developing effective communications and relationship-building skills with stakeholders, clients and team.\n Demonstrate an appreciation for working with others.\n Understand what is fundamental to Deloitte’s success as a business.\n Demonstrate integrity and an awareness of strengths, differences, and personal impact.\n Develop their understanding of Deloitte and offer a fresh perspective.\n Requirements \n - Bachelor Degree in Accounting/Computer Science/Information Technology or equivalent (min. GPA 3.00)\n- Strong understanding of COSO Internal Control Framework, PCAOB 2201 ICOFR, and Risk Management\n - Have interest in IT audit/IT assurance/IT assessment and familiar with general IT controls (GITC) \n - Excellent analytical skill\n - Fluent in English\n - Have interest in IT audit/IT assurance/IT assessment and familiar with general IT controls (GITC) \n Due to volume of applications, we regret only shortlisted candidates will be notified. Candidates will only be contacted by authorized Deloitte Recruiters via firm’s business contact number or business email address.",
+   "origin": "Deloitte (SEA)",
    "where": "jakarta",
    "work_mode": "onsite",
    "role_type": "internship",
@@ -1213,79 +1213,32 @@
    "score": 19
   },
   {
-   "id": "workday:pg:R000162231",
-   "title": "P&G Indonesia Management Internship - PRODUCT SUPPLY",
-   "company": "P&G",
-   "location": "JAKARTA PLANT",
-   "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-PLANT/P-G-Indonesia-Management-Internship---PRODUCT-SUPPLY_R000162231",
-   "source": "workday",
-   "posted_at": "2026-11-07T07:44:45+00:00",
-   "text": "",
-   "origin": "P&G",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T14:04:15+00:00",
-   "is_new": false,
+   "id": "remoteok:1138709",
+   "title": "Junior Talent Recruiter",
+   "company": "Spiralyze",
+   "location": "Remote (Asia)",
+   "url": "https://remoteOK.com/remote-jobs/remote-junior-talent-recruiter-spiralyze-1138709",
+   "source": "remoteok",
+   "posted_at": "2026-12-07T09:00:05+00:00",
+   "text": "Spiralyze is a data-driven A/B testing company headquartered in the United States with clients from major brands such as Pepsi, Netflix, General Electric, Abbott, American Express, Dream Host, TechSmith, VWO, and many more. We use design and optimization to help our clients generate more revenue from their website traffic.\nWe are looking for an awesome Associate Recruiter to help us attract, identify, and hire great talent.Â  Â \n Key Responsibilities\n Your key responsibilities will be:\n Sourcing. Source and attract candidates through various channels, including job boards, social media, and networking events. Â  \n Screening. Screen resumes and applications to identify qualified candidates.\n Interviewing : Conduct interviews to assess candidates' qualifications, experience, and cultural fit.\n Advertising. Assist in creating and posting job advertisements.\n Database Management and Analysis. Maintain candidate databases and track recruitment metrics.\n Candidate Experience. Provide a positive candidate experience throughout the hiring process.\n Collaboration. Collaborate with HR and hiring managers to understand staffing needs and job requirements.\n Talent Scouting. Scout talent on various hiring platforms such as Indeed, UpWork, Behance, and LinkedIn.\n Trend Monitoring. Stay updated on industry trends, market conditions, and best practices in recruitment and talent acquisition.\n ATS Utilization. Utilize an applicant tracking system (ATS) to streamline processes and maintain accurate candidate records.\n Skills, Knowledge and Experience\n Enthusiasm. Excited to ask questions and learn more about people and their experiences. You move people quickly through the pipeline.\n Presentation . You represent our company professionally to prospective hires.Â  As our representative, you will help get people excited about the opportunities at Spiralyze.Â \n Quick Learner . You will understand what Spiralyze does and how the various roles work and you will be able to communicate that clearly to candidates.\n Attention to detail : please type \"purple\" in the \"References\" field in the application form below.\n Organization . Must be able to keep track of the various candidates for multiple roles (i.e., their status, resumes, interview notes, assessments, etc.).\n Communication . Excellent verbal and written communication skills.\n Language: Required language is English.\n Tools: Familiarity with ATS tools.\n Nice to Have. Experience hiring or working with UI/UX designers is a plus. Understanding design roles and creative portfolios will be an advantage.Â \n Entry- Level (0-3 years of experience). We welcome recent graduates and early-career professionals with demonstrated interest in the HR industry!\n Benefits\n We offer:\n Cutting-edge work. Learn from the leaders in the high-growth Conversion Rate Optimization sector.\n Work location. Permanently remote.\n Full-time position with semi-flexible working hours. Â 8-hour workday within 3:00 AM â 3:00 PM EST core hours; the start/end times are flexible, and hours may be split into multiple blocks within this window.\n Technological reimbursement. Need a new computer? New software? We will help!\n Education. Youâll have the opportunity to level up your skills with company-sponsored courses and training.\n Paid leave. 20 days of paid vacation plus holidays.\n Compensation. USD $800â$1,200 per month, based on experience and qualifications.\nPlease mention the word **PROMPTLY** and tag RMTI4Ljg1LjE1My42NA== when applying to show you read the job post completely (#RMTI4Ljg1LjE1My42NA==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "origin": "RemoteOK",
+   "where": "remote",
+   "work_mode": "remote",
+   "role_type": "entry",
+   "first_seen": "2026-12-09T06:47:13+00:00",
+   "is_new": true,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
+    "Not from the company's own hiring page",
+    "No warning signs found"
    ],
    "category": "other",
    "timing": "unknown",
-   "flags": [],
-   "score": 19
-  },
-  {
-   "id": "workday:pg:R000160622",
-   "title": "PRIMA Internship Program",
-   "company": "P&G",
-   "location": "JAKARTA PLANT",
-   "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-PLANT/PRIMA-Internship-Program_R000160622",
-   "source": "workday",
-   "posted_at": "2026-11-20T07:44:54+00:00",
-   "text": "",
-   "origin": "P&G",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T14:04:15+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
+   "flags": [
+    "Asks for 3+ years of experience"
    ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [],
-   "score": 19
-  },
-  {
-   "id": "workday:pg:R000162972",
-   "title": "PEAKathon 2026 – Business Case Competition & Management Internship Pathway",
-   "company": "P&G",
-   "location": "JAKARTA GENERAL OFFICE",
-   "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-GENERAL-OFFICE/PEAKathon-2026---Business-Case-Competition---Management-Internship-Pathway_R000162972",
-   "source": "workday",
-   "posted_at": "2026-11-19T07:45:04+00:00",
-   "text": "",
-   "origin": "P&G",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T14:04:15+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [],
-   "score": 19
+   "score": 15
   },
   {
    "id": "smartrecruiters:grab:744000165686740",
@@ -1301,7 +1254,7 @@
    "work_mode": "onsite",
    "role_type": "entry",
    "first_seen": "2026-12-08T07:44:22+00:00",
-   "is_new": true,
+   "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -1328,7 +1281,7 @@
    "work_mode": "onsite",
    "role_type": "entry",
    "first_seen": "2026-12-08T07:44:22+00:00",
-   "is_new": true,
+   "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -1366,18 +1319,18 @@
    "flags": [
     "Asks for 5+ years of experience"
    ],
-   "score": 14
+   "score": 9
   },
   {
-   "id": "successfactors:careers.ey.com:1030827101",
-   "title": "Business Consulting Finance (FSO) - Junior Consultant",
-   "company": "EY",
-   "location": "Jakarta, ID, 12190",
-   "url": "https://careers.ey.com/ey/job/Jakarta-Business-Consulting-Finance-%28FSO%29-Junior-Consultant-12190/1030827101/",
-   "source": "successfactors",
-   "posted_at": null,
-   "text": "As a Junior member of the Business Consulting - Finance (FSO) team, you'll mainly contribute your skills at finance, accounting, internal control over financial reporting and ERP financial related modules to EY's clients and internal projects. An important part of your role will be to actively establish internal and external relationships while helping to identify potential business opportunities for Ernst & Young within existing engagements and escalate these to Manager or above as appropriate. Similarly, you'll anticipate and identify risks within engagements and raise any issues with superior members of the team. In line with Ernst & Young's commitment to quality, you'll confirm that work is of high quality and is reviewed by the next-level reviewer.\n Why should I work for Ernst & Young's Financial Services (FSO)? \n We are the only professional services organisation who has a separate business dedicated exclusively to the financial services marketplace. Join Financial Services (FSO) and you will work with multi-disciplinary teams from around the world to deliver a global perspective. Aligned to key industry groups including asset management, banking and capital markets, insurance and private equity, we provide integrated advisory, assurance, tax, and transaction services.\n Through diverse experiences, world-class learning and individually tailored coaching you will experience ongoing professional development. That’s how we develop outstanding leaders who team to deliver on our promises to all of our stakeholders, and in so doing, play a critical role in building a better working world for our people, for our clients and for our communities. Sound interesting? Well this is just the beginning. Because whenever you join, however long you stay, the exceptional EY experience lasts a lifetime.\n Job Roles :\n Participate in engagements that involves Finance Transformation mostly on Digital Finance, Performance and Value Management, Regulatory Compliance and Global Business Services.\n Work effectively as a team member, sharing responsibility, providing support, maintaining communication, and coordinate subordinate while provide updates to Manager or above as appropriate\n Participate and assist in preparing for meetings with target client's management teams\n Help prepare reports and schedules that will be delivered to clients and other parties\n Develop and maintain productive working relationships with client personnel\n Build strong internal relationships within Ernst & Young Business Consulting and with other services across the organization\n Job Qualifications :\n A bachelor's degree, a master's degree focusing on Accounting, Finance or Business from a reputable institution with minimum 3.0 GPA (out of 4.0); an advanced degree will be a bonus.\n 1-2 years of experience as a Financial Consultant/Auditor in consulting firms or as a Finance and Accounting staff/ Business Analyst in financial services industry. Fresh graduates with impressive internship experiences are welcomed to apply.\n Interested in business process re-engineering, finance technology implementation for finance process efficiency and digitalization.\n Good understanding of Business Value Chain and ERP finance related module is an advantage.\n Exposure on ESG finance related planning and analysis, risk assessment, financial metrics monitoring and reporting is an advantage.\n Excellent skills in both written and verbal Bahasa Indonesia and English, be able to speak other language would be a great advantage.\n Strong leadership, teamwork, across-disciplines and countries collaboration.\n Strong project management with multiple projects and diverse team members.\n Strong analytical thinking, problem solving skills, presentation and communication skills.",
-   "origin": "EY",
+   "id": "smartrecruiters:grab:744000163137314",
+   "title": "Fleet Management Associate",
+   "company": "Grab",
+   "location": "BSD, Tangerang, Indonesia, BSD, Tangerang",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000163137314-fleet-management-associate",
+   "source": "smartrecruiters",
+   "posted_at": "2026-11-23T04:08:00+00:00",
+   "text": "Uraian Pekerjaan\nGet to Know the Team \n Join the ID rental fleet team! In fleet team We identify opportunities, fleet supply, maintenance strategies, and secure asset deals with both internal and external partners. As a Fleet team, We manage all vehicle assets spread into different pool location, in Jabo we have 6 different pool locations (BSD, Cimanggis, Cakung, Cinangka, Jurumudi and Hankam). Based in our Cimanggis Pool , you will report to Fleet management lead and ensure daily operation running well.\n Get to Know the Role \n You will support the aftersales operations, especially on vehicle maintenance, body repair, process engineering, and data analysis. This role is crucial for ensuring customer satisfaction and operational efficiency.\n The Critical Tasks You Will Perform \n Manage fleet and pool operations with a focus on continuous improvement.\n Ensure accuracy in technical data and analysis.\n Identify operational efficiencies while standardizing processes and Goals.\n Maintain relationships with partners, including vendors and suppliers.\n Monitor and improve Service level agreement performance to align with needs.\nKualifikasi\nWhat Essential Skills You Will Need \n Bachelor's degree in Business Administration, Engineering, or related field with a technical automotive background (especially 4W vehicles).\n 2 years of experience in aftersales management, car workshops, general and body repair, and vehicle maintenance\n Prior exposure in data analysis, reporting, and process engineering.\n Proficiency in mechanical and technical automotive processes, standards, and tools (e.g., grouping items/parts)\n Willing to work onsite in Cimanggis Pool\nInformasi Tambahan\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
+   "origin": "Grab",
    "where": "jakarta",
    "work_mode": "onsite",
    "role_type": "entry",
@@ -1393,45 +1346,18 @@
    "flags": [
     "Asks for 2+ years of experience"
    ],
-   "score": 14
+   "score": 9
   },
   {
-   "id": "smartrecruiters:BoschGroup:744000164480249",
-   "title": "Sales Order Management Intern",
-   "company": "Bosch",
-   "location": "South Jakarta, DKI Jakarta, Indonesia, Hybrid",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164480249-sales-order-management-intern",
-   "source": "smartrecruiters",
-   "posted_at": "2026-12-01T06:29:12+00:00",
-   "text": "Job Description\nSubmit invoices to the customer portal and review the status on a weekly basis\n Monitor customers’ ETA for incoming goods and update the forecast file accordingly\n Create and monitoring Sales Order based on PO Approved from Sales Dept\n Attach Purchase Orders and Quotations to the SAP Sales Order\n Request Sales Order release on a twice a week, and checking material status\n Prepare forms for Goodwill and Credit Note\n Prepare quotations for customers when required\n Prepare Proforma Invoice and Kwitansi, if needed\n Perform ad-hoc tasks as assigned\nQualifications\nUndergraduate active students (min. S-1) coming from Logistics background\n Ability to handle administrative tasks and ad hoc tasks\n Must be able to work independently or in a team.\n Good verbal and written communication skills in English and Bahasa Indonesia\nAdditional Information\nFull-time paid internship\n For January-June 2027 period\n Open for  COLLEGE STUDENTS ONLY  (will not graduate during the internship program)\n HR Contact Person: Aqila Shekina Putri",
-   "origin": "Bosch",
-   "where": "jakarta",
-   "work_mode": "hybrid",
-   "role_type": "internship",
-   "first_seen": "2026-12-01T10:57:34+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "long",
-   "flags": [
-    "Asks for 6 months; he's free about 3"
-   ],
-   "score": 10
-  },
-  {
-   "id": "smartrecruiters:grab:744000163137314",
-   "title": "Fleet Management Associate",
-   "company": "Grab",
-   "location": "BSD, Tangerang, Indonesia, BSD, Tangerang",
-   "url": "https://jobs.smartrecruiters.com/Grab/744000163137314-fleet-management-associate",
-   "source": "smartrecruiters",
-   "posted_at": "2026-11-23T04:08:00+00:00",
-   "text": "Uraian Pekerjaan\nGet to Know the Team \n Join the ID rental fleet team! In fleet team We identify opportunities, fleet supply, maintenance strategies, and secure asset deals with both internal and external partners. As a Fleet team, We manage all vehicle assets spread into different pool location, in Jabo we have 6 different pool locations (BSD, Cimanggis, Cakung, Cinangka, Jurumudi and Hankam). Based in our Cimanggis Pool , you will report to Fleet management lead and ensure daily operation running well.\n Get to Know the Role \n You will support the aftersales operations, especially on vehicle maintenance, body repair, process engineering, and data analysis. This role is crucial for ensuring customer satisfaction and operational efficiency.\n The Critical Tasks You Will Perform \n Manage fleet and pool operations with a focus on continuous improvement.\n Ensure accuracy in technical data and analysis.\n Identify operational efficiencies while standardizing processes and Goals.\n Maintain relationships with partners, including vendors and suppliers.\n Monitor and improve Service level agreement performance to align with needs.\nKualifikasi\nWhat Essential Skills You Will Need \n Bachelor's degree in Business Administration, Engineering, or related field with a technical automotive background (especially 4W vehicles).\n 2 years of experience in aftersales management, car workshops, general and body repair, and vehicle maintenance\n Prior exposure in data analysis, reporting, and process engineering.\n Proficiency in mechanical and technical automotive processes, standards, and tools (e.g., grouping items/parts)\n Willing to work onsite in Cimanggis Pool\nInformasi Tambahan\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
-   "origin": "Grab",
+   "id": "successfactors:careers.ey.com:1030827101",
+   "title": "Business Consulting Finance (FSO) - Junior Consultant",
+   "company": "EY",
+   "location": "Jakarta, ID, 12190",
+   "url": "https://careers.ey.com/ey/job/Jakarta-Business-Consulting-Finance-%28FSO%29-Junior-Consultant-12190/1030827101/",
+   "source": "successfactors",
+   "posted_at": null,
+   "text": "As a Junior member of the Business Consulting - Finance (FSO) team, you'll mainly contribute your skills at finance, accounting, internal control over financial reporting and ERP financial related modules to EY's clients and internal projects. An important part of your role will be to actively establish internal and external relationships while helping to identify potential business opportunities for Ernst & Young within existing engagements and escalate these to Manager or above as appropriate. Similarly, you'll anticipate and identify risks within engagements and raise any issues with superior members of the team. In line with Ernst & Young's commitment to quality, you'll confirm that work is of high quality and is reviewed by the next-level reviewer.\n Why should I work for Ernst & Young's Financial Services (FSO)? \n We are the only professional services organisation who has a separate business dedicated exclusively to the financial services marketplace. Join Financial Services (FSO) and you will work with multi-disciplinary teams from around the world to deliver a global perspective. Aligned to key industry groups including asset management, banking and capital markets, insurance and private equity, we provide integrated advisory, assurance, tax, and transaction services.\n Through diverse experiences, world-class learning and individually tailored coaching you will experience ongoing professional development. That’s how we develop outstanding leaders who team to deliver on our promises to all of our stakeholders, and in so doing, play a critical role in building a better working world for our people, for our clients and for our communities. Sound interesting? Well this is just the beginning. Because whenever you join, however long you stay, the exceptional EY experience lasts a lifetime.\n Job Roles :\n Participate in engagements that involves Finance Transformation mostly on Digital Finance, Performance and Value Management, Regulatory Compliance and Global Business Services.\n Work effectively as a team member, sharing responsibility, providing support, maintaining communication, and coordinate subordinate while provide updates to Manager or above as appropriate\n Participate and assist in preparing for meetings with target client's management teams\n Help prepare reports and schedules that will be delivered to clients and other parties\n Develop and maintain productive working relationships with client personnel\n Build strong internal relationships within Ernst & Young Business Consulting and with other services across the organization\n Job Qualifications :\n A bachelor's degree, a master's degree focusing on Accounting, Finance or Business from a reputable institution with minimum 3.0 GPA (out of 4.0); an advanced degree will be a bonus.\n 1-2 years of experience as a Financial Consultant/Auditor in consulting firms or as a Finance and Accounting staff/ Business Analyst in financial services industry. Fresh graduates with impressive internship experiences are welcomed to apply.\n Interested in business process re-engineering, finance technology implementation for finance process efficiency and digitalization.\n Good understanding of Business Value Chain and ERP finance related module is an advantage.\n Exposure on ESG finance related planning and analysis, risk assessment, financial metrics monitoring and reporting is an advantage.\n Excellent skills in both written and verbal Bahasa Indonesia and English, be able to speak other language would be a great advantage.\n Strong leadership, teamwork, across-disciplines and countries collaboration.\n Strong project management with multiple projects and diverse team members.\n Strong analytical thinking, problem solving skills, presentation and communication skills.",
+   "origin": "EY",
    "where": "jakarta",
    "work_mode": "onsite",
    "role_type": "entry",
@@ -1467,7 +1393,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 49 days ago"
+    "Posted 50 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1492,7 +1418,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 56 days ago"
+    "Posted 57 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1500,6 +1426,33 @@
     "Mentions final-year students or graduates; check eligibility"
    ],
    "score": 6
+  },
+  {
+   "id": "smartrecruiters:BoschGroup:744000164480249",
+   "title": "Sales Order Management Intern",
+   "company": "Bosch",
+   "location": "South Jakarta, DKI Jakarta, Indonesia, Hybrid",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164480249-sales-order-management-intern",
+   "source": "smartrecruiters",
+   "posted_at": "2026-12-01T06:29:12+00:00",
+   "text": "Job Description\nSubmit invoices to the customer portal and review the status on a weekly basis\n Monitor customers’ ETA for incoming goods and update the forecast file accordingly\n Create and monitoring Sales Order based on PO Approved from Sales Dept\n Attach Purchase Orders and Quotations to the SAP Sales Order\n Request Sales Order release on a twice a week, and checking material status\n Prepare forms for Goodwill and Credit Note\n Prepare quotations for customers when required\n Prepare Proforma Invoice and Kwitansi, if needed\n Perform ad-hoc tasks as assigned\nQualifications\nUndergraduate active students (min. S-1) coming from Logistics background\n Ability to handle administrative tasks and ad hoc tasks\n Must be able to work independently or in a team.\n Good verbal and written communication skills in English and Bahasa Indonesia\nAdditional Information\nFull-time paid internship\n For January-June 2027 period\n Open for  COLLEGE STUDENTS ONLY  (will not graduate during the internship program)\n HR Contact Person: Aqila Shekina Putri",
+   "origin": "Bosch",
+   "where": "jakarta",
+   "work_mode": "hybrid",
+   "role_type": "internship",
+   "first_seen": "2026-12-01T10:57:34+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "long",
+   "flags": [
+    "Asks for 6 months; he's free about 3"
+   ],
+   "score": 5
   },
   {
    "id": "lever:kogan:73459c41-5840-4df6-a7d8-816f37d26145",
@@ -1519,7 +1472,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 67 days ago"
+    "Posted 68 days ago"
    ],
    "category": "other",
    "timing": "good",
@@ -1546,7 +1499,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 42 days ago"
+    "Posted 43 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1554,34 +1507,6 @@
     "Mentions final-year students or graduates; check eligibility"
    ],
    "score": 1
-  },
-  {
-   "id": "smartrecruiters:grab:744000163097879",
-   "title": "Intern [GIP] - Creative Marketing, Campaign, & Communications",
-   "company": "Grab",
-   "location": "Jakarta, Indonesia",
-   "url": "https://jobs.smartrecruiters.com/Grab/744000163097879-intern-gip-creative-marketing-campaign-communications",
-   "source": "smartrecruiters",
-   "posted_at": "2026-11-22T17:19:16+00:00",
-   "text": "Job Description\nGrab Internship Program Overview: \n The Grab Internship Program offers students and recent graduates the opportunity to work alongside teams driving Southeast Asia's leading everyday superapp. As an intern, you will not just observe—you will actively contribute to real business challenges, partner with cross-functional teams, and gain hands-on experience in how large-scale, tech-enabled operations run. Throughout the program, you will receive mentorship, project ownership, and exposure to Grab's culture of problem-solving and social impact.\n Be a part of an exciting internship from Jan - June 2027. Work placement may vary across Indonesia, ie, Jakarta, Medan, Surabaya, Bali, Semarang, Yogyakarta or where Grab operates.\n Get to Know the Role \n In this role, you will help bring marketing campaigns to life from concept to execution. You will support end-to-end campaign planning, social media storytelling, copywriting, and PR/communications for Grab's core services (Mobility, Food, Mart, and Fintech). Working closely with creative leads, brand managers, and external partners (agencies, KOLs), you will ensure our messaging is engaging, culturally relevant, and aligned with Grab's brand voice.\n The Critical Tasks You Will Perform \n Campaign Ideation & Execution: Support the end-to-end rollout of integrated seasonal and tactical marketing campaigns across offline and online touchpoints.\n Creative Copywriting & Content Creation: Draft compelling, brand-aligned copy for social media posts, push notifications, in-app banners, collateral, and marketing emails.\n Social Media & Community Engagement: Monitor trending topics, social conversations, and pop culture moments to identify creative hijack opportunities and community engagement hooks.\n KOL & Influencer Coordination: Assist in shortlisting, briefing, and coordinating with content creators and Key Opinion Leaders (KOLs) to support campaign launches.\n PR & Brand Communications: Assist in preparing press releases, media kits, internal announcements, and executive speaking materials for brand storytelling.\n Cross-Functional Collaboration: Partner with internal brand designers, performance marketers, agency partners, and local city teams to ensure timely delivery of creative assets.\n Campaign Reporting: Track campaign reach, engagement, and post-campaign sentiment to gather actionable insights for future marketing initiatives.\nQualifications\nWhat Essential Skills You Will Need \n Minimum GPA of 3.25/4.00.\n Final-year student or fresh graduate with a Bachelor's degree in Communications, Marketing, Advertising, Public Relations, Creative Writing, Journalism, Visual Communication Design (DKV), or a related field.\n Exceptional written and verbal communication skills in both Bahasa Indonesia and English, with an innate ability to craft engaging, audience-centric copy.\n Strong interest in digital media, consumer behavior, and social media trends (TikTok, Instagram, X, etc.) in Indonesia.\n Ability to think outside the box, generate original ideas, and translate business briefs into creative concepts.\n High attention to detail, strong time-management skills to handle concurrent projects, and commitment to a full-time onsite internship\n Basic knowledge of design or video editing tools (e.g., Canva, Figma, Adobe Photoshop/Illustrator, CapCut).\n Prior experience managing brand social media accounts, student club marketing, campus events, or PR campaigns.\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer our Interns:\n Comprehensive training and personal development programs: You will develop your soft skills and hard skills curated for you\n Mentoring by the Grab Leaders: You will be accompanied by a team of experienced leaders during the internship program\n Government Medical benefit: We have you covered with 3 BPJAMSOSTEK programs\n Engagement and networking activities: You will participate in fun & interactive en",
-   "origin": "Grab",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T12:47:05+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "long",
-   "flags": [
-    "Asks for 6 months; he's free about 3",
-    "Mentions final-year students or graduates; check eligibility"
-   ],
-   "score": 0
   },
   {
    "id": "smartrecruiters:grab:744000159780229",
@@ -1601,7 +1526,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 33 days ago"
+    "Posted 34 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1628,7 +1553,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 47 days ago"
+    "Posted 48 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1655,7 +1580,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 213 days ago"
+    "Posted 214 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1682,7 +1607,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 32 days ago"
+    "Posted 33 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1709,7 +1634,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 2059 days ago"
+    "Posted 2060 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1736,39 +1661,12 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 40 days ago"
+    "Posted 41 days ago"
    ],
    "category": "other",
    "timing": "unknown",
    "flags": [
     "Asks for 2+ years of experience"
-   ],
-   "score": 0
-  },
-  {
-   "id": "smartrecruiters:BoschGroup:744000162475699",
-   "title": "Sales and Business Development Intern",
-   "company": "Bosch",
-   "location": "South Jakarta, DKI Jakarta, Indonesia, Hybrid",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162475699-sales-and-business-development-intern",
-   "source": "smartrecruiters",
-   "posted_at": "2026-11-19T09:54:12+00:00",
-   "text": "Job Description\n1. Order & Delivery Monitoring\n Monitor dealer order and delivery status.\n Act as the contact point for promoters and dealer staff regarding order status.\n Coordinate with internal teams to ensure timely delivery.\n 2. Daily Free Stock Report\n Prepare and update the free stock list report.\n 3. Brand Store Event Support\n Checklist all preparation and attendees of routine brand store events to ensure the event run smoothly.\n Willing to support or be on-site during Saturday events when needed.\n 4. Employee Purchase Handling\n Assist in managing the employee purchase (EP) process—from request and approval to follow-ups.\n Ensure proper documentation and coordination with all related party\n 5. Update Sell Out and PO Tracker & Administration Support\n Update sell out data in the sell-out tracker regularly\n Update and maintain the PO Tracker regularly.\n Support in other related sales administration topic.\nQualifications\nActive university student from Business, Management, Marketing, Supply Chain, or related fields.\n Comfortable working with numbers and administrative tasks.\n Organized, responsible, and willing to learn.\n Able to work with multiple stakeholders.\n Willing to support weekend events when required.\n Good communication and coordination skills.\n Strong attention to detail and accuracy.\n Basic data management skills (Excel/Google Sheets).\n Able to multitask and manage timelines.\n Proactive, willing to follow up, and problem-solving oriented.\nAdditional Information\nFor Desember 2026 - June 2027 period\n Open for COLLEGE STUDENTS ONLY (will not graduate during the internship program)\n Contact Person: Aqila Shekina Putri",
-   "origin": "Bosch",
-   "where": "jakarta",
-   "work_mode": "hybrid",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T14:04:15+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "long",
-   "flags": [
-    "Asks for 7 months; he's free about 3"
    ],
    "score": 0
   },
@@ -1818,7 +1716,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 421 days ago"
+    "Posted 422 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1872,7 +1770,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 48 days ago"
+    "Posted 49 days ago"
    ],
    "category": "other",
    "timing": "long",
@@ -1913,6 +1811,15 @@
   },
   {
    "ids": [
+    "smartrecruiters:BoschGroup:744000162475699"
+   ],
+   "company": "Bosch",
+   "title": "Sales and Business Development Intern",
+   "closed_at": "2026-12-09T06:47:13+00:00",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162475699-sales-and-business-development-intern"
+  },
+  {
+   "ids": [
     "remoteok:1138415"
    ],
    "company": "EULER",
@@ -1946,6 +1853,15 @@
    "title": "Intern [GIP] - Corporate Functions",
    "closed_at": "2026-12-07T03:32:31+00:00",
    "url": "https://jobs.smartrecruiters.com/Grab/744000163097829-intern-gip-corporate-functions"
+  },
+  {
+   "ids": [
+    "smartrecruiters:grab:744000163097879"
+   ],
+   "company": "Grab",
+   "title": "Intern [GIP] - Creative Marketing, Campaign, & Communications",
+   "closed_at": "2026-12-09T06:47:13+00:00",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000163097879-intern-gip-creative-marketing-campaign-communications"
   },
   {
    "ids": [
@@ -2021,12 +1937,57 @@
   },
   {
    "ids": [
+    "workday:motorolasolutions:R68934"
+   ],
+   "company": "Motorola Solutions",
+   "title": "Graduate Engineer",
+   "closed_at": "2026-12-06T03:17:05+00:00",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Melbourne-Australia/Graduate-Engineer_R68934"
+  },
+  {
+   "ids": [
     "workday:pg:R000162236"
    ],
    "company": "P&G",
    "title": "P&G Indonesia Management Internship - BRAND",
    "closed_at": "2026-12-03T21:34:59+00:00",
    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/JAKARTA-GENERAL-OFFICE/P-G-Indonesia-Management-Internship---BRAND_R000162236"
+  },
+  {
+   "ids": [
+    "workday:pg:R000162231"
+   ],
+   "company": "P&G",
+   "title": "P&G Indonesia Management Internship - PRODUCT SUPPLY",
+   "closed_at": "2026-12-09T06:47:13+00:00",
+   "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-PLANT/P-G-Indonesia-Management-Internship---PRODUCT-SUPPLY_R000162231"
+  },
+  {
+   "ids": [
+    "workday:pg:R000162235"
+   ],
+   "company": "P&G",
+   "title": "P&G Indonesia Management Internship - SALES",
+   "closed_at": "2026-12-09T06:47:13+00:00",
+   "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-GENERAL-OFFICE/P-G-Indonesia-Management-Internship---SALES_R000162235"
+  },
+  {
+   "ids": [
+    "workday:pg:R000162972"
+   ],
+   "company": "P&G",
+   "title": "PEAKathon 2026 – Business Case Competition & Management Internship Pathway",
+   "closed_at": "2026-12-09T06:47:13+00:00",
+   "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-GENERAL-OFFICE/PEAKathon-2026---Business-Case-Competition---Management-Internship-Pathway_R000162972"
+  },
+  {
+   "ids": [
+    "workday:pg:R000160622"
+   ],
+   "company": "P&G",
+   "title": "PRIMA Internship Program",
+   "closed_at": "2026-12-09T06:47:13+00:00",
+   "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-PLANT/PRIMA-Internship-Program_R000160622"
   },
   {
    "ids": [
