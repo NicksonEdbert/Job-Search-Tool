@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-09T06:47:13+00:00",
+ "generated_at": "2026-12-10T10:27:34+00:00",
  "counts": {
-  "postings_scanned": 6817,
-  "internships": 46,
-  "cyber": 2,
-  "tech": 5,
-  "jakarta": 39,
+  "postings_scanned": 6860,
+  "internships": 45,
+  "cyber": 4,
+  "tech": 4,
+  "jakarta": 36,
   "melbourne": 5,
-  "remote": 2,
+  "remote": 4,
   "by_type": {
-   "internship": 15,
-   "entry": 31,
+   "internship": 11,
+   "entry": 34,
    "student": 0,
    "volunteer": 0
   },
-  "new": 1
+  "new": 3
  },
  "sources": [
   {
@@ -46,7 +46,7 @@
    "ats": "greenhouse",
    "slug": "agoda",
    "ok": true,
-   "postings": 301,
+   "postings": 308,
    "error": null
   },
   {
@@ -62,7 +62,7 @@
    "ats": "ashby",
    "slug": "airwallex",
    "ok": true,
-   "postings": 518,
+   "postings": 527,
    "error": null
   },
   {
@@ -70,7 +70,7 @@
    "ats": "workable",
    "slug": "ajaib",
    "ok": true,
-   "postings": 99,
+   "postings": 103,
    "error": null
   },
   {
@@ -86,7 +86,7 @@
    "ats": "amazon",
    "slug": "amazon",
    "ok": true,
-   "postings": 93,
+   "postings": 98,
    "error": null
   },
   {
@@ -94,7 +94,7 @@
    "ats": "remoteboard",
    "slug": "arbeitnow",
    "ok": true,
-   "postings": 141,
+   "postings": 171,
    "error": null
   },
   {
@@ -118,7 +118,7 @@
    "ats": "greenhouse",
    "slug": "binance",
    "ok": true,
-   "postings": 225,
+   "postings": 223,
    "error": null
   },
   {
@@ -142,7 +142,7 @@
    "ats": "greenhouse",
    "slug": "block",
    "ok": true,
-   "postings": 183,
+   "postings": 182,
    "error": null
   },
   {
@@ -150,7 +150,7 @@
    "ats": "teamtailor",
    "slug": "bobobox",
    "ok": true,
-   "postings": 46,
+   "postings": 48,
    "error": null
   },
   {
@@ -174,7 +174,7 @@
    "ats": "smartrecruiters",
    "slug": "carsales",
    "ok": true,
-   "postings": 11,
+   "postings": 9,
    "error": null
   },
   {
@@ -182,7 +182,7 @@
    "ats": "greenhouse",
    "slug": "cultureamp",
    "ok": true,
-   "postings": 22,
+   "postings": 18,
    "error": null
   },
   {
@@ -190,7 +190,7 @@
    "ats": "greenhouse",
    "slug": "datadog",
    "ok": true,
-   "postings": 396,
+   "postings": 389,
    "error": null
   },
   {
@@ -198,7 +198,7 @@
    "ats": "successfactors",
    "slug": "jobs.sea.deloitte.com",
    "ok": true,
-   "postings": 3,
+   "postings": 4,
    "error": null
   },
   {
@@ -230,7 +230,7 @@
    "ats": "smartrecruiters",
    "slug": "grab",
    "ok": true,
-   "postings": 425,
+   "postings": 420,
    "error": null
   },
   {
@@ -245,9 +245,9 @@
    "company": "GSK",
    "ats": "workday",
    "slug": "gsk|wd5|GSKCareers",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs) (https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs)"
+   "error": null
   },
   {
    "company": "HM Sampoerna",
@@ -270,7 +270,7 @@
    "ats": "smartrecruiters",
    "slug": "judobank",
    "ok": true,
-   "postings": 15,
+   "postings": 18,
    "error": null
   },
   {
@@ -310,7 +310,7 @@
    "ats": "lever",
    "slug": "lalamove",
    "ok": true,
-   "postings": 139,
+   "postings": 140,
    "error": null
   },
   {
@@ -325,33 +325,33 @@
    "company": "Manulife",
    "ats": "workday",
    "slug": "manulife|wd3|MFCJH_Jobs",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://manulife.wd3.myworkdayjobs.com/wday/cxs/manulife/MFCJH_Jobs/jobs) (https://manulife.wd3.myworkdayjobs.com/wday/cxs/manulife/MFCJH_Jobs/jobs)"
+   "error": null
   },
   {
    "company": "Mastercard",
    "ats": "workday",
    "slug": "mastercard|wd1|CorporateCareers",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs) (https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs)"
   },
   {
    "company": "MongoDB",
    "ats": "greenhouse",
    "slug": "mongodb",
    "ok": true,
-   "postings": 435,
+   "postings": 442,
    "error": null
   },
   {
    "company": "Motorola Solutions",
    "ats": "workday",
    "slug": "motorolasolutions|wd5|Careers",
-   "ok": true,
-   "postings": 1,
-   "error": null
+   "ok": false,
+   "postings": 0,
+   "error": "failed after 3 tries: HTTP 429 (https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/Careers/jobs) (https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/Careers/jobs)"
   },
   {
    "company": "Ninja Van",
@@ -374,16 +374,16 @@
    "ats": "greenhouse",
    "slug": "okx",
    "ok": true,
-   "postings": 403,
+   "postings": 404,
    "error": null
   },
   {
    "company": "P&G",
    "ats": "workday",
    "slug": "pg|wd5|1000",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://pg.wd5.myworkdayjobs.com/wday/cxs/pg/1000/jobs) (https://pg.wd5.myworkdayjobs.com/wday/cxs/pg/1000/jobs)"
   },
   {
    "company": "Pahamify",
@@ -413,9 +413,9 @@
    "company": "Pfizer",
    "ats": "workday",
    "slug": "pfizer|wd1|PfizerCareers",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs) (https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs)"
   },
   {
    "company": "PwC (campus)",
@@ -438,7 +438,7 @@
    "ats": "successfactors",
    "slug": "careers.reckitt.com",
    "ok": true,
-   "postings": 1,
+   "postings": 0,
    "error": null
   },
   {
@@ -558,11 +558,37 @@
    "ats": "ashby",
    "slug": "xero",
    "ok": true,
-   "postings": 107,
+   "postings": 103,
    "error": null
   }
  ],
  "jobs": [
+  {
+   "id": "arbeitnow:security-engineer-junior-grc-anywhere-in-france-89646",
+   "title": "Security Engineer Junior - GRC",
+   "company": "Alan",
+   "location": "Anywhere in France, Germany",
+   "url": "https://www.arbeitnow.fr/jobs/companies/alan/security-engineer-junior-grc-anywhere-in-france-89646",
+   "source": "arbeitnow",
+   "posted_at": "2026-12-09T15:40:14+00:00",
+   "text": "Health can’t wait . \n Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t.\n Alan exists to end the wait.\n Health is a universal right, and we believe this right can only become real when it’s coupled with prevention. We need to stop treating health as something we repair and start treating it as something we build, every day. It’s not solely a question of willpower. It’s the healthcare system itself that needs to work for everyone, in a sustainable way.\n So we are building the new standard in prevention insurance. Alan is the first company that integrates insurance, prevention, and care into a single, acclaimed user experience.\n We are on an incredible journey to build a global leading company, with a unique culture . We already partner with 40K+ companies of all sizes, serving more than 1M+ members, and have reached €800M+ in ARR.\n Prevention as the new norm. That's what we're building with our team of 1000+ people. If it speaks to you: we're hiring across France, Spain, Belgium, and Canada. And beyond.\n 🛡️ The role\n Most GRC roles are about keeping auditors happy. This one is about earning our members' trust: every day, they share their diagnoses, their claims and their care with us.\n You'll join Alan's security team to help run our compliance and risk work across ISO 27001, HDS and DORA, across a growing number of countries and regulators. We just earned our HDS certification, and there's much more to build, including how we govern AI across our products: assessing AI risks, setting the controls, and keeping up with the AI Act.\n You'll learn alongside experienced security engineers, with a dedicated coach from day one. You'll take on real ownership early, and your scope grows as we scale from 1M to many millions of members. And you'll learn how we work at Alan: teams own their risks and controls, we automate wherever we can, and we focus on real outcomes, not paperwork.\n 🚀 What you'll do\n Keep our certifications on track. You run the day-to-day of the ISO 27001 and HDS audit cycles: collecting evidence, preparing internal audits, and following up on corrective actions until they're closed.\n Turn regulations into practical actions. With Legal and the DPO, you help translate requirements like DORA, HDS, and GDPR into clear tasks for the teams, and track that they get done.\n Learn the health sector rules. You build your knowledge of health-specific frameworks (ANS, HDS) and help apply them to how we handle health data.\n Contribute to risk management. You help build and update our risk mapping, including AI risks, and follow up on the treatment plans with the teams who own them.\n Support the teams who own the controls. You keep the controls framework up to date, answer teams' questions, and help explain security clearly to every stakeholder, from engineers to managers.\n Support incident governance. You help classify and document incidents, keep Business continuity and Disaster recovery plans up to date, and prepare inputs for DORA incident reports.\n Automate what slows us down. You spot repetitive compliance tasks and automate them with scripts, tools or AI.\n 🏗️ What you'll help build\n One compliance backbone: A single control system for several regulators in several countries, so Alan can scale without rebuilding compliance each time.\n An automated evidence engine: evidence collected straight from engineering systems with scripts and AI, so audits run continuously instead of as a quarterly rush.\n You'll work closely with Legal, the DPO, Internal Audit and Risk, and day to day with engineering and operations teams.\n ⭐ What we're looking for\n You want to do the work yourself and grow with it: a permanent, hands-on role where you build things for the long run.\n 2+ years in security, GRC or compliance (an audit background is fine if you want to move into building).\n You've played a key part in a certification or audit",
+   "origin": "Arbeitnow",
+   "where": "remote",
+   "work_mode": "remote",
+   "role_type": "entry",
+   "first_seen": "2026-12-10T10:27:34+00:00",
+   "is_new": true,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Not from the company's own hiring page",
+    "No warning signs found"
+   ],
+   "category": "cyber",
+   "timing": "good",
+   "flags": [],
+   "score": 83
+  },
   {
    "id": "successfactors:careers.ey.com:1427345133",
    "title": "Technology Risk - Associate",
@@ -586,6 +612,33 @@
    "category": "cyber",
    "timing": "unknown",
    "flags": [],
+   "score": 69
+  },
+  {
+   "id": "successfactors:jobs.sea.deloitte.com:1371386966",
+   "title": "T&T - Analyst - SOC Analyst (L1) - ID",
+   "company": "Deloitte (SEA)",
+   "location": "Jakarta, ID",
+   "url": "https://jobs.sea.deloitte.com/job/Jakarta-T&T-Analyst-SOC-Analyst-%28L1%29-ID/1371386966/",
+   "source": "successfactors",
+   "posted_at": null,
+   "text": "Are you ready to unleash your potential? \n At Deloitte, our purpose is to make an impact that matters for our clients, our people, and the communities we serve.\nWe believe we have a responsibility to be a force for good, and WorldImpact is our portfolio of initiatives focused on making a tangible impact on society’s biggest challenges and creating a better future. We strive to advise clients on how to deliver purpose-led growth and embed more equitable, inclusive as well as sustainable business practices.\nHence, we seek talented individuals driven to excel and innovate, working together to achieve our shared goals.\nWe are committed to creating positive work experiences that foster a culture of respect and inclusion, where diverse perspectives are celebrated, and everyone is recognised for their contributions.\nReady to unleash your potential with us? Join the winning team now!\n Work you’ll do \n As an L1 SOC Analyst, you will play a key role in monitoring and protecting against cyber threats. Your main tasks will include keeping an eye on security events using various tools and devices like firewalls, intrusion prevention systems, endpoint detection and response, web application firewalls, anti-DDoS, and anti-spam solutions. You will review alerts by using information from threat intelligence sources and provide detailed analysis. Additionally, you will create and manage tickets for each alert you review and escalate, ensuring a quick and accurate response to incidents. An important part of your job will be to determine if alerts are real threats or false alarms to avoid unnecessary escalations.\n Monitor Security Events: Vigilantly monitor security events using Security Information and Event Management (SIEM) systems and various security devices such as firewalls, Intrusion Prevention Systems (IPS), Endpoint Detection and Response (EDR), Web Application Firewalls (WAF), Anti-DDoS, and Anti-Spam solutions.\n Investigate security incidents: Conduct initial investigation and analysis of security incidents, determine the scope and impact, and escalate as needed.\n Threat hunting: Proactively search for potential threats and vulnerabilities within the network and systems.\n Contribute to incident response: Assist with containment, eradication, and recovery efforts during security incidents.\n Alert Analysis: Analyze security alerts by correlating information from Threat Intelligence sources. Provide detailed analysis and enrichment using the Tactics, Techniques, and Procedures (TTP) framework of Mitre ATT&CK.\n Incident Response: Create and manage tickets for each analyzed and escalated alert, ensuring timely and accurate incident response.\n Maintain security knowledge: Stay current on the latest threats, vulnerabilities, and attack techniques through research, training, and threat intelligence feeds.\n Document and report: Document security incidents, investigations, and findings in clear and concise reports.\n Communicate effectively: Collaborate with other SOC analysts, security teams, and internal stakeholders to share information and coordinate actions.\n Contribute to SOC operations: Participate in team meetings, training sessions, and improvement initiatives\n Requirements \n Bachelor Degree in Computer Science or other relevant fields.\n Ideally 2-4 year of experience as a L1 SOC Analyst.\n Strong understanding of cybersecurity principles and practices.\n Proficiency in using SIEM tools and security devices.\n Ability to analyse and correlate security alerts with threat intelligence.\n Familiarity with the Mitre ATT&CK framework.\n Excellent problem-solving and analytical skills.\n Effective communication skills and ability to work in a team environment.\n Relevant certifications (e.g., CEH, ECIH, CSA or L1 SOC Analyst) are a plus.\n Due to volume of applications, we regret only shortlisted candidates will be notified. Candidates will only be contacted by authorized Deloitte Recruiters via firm’s business contact number or business email addres",
+   "origin": "Deloitte (SEA)",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-12-10T10:27:34+00:00",
+   "is_new": true,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "cyber",
+   "timing": "unknown",
+   "flags": [
+    "Asks for 4+ years of experience"
+   ],
    "score": 69
   },
   {
@@ -614,31 +667,6 @@
     "Asks for 2+ years of experience"
    ],
    "score": 64
-  },
-  {
-   "id": "workday:motorolasolutions:R71232",
-   "title": "Pre-Sales Engineer Intern",
-   "company": "Motorola Solutions",
-   "location": "Jakarta, Indonesia",
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Jakarta-Indonesia/Pre-Sales-Engineer-Intern_R71232",
-   "source": "workday",
-   "posted_at": "2026-12-01T06:47:46+00:00",
-   "text": "",
-   "origin": "Motorola Solutions",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-12-01T10:57:34+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "tech",
-   "timing": "unknown",
-   "flags": [],
-   "score": 59
   },
   {
    "id": "amazon:10616252",
@@ -708,7 +736,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 40 days ago"
+    "Posted 41 days ago"
    ],
    "category": "tech",
    "timing": "good",
@@ -733,7 +761,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 50 days ago"
+    "Posted 51 days ago"
    ],
    "category": "tech",
    "timing": "good",
@@ -741,56 +769,6 @@
     "Mentions final-year students or graduates; check eligibility"
    ],
    "score": 44
-  },
-  {
-   "id": "smartrecruiters:grab:744000164490580",
-   "title": "Associate, Strategy & Planning, Grab Food ID",
-   "company": "Grab",
-   "location": "Jakarta, Indonesia",
-   "url": "https://jobs.smartrecruiters.com/Grab/744000164490580-associate-strategy-planning-grab-food-id",
-   "source": "smartrecruiters",
-   "posted_at": "2026-12-01T07:29:03+00:00",
-   "text": "Job Description\nGet to Know the Team \n The ID Food Delivery Team acts as the strategic and operation orchestrator for GrabFood Indonesia. Our main focus is on developing executable business strategies that align with our growth mission and connect multiple teams together to translate business priorities into coordinated execution via rigorous data analysis and strong cross-functional partnerships\n Get to Know the Role \n As an Associate in the Strategy & Planning team for GrabFood Indonesia, you will support Head of Food Deliveries in driving strategic initiatives and operational executions for one of Indonesia's leading food delivery platforms. You will work closely with cross-functional teams to analyze market opportunities, optimize operations, and develop data-driven recommendations.\n This role is ideal for someone who enjoys working across different business domains, turning ambiguous problems into structured decisions, and ensuring strategic initiatives deliver measurable outcomes. You will be based onsite in Grab's Jakarta office.\n The Critical Tasks You Will Perform \n Identify and analyze business problems, develop solutions, and implement process improvements to enhance efficiency and effectiveness\n Collect, analyze, and interpret large datasets to identify key trends, patterns, and insights. Develop data-driven recommendations to improve business performance and drive growth\n Lead end-to-end execution of strategic special projects as assigned by the leadership team, from initial problem structuring through to implementation and monitoring, with guidance from your manager\n Monitor key performance indicators (KPIs) and track progress against strategic project's objectives. Prepare regular reports and presentations to communicate performance and insights to stakeholders\nQualifications\nWhat Essential Skills You Will Need \n Bachelor's degree in Business, Economics, Engineering, or related field\n 2 or more years of experience in e-commerce/tech, strategy, consulting, or related fields\n Proficiency in data analysis and business intelligence tools, working knowledge of SQL with the ability to translate data into actionable insights\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
-   "origin": "Grab",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-12-01T10:57:34+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [],
-   "score": 29
-  },
-  {
-   "id": "smartrecruiters:grab:744000160561403",
-   "title": "Large Area Associate (Contract)",
-   "company": "Grab",
-   "location": "Jakarta, Indonesia",
-   "url": "https://jobs.smartrecruiters.com/Grab/744000160561403-large-area-associate-contract-",
-   "source": "smartrecruiters",
-   "posted_at": "2026-11-09T09:32:21+00:00",
-   "text": "Job Description\nGet to Know the Role \n We are looking for a field-oriented Large Area Associate (LAA) to join our team. In this role, you will work on the ground to build strong relationships with merchants in strategically identified, high-density areas. Your core mission is to help these merchants grow their businesses through data-backed engagement, campaign participation, and the adoption of high-impact commercial solutions. You will report to the Large Area Manager Lead and work onsite in our Jakarta office.\n The Critical Tasks You Will Perform \n Identify high-potential merchants based on cuisine relevance, performance, and offline traffic.\n Act as a dedicated monthly growth consultant for merchants within your assigned zone.\n Build trust through frequent in-person visits and strategic follow-up calls.\n Serve as the primary advisor for merchants upgrading their delivery and digital presence.\n Drive high merchant campaign participation to beat city-level benchmarks.\n Increase the take-up of ads, new products, and exclusive \"bet deals\" or pilots.\n Operate effectively within a tightly defined, high-density geographic territory.\n Prioritize and hit targeted business growth and campaign metrics.\nQualifications\nWhat Essential Skills You Will Need \n 3+ years in sales, business development, or account management, specifically within food/on-demand delivery, e-commerce, retail, F&B, or logistics.\n Hands-on experience in field sales or territory management, with the willingness to maintain high mobility across Jabodetabek.\n Proven track record of managing partners, driving revenue through partnerships, and balancing multiple sales opportunities.\n Great at listening to partners, solving their unique challenges, and explaining product benefits in a way that truly clicks with them.\n Comfortable diving into Excel data & SQL to find practical solutions and turn insights into clear actions.\n Loves taking ownership of projects and seeing them through to success.\n Comfortable communicating in English.\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For at Grab \n We are committed to building an inclusive and equitable workplace that enables diverse Grabbers to grow and perform at their best. As an equal opportunity employer, we consider all candidates fairly and equally regardless of nationality, ethnicity, religion, age, gender identity, sexual orientation, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
-   "origin": "Grab",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "good",
-   "flags": [],
-   "score": 27
   },
   {
    "id": "workable:ajaib:1A67D61CEA",
@@ -820,6 +798,59 @@
    "score": 27
   },
   {
+   "id": "remoteok:1138770",
+   "title": "Entry Level Market Specialist ( Full Training Provide",
+   "company": "HILLSIDE ASSETS LIMITED",
+   "location": "Remote (location not stated)",
+   "url": "https://remoteOK.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770",
+   "source": "remoteok",
+   "posted_at": "2026-12-08T15:23:45+00:00",
+   "text": "Apply URL* \n https://hillside-assets.com/work/remoteok \nHILLSIDE ASSETS LIMITED is an international company working with digital assets, market research, and data-driven trading solutions. We are building a team of specialists who want to understand how markets operate in practice and develop professional skills in a real market environment.\n We are opening an Entry-Level Market Specialist position for candidates who are starting their career in the market space and are interested in analytics, market behavior, and structured decision-making. No prior professional experience is required â training and guidance are provided.\n Your Responsibilities\n Assist in day-to-day market operations with mentor supervision.\n Observe and support trading processes on digital asset markets.\n Monitor price movements, liquidity, and market signals.\n Collect and organize internal data related to market activity.\n Review market news, indicators, and price charts.\n Work with analytical platforms and internal tools.\n Participate in team discussions and gradually develop market intuition.\n What We Offer\n Opportunity to join an early-stage international company.\n Fully remote work â no location restrictions.\n Flexible workload.\n Structured onboarding and practical learning from scratch.\n Access to real market data and professional tools.\n Step-by-step development with increasing responsibility over time.\n Continuous support from experienced market specialists.\n Ideal Candidate\n Has a strong interest in markets, digital assets, and financial analytics.\n Is eager to learn and develop practical skills in a real market environment.\n Comfortable working with numbers, data, and basic analytical tools.\n Able to follow structured processes and mentor guidance.\n Shows attention to detail and responsibility when working with information.\n Can manage time independently in a remote work format.\n Prior experience in trading is a plus, but not required.\nPlease mention the word **WILLING** and tag RMjAuMTIwLjE1OC4zNA== when applying to show you read the job post completely (#RMjAuMTIwLjE1OC4zNA==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "origin": "RemoteOK",
+   "where": "remote",
+   "work_mode": "remote",
+   "role_type": "entry",
+   "first_seen": "2026-12-10T10:27:34+00:00",
+   "is_new": true,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Not from the company's own hiring page",
+    "No warning signs found"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [
+    "Remote: check he can work from Indonesia or Australia"
+   ],
+   "score": 25
+  },
+  {
+   "id": "smartrecruiters:grab:744000164490580",
+   "title": "Associate, Strategy & Planning, Grab Food ID",
+   "company": "Grab",
+   "location": "Jakarta, Indonesia",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000164490580-associate-strategy-planning-grab-food-id",
+   "source": "smartrecruiters",
+   "posted_at": "2026-12-01T07:29:03+00:00",
+   "text": "Job Description\nGet to Know the Team \n The ID Food Delivery Team acts as the strategic and operation orchestrator for GrabFood Indonesia. Our main focus is on developing executable business strategies that align with our growth mission and connect multiple teams together to translate business priorities into coordinated execution via rigorous data analysis and strong cross-functional partnerships\n Get to Know the Role \n As an Associate in the Strategy & Planning team for GrabFood Indonesia, you will support Head of Food Deliveries in driving strategic initiatives and operational executions for one of Indonesia's leading food delivery platforms. You will work closely with cross-functional teams to analyze market opportunities, optimize operations, and develop data-driven recommendations.\n This role is ideal for someone who enjoys working across different business domains, turning ambiguous problems into structured decisions, and ensuring strategic initiatives deliver measurable outcomes. You will be based onsite in Grab's Jakarta office.\n The Critical Tasks You Will Perform \n Identify and analyze business problems, develop solutions, and implement process improvements to enhance efficiency and effectiveness\n Collect, analyze, and interpret large datasets to identify key trends, patterns, and insights. Develop data-driven recommendations to improve business performance and drive growth\n Lead end-to-end execution of strategic special projects as assigned by the leadership team, from initial problem structuring through to implementation and monitoring, with guidance from your manager\n Monitor key performance indicators (KPIs) and track progress against strategic project's objectives. Prepare regular reports and presentations to communicate performance and insights to stakeholders\nQualifications\nWhat Essential Skills You Will Need \n Bachelor's degree in Business, Economics, Engineering, or related field\n 2 or more years of experience in e-commerce/tech, strategy, consulting, or related fields\n Proficiency in data analysis and business intelligence tools, working knowledge of SQL with the ability to translate data into actionable insights\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
+   "origin": "Grab",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-12-01T10:57:34+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 24
+  },
+  {
    "id": "successfactors:jobs.sea.deloitte.com:1371110866",
    "title": "Global Employer Services - Intern 1",
    "company": "Deloitte (SEA)",
@@ -844,61 +875,7 @@
    "flags": [
     "5-month internship; check if a shorter stint is OK"
    ],
-   "score": 25
-  },
-  {
-   "id": "workable:ajaib:A5210FB53F",
-   "title": "Graphic Designer Intern",
-   "company": "Ajaib",
-   "location": "Jakarta, Indonesia",
-   "url": "https://apply.workable.com/j/A5210FB53F",
-   "source": "workable",
-   "posted_at": "2026-11-30T00:00:00+00:00",
-   "text": "Getting to Know Ajaib \n We’ve been experiencing hyper-growth the past year, becoming Indonesia's 7th Unicorn Startup and the first Investment Fintech Unicorn in South East Asia 2,5 years after Ajaib first launched. With the global financial technology market expected to grow gradually, we aim to make stock trading accessible for millennials through our mobile-first approach.  In 2022, we opened our new head office in the Indonesia Stock Exchange Building, and we’re just getting started!\n The three principles, or what we call as 3DNAs became the foundation and sets the guideline for the Magician belief system: Everyone is an owner, Growth Mindset, and A Will to Win\n Job Description \n Create engaging visual content for social media and internal campaigns\n Conceptualize and design creative assets including posters, infographics, and presentation materials\n Assist in developing design concepts and layouts aligned with brand guidelines\n Support in photo and video editing, retouching, and optimizing for various platforms\n Collaborate with the People team to maintain a consistent visual identity across all channels\n Stay updated with design trends and suggest fresh ideas to enhance brand visuals\n Requirements \n Fresh graduate or final year student in Art/Design or equivalent\n Able to work well in a team, also independently\n Proficiency using FIGMA or Adobe illustrator \n Experience in creating animation or illustration is preferred\n Good understanding of design process, and have a good sense of style\n Familiarity with Google Sites design and page creation is a plus\n Benefits \n Join us as we make magic happen to increase Indonesia’s financial inclusion!",
-   "origin": "Ajaib",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-12-01T10:57:34+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [
-    "Mentions final-year students or graduates; check eligibility"
-   ],
-   "score": 24
-  },
-  {
-   "id": "successfactors:careers.reckitt.com:1460461033",
-   "title": "Human Resources Intern",
-   "company": "Reckitt",
-   "location": "Jakarta Raya, Jawa, ID, N/A",
-   "url": "https://careers.reckitt.com/job/Jakarta-Raya-Human-Resources-Intern-Jawa-NA/1460461033/",
-   "source": "successfactors",
-   "posted_at": "2026-11-25T00:00:00+00:00",
-   "text": "Human Resources Intern, Placement Head Office Jakarta. \n As an intern under HR function, you’ll have the opportunity to gain an extensive view of how the Human Resources team partners the business and speeds up your career! You will have full involvement from Day 1 on key HR processes and activities. The focus will be on ‘learning through doing’ but with the support and mentoring of our experienced team. \n In summary, you will: \n Learning and Development (Training) – in charge of event management and coordination for the Learning & Development activities that are organized under Human Resources program. In scope but not limited to: In house Program “Jam Belajar”, L&D Trackers and Reporting, Speed Mentoring\n Employee Engagement and Communication – Prepare communication materials such as emails & newsletters to inform stakeholders about upcoming activities and driving employee engagement activities. In scope but not limited to: Wellbeing Activities, Events & Townhalls\n External Recognition – in charge for the implementation of employee and external recognition program.\n Organize and maintain HR documents and databases, ensuring all information is accurate and up to date.\n Perform ad-hoc assigned projects* as required in a high-quality, timely basis.\n The experience we're looking for :\n Final-year student (6th semester or above) from any major.\n Familiarity with design and content creation tools such as Canva, CapCut, or similar platforms is an advantage.\n Highly proactive, independent and initiative.\n Strong written and verbal communication skills in English and Bahasa Indonesia.\n Proactive, detail-oriented, and eager to learn.\n Strong problem-solving and analytical skills.\n Able to handle changing task priorities and work situations.\n Recruitment Process: CV Screening -> HR Interview -> User Interview -> Offering.",
-   "origin": "Reckitt",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-25T04:54:20+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [
-    "Mentions final-year students or graduates; check eligibility"
-   ],
-   "score": 24
+   "score": 20
   },
   {
    "id": "smartrecruiters:grab:744000165713239",
@@ -1007,19 +984,19 @@
    "score": 19
   },
   {
-   "id": "workable:ajaib:4C891418D5",
-   "title": "Community Partnership Intern",
-   "company": "Ajaib",
-   "location": "Jakarta, Indonesia",
-   "url": "https://apply.workable.com/j/4C891418D5",
-   "source": "workable",
-   "posted_at": "2026-11-19T00:00:00+00:00",
-   "text": "Founded to transform retail finance, Ajaib Group is an Indonesian fintech unicorn breaking barriers to financial access. Having recently secured a $270M Series C—the single largest funding round in Southeast Asia over the past four years—we are backed by premier global investors including Y Combinator, Ribbit Capital, SoftBank, and SBI Holdings.  \n To build world-class products, we assemble world-class talent. Supported by our fully remote work arrangement, our team spans Eastern Europe, the Middle East, India, and Southeast Asia, allowing you to work with brilliant engineers and builders from around the globe from wherever you are. We operate with an impact-driven purpose where everyone is the owner of our customers' satisfaction. Driven by a growth mindset and a fierce will to win, we refuse to settle and constantly push engineering boundaries.\n We are looking for a proactive and detail-oriented Community Partnership Intern to support our team in managing community partner relationships, monitoring performance, and coordinating various community activities. In this role, you will gain hands-on experience in partnership operations, performance reporting, and community engagement while supporting the execution of content campaigns, live trading sessions, webinars, and other activations.\n Requirements \n Currently pursuing or recently graduated with a degree in Business, Marketing, Communications, or a related field.\n Able to use in Microsoft Excel or Google Sheets for data tracking, reporting, and maintaining trackers.\n Interested in financial markets, trading, investment, and community engagement.\n Detail-oriented and organized, with the ability to manage partnership documents and administrative tasks accurately.\n Good communication and coordination skills to work with community partners and internal teams.\n Proactive, eager to learn, and willing to support recurring operational tasks and community activities.\n Key Responsibilities \n Compile and maintain regular reports on community business performance, including key metrics and trends.\n Track and recap content and live trading performance across community partners.\n Coordinate and communicate content and live trading briefs to community partners.\n Maintain and organize partnership documents, agreements, trackers, and other administrative records.\n Distribute relevant market updates and campaign information to community groups.\n Support the preparation and execution of webinars, live trading sessions, offline events, and other community activations.\n Support coordination with relevant internal teams for community-related operational needs.\n Assist with other recurring operational and administrative tasks required to support the Community Partnership team.\n Benefits \n Join us as we make magic happen to increase Indonesia’s financial inclusion!",
-   "origin": "Ajaib",
+   "id": "successfactors:careers.ey.com:1268656101",
+   "title": "Mandarin-Speaking Junior Tax Consultant",
+   "company": "EY",
+   "location": "Jakarta, ID, 12190",
+   "url": "https://careers.ey.com/ey/job/Jakarta-Mandarin-Speaking-Junior-Tax-Consultant-12190/1268656101/",
+   "source": "successfactors",
+   "posted_at": null,
+   "text": "As a member of staff within the Tax practice, you'll join a globally-integrated team that helps leading organizations identify risk areas and sustainable planning opportunities for indirect taxes throughout the tax life cycle. Your work will impact to client needs. You'll assist in devising and providing recommendations to address a wide range of issues and problems. In doing so, you'll help clients meet their compliance obligations and business goals around the world.\n In Tax, we have more than 35,000 people globally who help our clients understand and manage their tax compliance and reporting obligations responsibly and proactively. We help them assess, improve and monitor their tax function’s processes, controls and risk management and maintain effective relationships with the tax authorities.\n Tax has sub-service lines which cover a wide range of issues: Business Tax Services, Global Compliance and Reporting, Human Capital, Indirect Tax, International Tax and Transaction Services.\n Client responsibilities  \n Work effectively as a member of a worldwide network of professional advisors, sharing responsibility, providing support, maintaining communication and updating senior team members on progress\n Collaborate with a team of tax professionals to combine diverse cross-border  experience with local tax knowledge across a broad spectrum of industries  \n Participate and assist in preparing for meetings with management teams\n Assist in preparing reports and schedules that will be delivered to clients and other parties\n Develop and maintain productive working relationships with client personnel\n Build strong internal relationships within Tax and across other service lines \n People responsibilities  \n Contribute to people initiatives, including recruiting and retaining tax professionals\n Maintain an educational program to develop personal skills on an ongoing basis\n Understand and follow workplace policies and procedures\n Requirements \n Bachelor's Degree, preferably in Accounting, Fiscal Administration, Finance, Business, Economics  from reputable overseas or local Universities, with minimum GPA 3.20 out of 4.00 or equivalent.\n Proficient in Mandarin, English, and Indonesian, both verbal and written. \n Brevet certification will be a distinct advantage\n Should be capable of working effectively under pressure and meeting established goals & objectives within the specific deadline, while maintaining high quality at all times.\n Excellent communication, presentation and interpersonal skills in dealing with people at all professional levels will also be highly valued.\n Should be proactive, highly motivated and able to work effectively in a team.\n Familiarity with MS Office application (Excel, Word, PowerPoint) is essential.\n Experience in a similar role in another reputable accounting firm will be a distinct advantage.",
+   "origin": "EY",
    "where": "jakarta",
    "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T14:04:15+00:00",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
    "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
@@ -1028,9 +1005,7 @@
    ],
    "category": "other",
    "timing": "unknown",
-   "flags": [
-    "Mentions final-year students or graduates; check eligibility"
-   ],
+   "flags": [],
    "score": 19
   },
   {
@@ -1084,33 +1059,6 @@
    "score": 19
   },
   {
-   "id": "successfactors:careers.ey.com:1243950601",
-   "title": "Junior Consultant - Supply Chain & Operations",
-   "company": "EY",
-   "location": "Jakarta, ID, 12190",
-   "url": "https://careers.ey.com/ey/job/Jakarta-Junior-Consultant-Supply-Chain-&-Operations-12190/1243950601/",
-   "source": "successfactors",
-   "posted_at": null,
-   "text": "EY Consulting is global practice with more than 70,000 people around the globe. We are building a better working world by transforming businesses through the power of people, technology and innovation. Our client-centric approach focuses on driving long-term value for our clients by solving their most strategic problems, and our consulting services are recognized by the global analyst community and our 25+ alliance partners. EY Consulting is made up of three sub-service lines: Business Consulting, Technology Consulting and People Advisory Services.\n What you will do \n As a member of the Business Consulting, you will contribute technically to Consulting client engagements and internal projects including business development. An important part of your role will be to actively establish internal and external professional relationships. You will also assist in identifying potential business opportunities for Ernst & Young within existing engagements and escalate these as appropriate.\n Our consultants are creative, analytical, self-driven, effective collaborators and leaders who work seamlessly within integrated teams in different environments. You will have access to world class methods and knowledge, and innovative EY learning program (such as EY Tech MBA) with the opportunity to build a better working world.\n As a Junior Consultant in our Consulting - Supply Chain & Operations team, you will gain the opportunity to work on projects across  Supply Chain , Procurement , Operational Excellence , and Manufacturing Excellence . If you already have experience in these areas, we would love to hear about it. If not, show us your potential to grow into a strong consultant in these fields—and we will provide the support and development to help you get there.\n Responsibilities, Qualifications, Certifications\n Client delivery responsibilities \n Contribute to engagement team to integrate client’s strategy and technology.\n Participate as a fieldwork team member in Consulting engagements for supply chain and operation management.\n Work effectively as a team member, sharing responsibility, providing support, maintaining communication, and updating senior team members on progress.\n Leverage data and technology to assist senior team members in providing innovative solutions to client’s challenges.\n Assist in preparing high quality work products for clients and other related parties in timely manner.\n Anticipate and identify risks within engagements and raise any issues with senior members of the team.\n Develop and maintain productive working relationships with client personnel.\n Qualifications: \n Have a bachelor’s degree in the areas of Industrial Engineering / Business Administration / Operation Management . Master’s degree will be an advantage.\n Fresh graduate with limited working experience.\n Min GPA 3.20 out of 4.00 from reputable universities.\n Understanding on the principles of business management.\n Excellent communication, presentation, and interpersonal skills.\n Fluency in Indonesia and proficiency in English is a mandatory, both verbal and written.\n Fluency in using key Microsoft Office.\n Have high ability to work individually and collaboratively with others.\n Have high ability to work effectively under pressure and meet established goals and objectives within the specified deadline.\n Highly motivated and a strong drive to learn including independent learning.\n Ability to work across different disciplines, move into new challenges and develop a robust understanding of different industries.\n Why work with us \n EY values:\n People who demonstrate integrity, respect, teaming and inclusiveness\n People with energy, enthusiasm and the courage to lead\n People who build relationships based on doing the right thing\n Diversity and inclusiveness are core to who we are and how we work\n EY amplifies social impact through EY Ripples\n EY enables rapid upskills of our people for hot skills required to enable the business and our clients through EY Badges",
-   "origin": "EY",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [
-    "Mentions final-year students or graduates; check eligibility"
-   ],
-   "score": 19
-  },
-  {
    "id": "successfactors:careers.ey.com:1427779133",
    "title": "Climate Change and Sustainability Services - Associate",
    "company": "EY",
@@ -1136,44 +1084,19 @@
    "score": 19
   },
   {
-   "id": "successfactors:careers.ey.com:1268656101",
-   "title": "Mandarin-Speaking Junior Tax Consultant",
+   "id": "successfactors:careers.ey.com:1243950601",
+   "title": "Junior Consultant - Supply Chain & Operations",
    "company": "EY",
    "location": "Jakarta, ID, 12190",
-   "url": "https://careers.ey.com/ey/job/Jakarta-Mandarin-Speaking-Junior-Tax-Consultant-12190/1268656101/",
+   "url": "https://careers.ey.com/ey/job/Jakarta-Junior-Consultant-Supply-Chain-&-Operations-12190/1243950601/",
    "source": "successfactors",
    "posted_at": null,
-   "text": "As a member of staff within the Tax practice, you'll join a globally-integrated team that helps leading organizations identify risk areas and sustainable planning opportunities for indirect taxes throughout the tax life cycle. Your work will impact to client needs. You'll assist in devising and providing recommendations to address a wide range of issues and problems. In doing so, you'll help clients meet their compliance obligations and business goals around the world.\n In Tax, we have more than 35,000 people globally who help our clients understand and manage their tax compliance and reporting obligations responsibly and proactively. We help them assess, improve and monitor their tax function’s processes, controls and risk management and maintain effective relationships with the tax authorities.\n Tax has sub-service lines which cover a wide range of issues: Business Tax Services, Global Compliance and Reporting, Human Capital, Indirect Tax, International Tax and Transaction Services.\n Client responsibilities  \n Work effectively as a member of a worldwide network of professional advisors, sharing responsibility, providing support, maintaining communication and updating senior team members on progress\n Collaborate with a team of tax professionals to combine diverse cross-border  experience with local tax knowledge across a broad spectrum of industries  \n Participate and assist in preparing for meetings with management teams\n Assist in preparing reports and schedules that will be delivered to clients and other parties\n Develop and maintain productive working relationships with client personnel\n Build strong internal relationships within Tax and across other service lines \n People responsibilities  \n Contribute to people initiatives, including recruiting and retaining tax professionals\n Maintain an educational program to develop personal skills on an ongoing basis\n Understand and follow workplace policies and procedures\n Requirements \n Bachelor's Degree, preferably in Accounting, Fiscal Administration, Finance, Business, Economics  from reputable overseas or local Universities, with minimum GPA 3.20 out of 4.00 or equivalent.\n Proficient in Mandarin, English, and Indonesian, both verbal and written. \n Brevet certification will be a distinct advantage\n Should be capable of working effectively under pressure and meeting established goals & objectives within the specific deadline, while maintaining high quality at all times.\n Excellent communication, presentation and interpersonal skills in dealing with people at all professional levels will also be highly valued.\n Should be proactive, highly motivated and able to work effectively in a team.\n Familiarity with MS Office application (Excel, Word, PowerPoint) is essential.\n Experience in a similar role in another reputable accounting firm will be a distinct advantage.",
+   "text": "EY Consulting is global practice with more than 70,000 people around the globe. We are building a better working world by transforming businesses through the power of people, technology and innovation. Our client-centric approach focuses on driving long-term value for our clients by solving their most strategic problems, and our consulting services are recognized by the global analyst community and our 25+ alliance partners. EY Consulting is made up of three sub-service lines: Business Consulting, Technology Consulting and People Advisory Services.\n What you will do \n As a member of the Business Consulting, you will contribute technically to Consulting client engagements and internal projects including business development. An important part of your role will be to actively establish internal and external professional relationships. You will also assist in identifying potential business opportunities for Ernst & Young within existing engagements and escalate these as appropriate.\n Our consultants are creative, analytical, self-driven, effective collaborators and leaders who work seamlessly within integrated teams in different environments. You will have access to world class methods and knowledge, and innovative EY learning program (such as EY Tech MBA) with the opportunity to build a better working world.\n As a Junior Consultant in our Consulting - Supply Chain & Operations team, you will gain the opportunity to work on projects across  Supply Chain , Procurement , Operational Excellence , and Manufacturing Excellence . If you already have experience in these areas, we would love to hear about it. If not, show us your potential to grow into a strong consultant in these fields—and we will provide the support and development to help you get there.\n Responsibilities, Qualifications, Certifications\n Client delivery responsibilities \n Contribute to engagement team to integrate client’s strategy and technology.\n Participate as a fieldwork team member in Consulting engagements for supply chain and operation management.\n Work effectively as a team member, sharing responsibility, providing support, maintaining communication, and updating senior team members on progress.\n Leverage data and technology to assist senior team members in providing innovative solutions to client’s challenges.\n Assist in preparing high quality work products for clients and other related parties in timely manner.\n Anticipate and identify risks within engagements and raise any issues with senior members of the team.\n Develop and maintain productive working relationships with client personnel.\n Qualifications: \n Have a bachelor’s degree in the areas of Industrial Engineering / Business Administration / Operation Management . Master’s degree will be an advantage.\n Fresh graduate with limited working experience.\n Min GPA 3.20 out of 4.00 from reputable universities.\n Understanding on the principles of business management.\n Excellent communication, presentation, and interpersonal skills.\n Fluency in Indonesia and proficiency in English is a mandatory, both verbal and written.\n Fluency in using key Microsoft Office.\n Have high ability to work individually and collaboratively with others.\n Have high ability to work effectively under pressure and meet established goals and objectives within the specified deadline.\n Highly motivated and a strong drive to learn including independent learning.\n Ability to work across different disciplines, move into new challenges and develop a robust understanding of different industries.\n Why work with us \n EY values:\n People who demonstrate integrity, respect, teaming and inclusiveness\n People with energy, enthusiasm and the courage to lead\n People who build relationships based on doing the right thing\n Diversity and inclusiveness are core to who we are and how we work\n EY amplifies social impact through EY Ripples\n EY enables rapid upskills of our people for hot skills required to enable the business and our clients through EY Badges",
    "origin": "EY",
    "where": "jakarta",
    "work_mode": "onsite",
    "role_type": "entry",
    "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [],
-   "score": 19
-  },
-  {
-   "id": "successfactors:jobs.sea.deloitte.com:1369912066",
-   "title": "A&A - Intern - Audit",
-   "company": "Deloitte (SEA)",
-   "location": "Jakarta, ID",
-   "url": "https://jobs.sea.deloitte.com/job/Jakarta-A&A-Intern-Audit/1369912066/",
-   "source": "successfactors",
-   "posted_at": null,
-   "text": "What impact will you make? \nAt Deloitte, we offer a unique and exceptional career experience to inspire and empower talents like you to make an impact that matters for our clients, people and community. Whatever your aspirations, Deloitte offers you a highly inclusive, collaborative workplace and unrivalled opportunities to realize your full potential. We are always looking for people with the relentless energy to push themselves further, and to find new avenues and unique ways to reach our shared goals.\nSo what are you waiting for? Join the winning team now.\n Work you’ll do \n Assisting audit staff in performing vouching procedures and preparing audit working papers in accordance with the firm’s audit methodology;\n Performing basic analytical reviews and documentation of audit evidence under supervision;\n Supporting the team in administrative tasks, including working paper filing, documentation management, and audit file organization;\n Assisting in data compilation and reconciliation from client-provided information;\n Participating in internal discussions and learning sessions related to audit methodology, accounting standards, and firm procedures; and\n Maintaining confidentiality and professional conduct throughout the engagement.\n Requirements \n A final year Accountancy student from a reputable university \n Excellent academic result (minimum GPA 3.00) \n Strong initiative and motivation \n Good analytical and problem solving ability \n Ability to prioritize tasks and work on multiple assignment under tight time deadlines \n Able to work in team \n Good interpersonal skill \n Proficient in English, both spoken and written \n Computer literate; Microsoft Office, internet, etc \n Available to join January 4, 2027 - April 30, 2027 \n Due to volume of applications, we regret only shortlisted candidates will be notified.",
-   "origin": "Deloitte (SEA)",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T14:04:15+00:00",
    "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
@@ -1213,6 +1136,33 @@
    "score": 19
   },
   {
+   "id": "successfactors:jobs.sea.deloitte.com:1369912066",
+   "title": "A&A - Intern - Audit",
+   "company": "Deloitte (SEA)",
+   "location": "Jakarta, ID",
+   "url": "https://jobs.sea.deloitte.com/job/Jakarta-A&A-Intern-Audit/1369912066/",
+   "source": "successfactors",
+   "posted_at": null,
+   "text": "What impact will you make? \nAt Deloitte, we offer a unique and exceptional career experience to inspire and empower talents like you to make an impact that matters for our clients, people and community. Whatever your aspirations, Deloitte offers you a highly inclusive, collaborative workplace and unrivalled opportunities to realize your full potential. We are always looking for people with the relentless energy to push themselves further, and to find new avenues and unique ways to reach our shared goals.\nSo what are you waiting for? Join the winning team now.\n Work you’ll do \n Assisting audit staff in performing vouching procedures and preparing audit working papers in accordance with the firm’s audit methodology;\n Performing basic analytical reviews and documentation of audit evidence under supervision;\n Supporting the team in administrative tasks, including working paper filing, documentation management, and audit file organization;\n Assisting in data compilation and reconciliation from client-provided information;\n Participating in internal discussions and learning sessions related to audit methodology, accounting standards, and firm procedures; and\n Maintaining confidentiality and professional conduct throughout the engagement.\n Requirements \n A final year Accountancy student from a reputable university \n Excellent academic result (minimum GPA 3.00) \n Strong initiative and motivation \n Good analytical and problem solving ability \n Ability to prioritize tasks and work on multiple assignment under tight time deadlines \n Able to work in team \n Good interpersonal skill \n Proficient in English, both spoken and written \n Computer literate; Microsoft Office, internet, etc \n Available to join January 4, 2027 - April 30, 2027 \n Due to volume of applications, we regret only shortlisted candidates will be notified.",
+   "origin": "Deloitte (SEA)",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-11-23T14:04:15+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [
+    "Mentions final-year students or graduates; check eligibility"
+   ],
+   "score": 19
+  },
+  {
    "id": "remoteok:1138709",
    "title": "Junior Talent Recruiter",
    "company": "Spiralyze",
@@ -1220,13 +1170,13 @@
    "url": "https://remoteOK.com/remote-jobs/remote-junior-talent-recruiter-spiralyze-1138709",
    "source": "remoteok",
    "posted_at": "2026-12-07T09:00:05+00:00",
-   "text": "Spiralyze is a data-driven A/B testing company headquartered in the United States with clients from major brands such as Pepsi, Netflix, General Electric, Abbott, American Express, Dream Host, TechSmith, VWO, and many more. We use design and optimization to help our clients generate more revenue from their website traffic.\nWe are looking for an awesome Associate Recruiter to help us attract, identify, and hire great talent.Â  Â \n Key Responsibilities\n Your key responsibilities will be:\n Sourcing. Source and attract candidates through various channels, including job boards, social media, and networking events. Â  \n Screening. Screen resumes and applications to identify qualified candidates.\n Interviewing : Conduct interviews to assess candidates' qualifications, experience, and cultural fit.\n Advertising. Assist in creating and posting job advertisements.\n Database Management and Analysis. Maintain candidate databases and track recruitment metrics.\n Candidate Experience. Provide a positive candidate experience throughout the hiring process.\n Collaboration. Collaborate with HR and hiring managers to understand staffing needs and job requirements.\n Talent Scouting. Scout talent on various hiring platforms such as Indeed, UpWork, Behance, and LinkedIn.\n Trend Monitoring. Stay updated on industry trends, market conditions, and best practices in recruitment and talent acquisition.\n ATS Utilization. Utilize an applicant tracking system (ATS) to streamline processes and maintain accurate candidate records.\n Skills, Knowledge and Experience\n Enthusiasm. Excited to ask questions and learn more about people and their experiences. You move people quickly through the pipeline.\n Presentation . You represent our company professionally to prospective hires.Â  As our representative, you will help get people excited about the opportunities at Spiralyze.Â \n Quick Learner . You will understand what Spiralyze does and how the various roles work and you will be able to communicate that clearly to candidates.\n Attention to detail : please type \"purple\" in the \"References\" field in the application form below.\n Organization . Must be able to keep track of the various candidates for multiple roles (i.e., their status, resumes, interview notes, assessments, etc.).\n Communication . Excellent verbal and written communication skills.\n Language: Required language is English.\n Tools: Familiarity with ATS tools.\n Nice to Have. Experience hiring or working with UI/UX designers is a plus. Understanding design roles and creative portfolios will be an advantage.Â \n Entry- Level (0-3 years of experience). We welcome recent graduates and early-career professionals with demonstrated interest in the HR industry!\n Benefits\n We offer:\n Cutting-edge work. Learn from the leaders in the high-growth Conversion Rate Optimization sector.\n Work location. Permanently remote.\n Full-time position with semi-flexible working hours. Â 8-hour workday within 3:00 AM â 3:00 PM EST core hours; the start/end times are flexible, and hours may be split into multiple blocks within this window.\n Technological reimbursement. Need a new computer? New software? We will help!\n Education. Youâll have the opportunity to level up your skills with company-sponsored courses and training.\n Paid leave. 20 days of paid vacation plus holidays.\n Compensation. USD $800â$1,200 per month, based on experience and qualifications.\nPlease mention the word **PROMPTLY** and tag RMTI4Ljg1LjE1My42NA== when applying to show you read the job post completely (#RMTI4Ljg1LjE1My42NA==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "text": "Spiralyze is a data-driven A/B testing company headquartered in the United States with clients from major brands such as Pepsi, Netflix, General Electric, Abbott, American Express, Dream Host, TechSmith, VWO, and many more. We use design and optimization to help our clients generate more revenue from their website traffic.\nWe are looking for an awesome Associate Recruiter to help us attract, identify, and hire great talent.Â  Â \n Key Responsibilities\n Your key responsibilities will be:\n Sourcing. Source and attract candidates through various channels, including job boards, social media, and networking events. Â  \n Screening. Screen resumes and applications to identify qualified candidates.\n Interviewing : Conduct interviews to assess candidates' qualifications, experience, and cultural fit.\n Advertising. Assist in creating and posting job advertisements.\n Database Management and Analysis. Maintain candidate databases and track recruitment metrics.\n Candidate Experience. Provide a positive candidate experience throughout the hiring process.\n Collaboration. Collaborate with HR and hiring managers to understand staffing needs and job requirements.\n Talent Scouting. Scout talent on various hiring platforms such as Indeed, UpWork, Behance, and LinkedIn.\n Trend Monitoring. Stay updated on industry trends, market conditions, and best practices in recruitment and talent acquisition.\n ATS Utilization. Utilize an applicant tracking system (ATS) to streamline processes and maintain accurate candidate records.\n Skills, Knowledge and Experience\n Enthusiasm. Excited to ask questions and learn more about people and their experiences. You move people quickly through the pipeline.\n Presentation . You represent our company professionally to prospective hires.Â  As our representative, you will help get people excited about the opportunities at Spiralyze.Â \n Quick Learner . You will understand what Spiralyze does and how the various roles work and you will be able to communicate that clearly to candidates.\n Attention to detail : please type \"purple\" in the \"References\" field in the application form below.\n Organization . Must be able to keep track of the various candidates for multiple roles (i.e., their status, resumes, interview notes, assessments, etc.).\n Communication . Excellent verbal and written communication skills.\n Language: Required language is English.\n Tools: Familiarity with ATS tools.\n Nice to Have. Experience hiring or working with UI/UX designers is a plus. Understanding design roles and creative portfolios will be an advantage.Â \n Entry- Level (0-3 years of experience). We welcome recent graduates and early-career professionals with demonstrated interest in the HR industry!\n Benefits\n We offer:\n Cutting-edge work. Learn from the leaders in the high-growth Conversion Rate Optimization sector.\n Work location. Permanently remote.\n Full-time position with semi-flexible working hours. Â 8-hour workday within 3:00 AM â 3:00 PM EST core hours; the start/end times are flexible, and hours may be split into multiple blocks within this window.\n Technological reimbursement. Need a new computer? New software? We will help!\n Education. Youâll have the opportunity to level up your skills with company-sponsored courses and training.\n Paid leave. 20 days of paid vacation plus holidays.\n Compensation. USD $800â$1,200 per month, based on experience and qualifications.\nPlease mention the word **PROMPTLY** and tag RMjAuMTIwLjE1OC4zNA== when applying to show you read the job post completely (#RMjAuMTIwLjE1OC4zNA==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "origin": "RemoteOK",
    "where": "remote",
    "work_mode": "remote",
    "role_type": "entry",
    "first_seen": "2026-12-09T06:47:13+00:00",
-   "is_new": true,
+   "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -1239,6 +1189,33 @@
     "Asks for 3+ years of experience"
    ],
    "score": 15
+  },
+  {
+   "id": "smartrecruiters:grab:744000166370250",
+   "title": "City Associate Pematang Siantar",
+   "company": "Grab",
+   "location": "Pematang Siantar, Indonesia",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000166370250-city-associate-pematang-siantar",
+   "source": "smartrecruiters",
+   "posted_at": "2026-12-10T04:22:51+00:00",
+   "text": "Job Description\nGet to Know the Team \n We're the creative powerhouses behind Grab's presence in Northern Sumatran. Our secret sauce? We blend hard data insights with real on-the-ground knowledge and local market intelligence to fuel bold, creative initiatives that actually move the needle. If you're excited about turning numbers into stories and stories into action, this is it!\n Get to Know the Role \n As a City Associate, you will help support the daily operations, contributing to the development and improvement of our vibrant city of Pematang Siantar. You will be directly report to the Manager. The role will be onsite and you will be based in Pematang Siantar.\n The Critical Tasks You Will Perform \n Assist in coordinating and managing multiple city projects.\n Implement and oversee the operational strategy at the city level, focusing on enhancing both mobility and delivery services to meet local demands.\n Oversee the entire lifecycle management of Grab Driver Partners, from the initial recruitment and onboarding process to ongoing engagement and support activities.\n Lead project management efforts by breaking down complex problems, formulating hypotheses, conducting tests, and guiding projects through to successful implementation while ensuring that outcomes are sustainable.\n Collaborate with specialized teams to launch and promote new products and services that meet customer needs and enhance user experience.\nQualifications\nWhat Essential Skills You Will Need \n A minimum of Bachelors/Master's degree, preferably in management, analytics, business or engineering, or any relevant experiences.\n 2+ years of experience in city management or in the field of sales/revenue generator.\n Experienced in leading teams and the ability to connect with people across teams/functions\n Experience and exposure to business process management, identifying, assessing, and controlling risk, and successful initiatives execution\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
+   "origin": "Grab",
+   "where": "indonesia",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-12-08T07:44:22+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [
+    "Asks for 2+ years of experience"
+   ],
+   "score": 14
   },
   {
    "id": "smartrecruiters:grab:744000165686740",
@@ -1268,30 +1245,28 @@
    "score": 14
   },
   {
-   "id": "smartrecruiters:grab:744000165685680",
-   "title": "City Associate Pematang Siantar",
+   "id": "smartrecruiters:grab:744000160561403",
+   "title": "Large Area Associate (Contract)",
    "company": "Grab",
-   "location": "Pematang Siantar, Indonesia",
-   "url": "https://jobs.smartrecruiters.com/Grab/744000165685680-city-associate-pematang-siantar",
+   "location": "Jakarta, Indonesia",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000160561403-large-area-associate-contract-",
    "source": "smartrecruiters",
-   "posted_at": "2026-12-07T07:56:38+00:00",
-   "text": "Job Description\nGet to Know the Team \n We're the creative powerhouses behind Grab's presence in Northern Sumatran. Our secret sauce? We blend hard data insights with real on-the-ground knowledge and local market intelligence to fuel bold, creative initiatives that actually move the needle. If you're excited about turning numbers into stories and stories into action, this is it!\n Get to Know the Role \n As a City Associate, you will help support the daily operations, contributing to the development and improvement of our vibrant city of Lampung. You will be directly report to the Manager. The role will be onsite and you will be based in Pematang Siantar.\n The Critical Tasks You Will Perform \n Assist in coordinating and managing multiple city projects.\n Implement and oversee the operational strategy at the city level, focusing on enhancing both mobility and delivery services to meet local demands.\n Oversee the entire lifecycle management of Grab Driver Partners, from the initial recruitment and onboarding process to ongoing engagement and support activities.\n Lead project management efforts by breaking down complex problems, formulating hypotheses, conducting tests, and guiding projects through to successful implementation while ensuring that outcomes are sustainable.\n Collaborate with specialized teams to launch and promote new products and services that meet customer needs and enhance user experience.\nQualifications\nWhat Essential Skills You Will Need \n A minimum of Bachelors/Master's degree, preferably in management, analytics, business or engineering, or any relevant experiences.\n 2+ years of experience in city management or in the field of sales/revenue generator.\n Experienced in leading teams and the ability to connect with people across teams/functions\n Experience and exposure to business process management, identifying, assessing, and controlling risk, and successful initiatives execution\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
+   "posted_at": "2026-11-09T09:32:21+00:00",
+   "text": "Job Description\nGet to Know the Role \n We are looking for a field-oriented Large Area Associate (LAA) to join our team. In this role, you will work on the ground to build strong relationships with merchants in strategically identified, high-density areas. Your core mission is to help these merchants grow their businesses through data-backed engagement, campaign participation, and the adoption of high-impact commercial solutions. You will report to the Large Area Manager Lead and work onsite in our Jakarta office.\n The Critical Tasks You Will Perform \n Identify high-potential merchants based on cuisine relevance, performance, and offline traffic.\n Act as a dedicated monthly growth consultant for merchants within your assigned zone.\n Build trust through frequent in-person visits and strategic follow-up calls.\n Serve as the primary advisor for merchants upgrading their delivery and digital presence.\n Drive high merchant campaign participation to beat city-level benchmarks.\n Increase the take-up of ads, new products, and exclusive \"bet deals\" or pilots.\n Operate effectively within a tightly defined, high-density geographic territory.\n Prioritize and hit targeted business growth and campaign metrics.\nQualifications\nWhat Essential Skills You Will Need \n 3+ years in sales, business development, or account management, specifically within food/on-demand delivery, e-commerce, retail, F&B, or logistics.\n Hands-on experience in field sales or territory management, with the willingness to maintain high mobility across Jabodetabek.\n Proven track record of managing partners, driving revenue through partnerships, and balancing multiple sales opportunities.\n Great at listening to partners, solving their unique challenges, and explaining product benefits in a way that truly clicks with them.\n Comfortable diving into Excel data & SQL to find practical solutions and turn insights into clear actions.\n Loves taking ownership of projects and seeing them through to success.\n Comfortable communicating in English.\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For at Grab \n We are committed to building an inclusive and equitable workplace that enables diverse Grabbers to grow and perform at their best. As an equal opportunity employer, we consider all candidates fairly and equally regardless of nationality, ethnicity, religion, age, gender identity, sexual orientation, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
    "origin": "Grab",
-   "where": "indonesia",
+   "where": "jakarta",
    "work_mode": "onsite",
    "role_type": "entry",
-   "first_seen": "2026-12-08T07:44:22+00:00",
+   "first_seen": "2026-11-23T16:46:43+00:00",
    "is_new": false,
    "reposts": 0,
-   "ghost_risk": "low",
+   "ghost_risk": "medium",
    "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
+    "Posted 31 days ago"
    ],
    "category": "other",
-   "timing": "unknown",
-   "flags": [
-    "Asks for 2+ years of experience"
-   ],
+   "timing": "good",
+   "flags": [],
    "score": 14
   },
   {
@@ -1393,7 +1368,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 50 days ago"
+    "Posted 52 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1418,7 +1393,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 57 days ago"
+    "Posted 58 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1472,7 +1447,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 68 days ago"
+    "Posted 69 days ago"
    ],
    "category": "other",
    "timing": "good",
@@ -1499,7 +1474,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 43 days ago"
+    "Posted 44 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1526,7 +1501,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 34 days ago"
+    "Posted 35 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1553,7 +1528,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 48 days ago"
+    "Posted 49 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1580,7 +1555,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 214 days ago"
+    "Posted 215 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1607,7 +1582,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 33 days ago"
+    "Posted 35 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1634,7 +1609,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 2060 days ago"
+    "Posted 2061 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1661,7 +1636,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 41 days ago"
+    "Posted 42 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1716,7 +1691,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 422 days ago"
+    "Posted 423 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1770,7 +1745,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 49 days ago"
+    "Posted 50 days ago"
    ],
    "category": "other",
    "timing": "long",
@@ -1782,6 +1757,24 @@
   }
  ],
  "closed": [
+  {
+   "ids": [
+    "workable:ajaib:4C891418D5"
+   ],
+   "company": "Ajaib",
+   "title": "Community Partnership Intern",
+   "closed_at": "2026-12-10T10:27:34+00:00",
+   "url": "https://apply.workable.com/j/4C891418D5"
+  },
+  {
+   "ids": [
+    "workable:ajaib:A5210FB53F"
+   ],
+   "company": "Ajaib",
+   "title": "Graphic Designer Intern",
+   "closed_at": "2026-12-10T10:27:34+00:00",
+   "url": "https://apply.workable.com/j/A5210FB53F"
+  },
   {
    "ids": [
     "remoteok:1138425"
@@ -1937,57 +1930,12 @@
   },
   {
    "ids": [
-    "workday:motorolasolutions:R68934"
+    "successfactors:careers.reckitt.com:1460461033"
    ],
-   "company": "Motorola Solutions",
-   "title": "Graduate Engineer",
-   "closed_at": "2026-12-06T03:17:05+00:00",
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Melbourne-Australia/Graduate-Engineer_R68934"
-  },
-  {
-   "ids": [
-    "workday:pg:R000162236"
-   ],
-   "company": "P&G",
-   "title": "P&G Indonesia Management Internship - BRAND",
-   "closed_at": "2026-12-03T21:34:59+00:00",
-   "url": "https://pg.wd5.myworkdayjobs.com/1000/job/JAKARTA-GENERAL-OFFICE/P-G-Indonesia-Management-Internship---BRAND_R000162236"
-  },
-  {
-   "ids": [
-    "workday:pg:R000162231"
-   ],
-   "company": "P&G",
-   "title": "P&G Indonesia Management Internship - PRODUCT SUPPLY",
-   "closed_at": "2026-12-09T06:47:13+00:00",
-   "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-PLANT/P-G-Indonesia-Management-Internship---PRODUCT-SUPPLY_R000162231"
-  },
-  {
-   "ids": [
-    "workday:pg:R000162235"
-   ],
-   "company": "P&G",
-   "title": "P&G Indonesia Management Internship - SALES",
-   "closed_at": "2026-12-09T06:47:13+00:00",
-   "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-GENERAL-OFFICE/P-G-Indonesia-Management-Internship---SALES_R000162235"
-  },
-  {
-   "ids": [
-    "workday:pg:R000162972"
-   ],
-   "company": "P&G",
-   "title": "PEAKathon 2026 – Business Case Competition & Management Internship Pathway",
-   "closed_at": "2026-12-09T06:47:13+00:00",
-   "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-GENERAL-OFFICE/PEAKathon-2026---Business-Case-Competition---Management-Internship-Pathway_R000162972"
-  },
-  {
-   "ids": [
-    "workday:pg:R000160622"
-   ],
-   "company": "P&G",
-   "title": "PRIMA Internship Program",
-   "closed_at": "2026-12-09T06:47:13+00:00",
-   "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-PLANT/PRIMA-Internship-Program_R000160622"
+   "company": "Reckitt",
+   "title": "Human Resources Intern",
+   "closed_at": "2026-12-10T10:27:34+00:00",
+   "url": "https://careers.reckitt.com/job/Jakarta-Raya-Human-Resources-Intern-Jawa-NA/1460461033/"
   },
   {
    "ids": [
