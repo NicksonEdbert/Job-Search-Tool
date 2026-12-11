@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-10T10:27:34+00:00",
+ "generated_at": "2026-12-11T11:35:53+00:00",
  "counts": {
-  "postings_scanned": 6860,
-  "internships": 45,
-  "cyber": 4,
-  "tech": 4,
-  "jakarta": 36,
-  "melbourne": 5,
-  "remote": 4,
+  "postings_scanned": 6862,
+  "internships": 50,
+  "cyber": 5,
+  "tech": 6,
+  "jakarta": 38,
+  "melbourne": 6,
+  "remote": 6,
   "by_type": {
-   "internship": 11,
-   "entry": 34,
+   "internship": 14,
+   "entry": 36,
    "student": 0,
    "volunteer": 0
   },
-  "new": 3
+  "new": 4
  },
  "sources": [
   {
@@ -46,7 +46,7 @@
    "ats": "greenhouse",
    "slug": "agoda",
    "ok": true,
-   "postings": 308,
+   "postings": 312,
    "error": null
   },
   {
@@ -70,7 +70,7 @@
    "ats": "workable",
    "slug": "ajaib",
    "ok": true,
-   "postings": 103,
+   "postings": 106,
    "error": null
   },
   {
@@ -86,7 +86,7 @@
    "ats": "amazon",
    "slug": "amazon",
    "ok": true,
-   "postings": 98,
+   "postings": 95,
    "error": null
   },
   {
@@ -94,7 +94,7 @@
    "ats": "remoteboard",
    "slug": "arbeitnow",
    "ok": true,
-   "postings": 171,
+   "postings": 158,
    "error": null
   },
   {
@@ -118,7 +118,7 @@
    "ats": "greenhouse",
    "slug": "binance",
    "ok": true,
-   "postings": 223,
+   "postings": 230,
    "error": null
   },
   {
@@ -142,7 +142,7 @@
    "ats": "greenhouse",
    "slug": "block",
    "ok": true,
-   "postings": 182,
+   "postings": 183,
    "error": null
   },
   {
@@ -190,7 +190,7 @@
    "ats": "greenhouse",
    "slug": "datadog",
    "ok": true,
-   "postings": 389,
+   "postings": 396,
    "error": null
   },
   {
@@ -230,7 +230,7 @@
    "ats": "smartrecruiters",
    "slug": "grab",
    "ok": true,
-   "postings": 420,
+   "postings": 422,
    "error": null
   },
   {
@@ -270,7 +270,7 @@
    "ats": "smartrecruiters",
    "slug": "judobank",
    "ok": true,
-   "postings": 18,
+   "postings": 19,
    "error": null
   },
   {
@@ -310,7 +310,7 @@
    "ats": "lever",
    "slug": "lalamove",
    "ok": true,
-   "postings": 140,
+   "postings": 141,
    "error": null
   },
   {
@@ -325,9 +325,9 @@
    "company": "Manulife",
    "ats": "workday",
    "slug": "manulife|wd3|MFCJH_Jobs",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://manulife.wd3.myworkdayjobs.com/wday/cxs/manulife/MFCJH_Jobs/jobs) (https://manulife.wd3.myworkdayjobs.com/wday/cxs/manulife/MFCJH_Jobs/jobs)"
   },
   {
    "company": "Mastercard",
@@ -342,16 +342,16 @@
    "ats": "greenhouse",
    "slug": "mongodb",
    "ok": true,
-   "postings": 442,
+   "postings": 446,
    "error": null
   },
   {
    "company": "Motorola Solutions",
    "ats": "workday",
    "slug": "motorolasolutions|wd5|Careers",
-   "ok": false,
-   "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/Careers/jobs) (https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/Careers/jobs)"
+   "ok": true,
+   "postings": 1,
+   "error": null
   },
   {
    "company": "Ninja Van",
@@ -374,7 +374,7 @@
    "ats": "greenhouse",
    "slug": "okx",
    "ok": true,
-   "postings": 404,
+   "postings": 403,
    "error": null
   },
   {
@@ -454,7 +454,7 @@
    "ats": "remoteboard",
    "slug": "remoteok",
    "ok": true,
-   "postings": 4,
+   "postings": 6,
    "error": null
   },
   {
@@ -494,7 +494,7 @@
    "ats": "smartrecruiters",
    "slug": "seek",
    "ok": true,
-   "postings": 40,
+   "postings": 42,
    "error": null
   },
   {
@@ -502,7 +502,7 @@
    "ats": "ashby",
    "slug": "sophos",
    "ok": true,
-   "postings": 93,
+   "postings": 95,
    "error": null
   },
   {
@@ -518,7 +518,7 @@
    "ats": "greenhouse",
    "slug": "stripe",
    "ok": true,
-   "postings": 738,
+   "postings": 726,
    "error": null
   },
   {
@@ -541,16 +541,16 @@
    "company": "Visa",
    "ats": "workday",
    "slug": "visa|wd5|Visa",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs) (https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs)"
   },
   {
    "company": "Xendit",
    "ats": "greenhouse",
    "slug": "xendit",
    "ok": true,
-   "postings": 18,
+   "postings": 17,
    "error": null
   },
   {
@@ -558,7 +558,7 @@
    "ats": "ashby",
    "slug": "xero",
    "ok": true,
-   "postings": 103,
+   "postings": 98,
    "error": null
   }
  ],
@@ -577,7 +577,7 @@
    "work_mode": "remote",
    "role_type": "entry",
    "first_seen": "2026-12-10T10:27:34+00:00",
-   "is_new": true,
+   "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -628,7 +628,7 @@
    "work_mode": "onsite",
    "role_type": "entry",
    "first_seen": "2026-12-10T10:27:34+00:00",
-   "is_new": true,
+   "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -667,6 +667,85 @@
     "Asks for 2+ years of experience"
    ],
    "score": 64
+  },
+  {
+   "id": "smartrecruiters:BoschGroup:744000166550129",
+   "title": "Intern – Control Systems Engineer",
+   "company": "Bosch",
+   "location": "Clayton, VIC, Australia",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166550129-intern-control-systems-engineer",
+   "source": "smartrecruiters",
+   "posted_at": "2026-12-10T23:56:35+00:00",
+   "text": "Job Description\nWe are currently seeking an enthusiastic and motivated Control Systems Engineering Intern to join our team at our Clayton branch in VIC.\n This is an exciting opportunity to gain hands-on engineering experience, working alongside experienced engineers in the design, development, testing and commissioning of control systems for mobile and industrial hydraulic applications across a range of industries.\n What you will be doing: \n Assist with the design, development, testing and commissioning of control system solutions to meet customer requirements.\n Support the Sales and Engineering teams with customer enquiries, technical support and application requirements.\n Assist with project coordination, component selection, procurement and the preparation of project-specific documentation.\n Participate in product testing, fault-finding and the development of control system solutions.\n Support project handovers to the Service team and customers, while contributing to continuous improvement initiatives and developing your knowledge of Bosch Rexroth products and technologies.\nQualifications\nCurrently undertaking or recently completed a degree in Mechatronics or Software Engineering.\n Basic knowledge and experience in programming industrial controllers.\n Developing analytical, problem-solving and fault-finding skills.\n Strong communication and organisational skills, with the ability to work collaboratively within a team.\n A proactive approach, willingness to learn and genuine interest in control systems engineering.\n Knowledge of mechanical and hydraulic systems will be highly regarded.\nAdditional Information\nTo apply, please submit your cover letter and resume through the online application link. \n Please Note: \n As part of our recruitment process, preferred candidates will be required to successfully complete pre-employment screening. This includes a pre-employment medical and a background check (covering references, criminal history, qualifications, and visa status) conducted via CVCheck. \n  Agency Disclaimer: \n Candidates submitted by recruitment agencies directly without prior written approval from Bosch HR will not be considered. In these circumstances, Bosch will not be liable for, nor pay, any recruitment, introduction, or placement fees.",
+   "origin": "Bosch",
+   "where": "melbourne",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-12-11T11:35:53+00:00",
+   "is_new": true,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "tech",
+   "timing": "unknown",
+   "flags": [],
+   "score": 59
+  },
+  {
+   "id": "remoteok:1138829",
+   "title": "Technical Support Engineer Contract",
+   "company": "CertifyOS",
+   "location": "Remote (Bengaluru)",
+   "url": "https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829",
+   "source": "remoteok",
+   "posted_at": "2026-12-10T00:00:25+00:00",
+   "text": "About CertifyOS \n CertifyOS is building the data infrastructure that powers modern healthcare.\n Today, healthcare organizations rely on fragmented and outdated provider data. This creates unnecessary administrative work, regulatory risk, and higher costs across the system. Weâre solving that problem.\n Our API-first platform automates provider licensing, enrollment, credentialing, and network monitoring by connecting directly to hundreds of primary data sources. We help healthcare organizations maintain accurate, compliant, and reliable provider networks at scale.\n Our vision is simple: One API. One provider ID. Frictionless provider data. \n Weâre backed by leading investors and built by a team with deep experience in provider data systems. At CertifyOS, we value authenticity, accountability, collaboration, results, and openness to feedback. Weâre building a high-ownership team focused on solving real infrastructure problems that impact millions of patients.\n About the role \n This is a 12 month contract role. \n Technical Support is the team that handles everything our operations team can't solve with a process: platform bugs, data that looks wrong, failed file loads, API and integration issues, and access problems on the client and provider portals. When something needs Engineering, we bring it to them already diagnosed.\n We are a small team with a clear direction. An AI triage agent and new automations are taking over the routine work, so the people on this team spend their time on judgment: investigating, fixing and preventing. You will help shape that, by telling the Automation team which patterns to automate next and testing what they build.\n What you will do \n Investigate and resolve \n Own technical tickets from first look to confirmed fix: data discrepancies, platform errors, file and API integration failures, portal access and configuration requests.\n Reproduce issues, query the data, read logs and API responses, and isolate the root cause before you escalate.\n Fix what's in your reach directly, such as configuration, data corrections and bulk updates, following our change and audit rules.\n Keep clients and internal teams updated in clear, plain writing, and meet the response and resolution times we commit to.\n Work with Engineering and Product \n Escalate only what needs a code change, with steps to reproduce, impact, affected records and evidence attached.\n Track escalations to closure, verify the fix in production, and tell the people affected.\n Join incident response when something breaks for many users at once, and write up what happened.\n Prevent the next ticket \n Spot repeat problems in the queue and turn them into fixes, product requests, runbooks or automations.\n Give the Automation team requirements for the triage agent and new automations, test them, and flag where they get it wrong.\n Write and maintain runbooks, known-issue notes and troubleshooting guides so the wider Support team can solve more on its own.\n What success looks like in your first 6 months \n Month 1: You know the platform's main workflows and data model, and you resolve common ticket types on your own.\n Month 3: You handle a full share of the queue within our response and resolution times, and Engineering rarely sends an escalation back to you for more detail.\n Month 6: You own at least one recurring problem end to end and have measurably cut the tickets it creates, through a fix, a runbook or an automation.\n What you will need \n 3+ years in technical support, support engineering or technical operations for a B2B SaaS product.\n Working SQL: you can write joins and aggregations to check whether data is right, without help.\n Hands-on API troubleshooting: reading REST requests and responses, JSON, status codes and auth errors, using tools such as Postman or curl.\n Experience debugging file-based integrations (CSV, SFTP, scheduled loads) and finding where a record went wrong.\n Comfort reading application logs and browser developer tools to na",
+   "origin": "RemoteOK",
+   "where": "remote",
+   "work_mode": "remote",
+   "role_type": "entry",
+   "first_seen": "2026-12-11T11:35:53+00:00",
+   "is_new": true,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Not from the company's own hiring page",
+    "No warning signs found"
+   ],
+   "category": "cyber",
+   "timing": "long",
+   "flags": [
+    "Asks for 12 months; he's free about 3",
+    "Remote: check he can work from Indonesia or Australia"
+   ],
+   "score": 56
+  },
+  {
+   "id": "workday:motorolasolutions:R71232",
+   "title": "Pre-Sales Engineer Intern",
+   "company": "Motorola Solutions",
+   "location": "Jakarta, Indonesia",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Jakarta-Indonesia/Pre-Sales-Engineer-Intern_R71232",
+   "source": "workday",
+   "posted_at": "2026-11-30T11:36:27+00:00",
+   "text": "",
+   "origin": "Motorola Solutions",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-12-01T10:57:34+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "tech",
+   "timing": "unknown",
+   "flags": [],
+   "score": 54
   },
   {
    "id": "amazon:10616252",
@@ -736,7 +815,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 41 days ago"
+    "Posted 42 days ago"
    ],
    "category": "tech",
    "timing": "good",
@@ -761,7 +840,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 51 days ago"
+    "Posted 52 days ago"
    ],
    "category": "tech",
    "timing": "good",
@@ -769,6 +848,34 @@
     "Mentions final-year students or graduates; check eligibility"
    ],
    "score": 44
+  },
+  {
+   "id": "remoteok:1138817",
+   "title": "Field Marketing Associate",
+   "company": "Skydio",
+   "location": "Remote (location not stated)",
+   "url": "https://remoteOK.com/remote-jobs/remote-field-marketing-associate-skydio-1138817",
+   "source": "remoteok",
+   "posted_at": "2026-12-09T16:00:11+00:00",
+   "text": "Skydio is the leading US drone company and the world leader in autonomous flight, the key technology for the future of drones and aerial mobility. The Skydio team combines deep expertise in artificial intelligence, best-in-class hardware and software product development, operational excellence, and customer obsession to empower a broader, more diverse audience of drone users, from utility inspectors to first responders , soldiers in battlefield scenarios , and beyond .\n About the role: \nWe're seeking an enthusiastic and skilled Field Marketing Associate to serve as one of the faces of Skydio's marketing roadshow. You'll be one half of a two-person roadshow team, working alongside a Field Marketing Manager who leads the team's day-to-day operations and equipment. You'll travel across your region in our roadshow vehicle to support field marketing events, deliver product demos, and engage with customers and partners. The ideal candidate brings technical aptitude, strong interpersonal skills, and a passion for showing off cutting-edge drone technology.\n This is a frontline marketing role. You'll be in front of prospective customers, showcasing technology live and sometimes on your own, so you must be comfortable in those situations. It's also a great start to a career in sales or marketing.\n Location: This role is remote and based in the U.S. We're hiring in the following regions:\n West Coast\n West Central (Rocky Mountain and Great Plains states, including Colorado and Texas)\n East Central (Great Lakes and Mississippi Valley states)\n Northeast\n Southeast\n Candidates must live within 1 hour of a major international airport.\n How you'll make an impact: \n Roadshow vehicle operation \n Drive and maintain the roadshow vehicle and trailer with your Field Marketing Manager, and arrive at events on time.\n Set up and break down event displays and equipment with precision and care.\n Help keep the vehicle and equipment clean and event-ready, and arrange detailing and maintenance as needed.\n Product demonstrations \n Support live product demos for public safety, government and national security, energy and utility, commercial and other audiences.\n Show what drones, and Skydio drones in particular, can do to transform how work gets done.\n Handle hard and skeptical questions with confidence.\n Troubleshoot drone operations and on-board audiovisual equipment so demos run smoothly.\n Event support \n Represent Skydio at field marketing events, trade shows and customer engagements, and embody Skydio's values.\n Talk with attendees, answer questions, and collect feedback to share with the marketing and sales teams.\n Work with Skydio's go-to-market (GTM) teams to match demos to customer needs and drive lead generation.\n Help your Field Marketing Manager plan the roadshow calendar and route, fitting in as many stops as possible while you're on the road.\n Technical maintenance \n Run routine checks on drones, audiovisual equipment and the vehicle so everything is ready for each event.\n Resolve technical issues on-site with a proactive, resourceful approach.\n Relationship building \n Build rapport with attendees, customers and partners to strengthen brand loyalty and support sales goals.\n Share customer insights with the marketing and product teams.\n What makes you a good fit: \n Experience in field marketing, events, technical sales or a similar customer-facing role.\n Strong communication and presentation skills, including explaining technical concepts to a wide range of audiences.\n Friendly, approachable and confident with people at every level.\n A humble, low-ego teammate who works well with a partner in close quarters on the road.\n Able to adapt to technical challenges and find solutions quickly under pressure.\n A valid driver's license, a clean driving record, and experience driving large vehicles such as vans or trailers. Towing experience is a plus.\n Able to earn an FAA Part 107 Remote Pilot Certificate within 30 days of hire.\n Willing to travel 75â90%",
+   "origin": "RemoteOK",
+   "where": "remote",
+   "work_mode": "remote",
+   "role_type": "entry",
+   "first_seen": "2026-12-11T11:35:53+00:00",
+   "is_new": true,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Not from the company's own hiring page",
+    "No warning signs found"
+   ],
+   "category": "other",
+   "timing": "good",
+   "flags": [
+    "Remote: check he can work from Indonesia or Australia"
+   ],
+   "score": 33
   },
   {
    "id": "workable:ajaib:1A67D61CEA",
@@ -805,13 +912,13 @@
    "url": "https://remoteOK.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770",
    "source": "remoteok",
    "posted_at": "2026-12-08T15:23:45+00:00",
-   "text": "Apply URL* \n https://hillside-assets.com/work/remoteok \nHILLSIDE ASSETS LIMITED is an international company working with digital assets, market research, and data-driven trading solutions. We are building a team of specialists who want to understand how markets operate in practice and develop professional skills in a real market environment.\n We are opening an Entry-Level Market Specialist position for candidates who are starting their career in the market space and are interested in analytics, market behavior, and structured decision-making. No prior professional experience is required â training and guidance are provided.\n Your Responsibilities\n Assist in day-to-day market operations with mentor supervision.\n Observe and support trading processes on digital asset markets.\n Monitor price movements, liquidity, and market signals.\n Collect and organize internal data related to market activity.\n Review market news, indicators, and price charts.\n Work with analytical platforms and internal tools.\n Participate in team discussions and gradually develop market intuition.\n What We Offer\n Opportunity to join an early-stage international company.\n Fully remote work â no location restrictions.\n Flexible workload.\n Structured onboarding and practical learning from scratch.\n Access to real market data and professional tools.\n Step-by-step development with increasing responsibility over time.\n Continuous support from experienced market specialists.\n Ideal Candidate\n Has a strong interest in markets, digital assets, and financial analytics.\n Is eager to learn and develop practical skills in a real market environment.\n Comfortable working with numbers, data, and basic analytical tools.\n Able to follow structured processes and mentor guidance.\n Shows attention to detail and responsibility when working with information.\n Can manage time independently in a remote work format.\n Prior experience in trading is a plus, but not required.\nPlease mention the word **WILLING** and tag RMjAuMTIwLjE1OC4zNA== when applying to show you read the job post completely (#RMjAuMTIwLjE1OC4zNA==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "text": "Apply URL* \n https://hillside-assets.com/work/remoteok \nHILLSIDE ASSETS LIMITED is an international company working with digital assets, market research, and data-driven trading solutions. We are building a team of specialists who want to understand how markets operate in practice and develop professional skills in a real market environment.\n We are opening an Entry-Level Market Specialist position for candidates who are starting their career in the market space and are interested in analytics, market behavior, and structured decision-making. No prior professional experience is required â training and guidance are provided.\n Your Responsibilities\n Assist in day-to-day market operations with mentor supervision.\n Observe and support trading processes on digital asset markets.\n Monitor price movements, liquidity, and market signals.\n Collect and organize internal data related to market activity.\n Review market news, indicators, and price charts.\n Work with analytical platforms and internal tools.\n Participate in team discussions and gradually develop market intuition.\n What We Offer\n Opportunity to join an early-stage international company.\n Fully remote work â no location restrictions.\n Flexible workload.\n Structured onboarding and practical learning from scratch.\n Access to real market data and professional tools.\n Step-by-step development with increasing responsibility over time.\n Continuous support from experienced market specialists.\n Ideal Candidate\n Has a strong interest in markets, digital assets, and financial analytics.\n Is eager to learn and develop practical skills in a real market environment.\n Comfortable working with numbers, data, and basic analytical tools.\n Able to follow structured processes and mentor guidance.\n Shows attention to detail and responsibility when working with information.\n Can manage time independently in a remote work format.\n Prior experience in trading is a plus, but not required.\nPlease mention the word **WILLING** and tag RMjAuODMuMjI4LjIzMQ== when applying to show you read the job post completely (#RMjAuODMuMjI4LjIzMQ==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "origin": "RemoteOK",
    "where": "remote",
    "work_mode": "remote",
    "role_type": "entry",
    "first_seen": "2026-12-10T10:27:34+00:00",
-   "is_new": true,
+   "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -824,6 +931,31 @@
     "Remote: check he can work from Indonesia or Australia"
    ],
    "score": 25
+  },
+  {
+   "id": "smartrecruiters:grab:744000166578119",
+   "title": "Intern [GIP]- Marketing & Partnership Execution",
+   "company": "Grab",
+   "location": "Manado, Indonesia",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000166578119-intern-gip-marketing-partnership-execution",
+   "source": "smartrecruiters",
+   "posted_at": "2026-12-11T03:50:13+00:00",
+   "text": "Uraian Pekerjaan\nGet to Know the Role \n The role is needed to support increasing execution demands across campus events, office roadshows, community activations, and partnership related socialization activities.\n This intern will help streamline event preparation, on-ground operations, vendor coordination, and lead collection—allowing the core team to focus on strategy and performance optimization.\n Job Description:\n Support offline events & activations\n Coordinate with partners, communities, and campus PICs\n Assist in lead demand generation activities\n Manage booth operations and on-site flow\n Prepare event reports, social media content , and insights.\nKualifikasi\nWhat Essential Skills You Will Need \n Creative on Social Media and Updated what happening in Manado\nInformasi Tambahan\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer our Interns:\n Comprehensive training and personal development programs: You will develop your soft skills and hard skills curated for you\n Mentoring by the Grab Leaders: You will be accompanied by a team of experienced leaders during the internship program\n Government Medical benefit: We have you covered with 3 BPJAMSOSTEK programs\n Engagement and networking activities: You will participate in fun & interactive engagements that not only entertain but also provide valuable networking opportunities\n Balancing personal commitments and life's demands are made easier with our Flex Work arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
+   "origin": "Grab",
+   "where": "indonesia",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-12-11T11:35:53+00:00",
+   "is_new": true,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 24
   },
   {
    "id": "smartrecruiters:grab:744000164490580",
@@ -928,33 +1060,6 @@
    "timing": "unknown",
    "flags": [
     "Asks for 2+ years of experience"
-   ],
-   "score": 19
-  },
-  {
-   "id": "smartrecruiters:grab:744000164947209",
-   "title": "Partner Acquisition & Engagement Associate",
-   "company": "Grab",
-   "location": "Jakarta, Indonesia",
-   "url": "https://jobs.smartrecruiters.com/Grab/744000164947209-partner-acquisition-engagement-associate",
-   "source": "smartrecruiters",
-   "posted_at": "2026-12-03T03:25:38+00:00",
-   "text": "Job Description\nGet to Know the Role \n We are looking for a 4W Partner Supply Acquisition & Management team to initiate, acquire, build a strong network, and maintain a good relationship with Grab driver partners community with Humility, Honor, Heart, and Hunger along with maintaining sufficient supply in the Jabodetabek region. You will get an opportunity for endless learning and a rewarding career in the most high profile area in Indonesia. This role will report directly to the City Manager and requires full Work From Office (WFO) with regular field visits.\n The Critical Tasks You Will Perform \n You will lead a team to creatively acquire, build, and maintain a strong network and relationship with upcoming and current Grab driver community through offline and online channels\n You are responsible to ensure supply stability within the designated area, including to manage and expand the 4W hyperlocal driver communities to improve their engagement with Grab\n You plan, do, check, and action (PDCA) for supply and demand initiatives to improve driver partners service quality and incorporated AI during some processes\n You will lead daily operations in Supply Management including and not limited to partner acquisition, investigate, educate driver partners and demand generation\nQualifications\nWhat Essential Skills You Will Need \n Minimum Bachelor's degree in any major\n 3 years of experience in B2B or community networking\n Track record of project management and tasks\n Well-versed with Microsoft excel (can maintain spreadsheets) and data interpretation abilities\n Knowledge of online transport and delivery business would be beneficial\n Proficiency in English with excellent communication skills\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
-   "origin": "Grab",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-12-03T21:34:59+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [
-    "Asks for 3+ years of experience"
    ],
    "score": 19
   },
@@ -1170,7 +1275,7 @@
    "url": "https://remoteOK.com/remote-jobs/remote-junior-talent-recruiter-spiralyze-1138709",
    "source": "remoteok",
    "posted_at": "2026-12-07T09:00:05+00:00",
-   "text": "Spiralyze is a data-driven A/B testing company headquartered in the United States with clients from major brands such as Pepsi, Netflix, General Electric, Abbott, American Express, Dream Host, TechSmith, VWO, and many more. We use design and optimization to help our clients generate more revenue from their website traffic.\nWe are looking for an awesome Associate Recruiter to help us attract, identify, and hire great talent.Â  Â \n Key Responsibilities\n Your key responsibilities will be:\n Sourcing. Source and attract candidates through various channels, including job boards, social media, and networking events. Â  \n Screening. Screen resumes and applications to identify qualified candidates.\n Interviewing : Conduct interviews to assess candidates' qualifications, experience, and cultural fit.\n Advertising. Assist in creating and posting job advertisements.\n Database Management and Analysis. Maintain candidate databases and track recruitment metrics.\n Candidate Experience. Provide a positive candidate experience throughout the hiring process.\n Collaboration. Collaborate with HR and hiring managers to understand staffing needs and job requirements.\n Talent Scouting. Scout talent on various hiring platforms such as Indeed, UpWork, Behance, and LinkedIn.\n Trend Monitoring. Stay updated on industry trends, market conditions, and best practices in recruitment and talent acquisition.\n ATS Utilization. Utilize an applicant tracking system (ATS) to streamline processes and maintain accurate candidate records.\n Skills, Knowledge and Experience\n Enthusiasm. Excited to ask questions and learn more about people and their experiences. You move people quickly through the pipeline.\n Presentation . You represent our company professionally to prospective hires.Â  As our representative, you will help get people excited about the opportunities at Spiralyze.Â \n Quick Learner . You will understand what Spiralyze does and how the various roles work and you will be able to communicate that clearly to candidates.\n Attention to detail : please type \"purple\" in the \"References\" field in the application form below.\n Organization . Must be able to keep track of the various candidates for multiple roles (i.e., their status, resumes, interview notes, assessments, etc.).\n Communication . Excellent verbal and written communication skills.\n Language: Required language is English.\n Tools: Familiarity with ATS tools.\n Nice to Have. Experience hiring or working with UI/UX designers is a plus. Understanding design roles and creative portfolios will be an advantage.Â \n Entry- Level (0-3 years of experience). We welcome recent graduates and early-career professionals with demonstrated interest in the HR industry!\n Benefits\n We offer:\n Cutting-edge work. Learn from the leaders in the high-growth Conversion Rate Optimization sector.\n Work location. Permanently remote.\n Full-time position with semi-flexible working hours. Â 8-hour workday within 3:00 AM â 3:00 PM EST core hours; the start/end times are flexible, and hours may be split into multiple blocks within this window.\n Technological reimbursement. Need a new computer? New software? We will help!\n Education. Youâll have the opportunity to level up your skills with company-sponsored courses and training.\n Paid leave. 20 days of paid vacation plus holidays.\n Compensation. USD $800â$1,200 per month, based on experience and qualifications.\nPlease mention the word **PROMPTLY** and tag RMjAuMTIwLjE1OC4zNA== when applying to show you read the job post completely (#RMjAuMTIwLjE1OC4zNA==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "text": "Spiralyze is a data-driven A/B testing company headquartered in the United States with clients from major brands such as Pepsi, Netflix, General Electric, Abbott, American Express, Dream Host, TechSmith, VWO, and many more. We use design and optimization to help our clients generate more revenue from their website traffic.\nWe are looking for an awesome Associate Recruiter to help us attract, identify, and hire great talent.Â  Â \n Key Responsibilities\n Your key responsibilities will be:\n Sourcing. Source and attract candidates through various channels, including job boards, social media, and networking events. Â  \n Screening. Screen resumes and applications to identify qualified candidates.\n Interviewing : Conduct interviews to assess candidates' qualifications, experience, and cultural fit.\n Advertising. Assist in creating and posting job advertisements.\n Database Management and Analysis. Maintain candidate databases and track recruitment metrics.\n Candidate Experience. Provide a positive candidate experience throughout the hiring process.\n Collaboration. Collaborate with HR and hiring managers to understand staffing needs and job requirements.\n Talent Scouting. Scout talent on various hiring platforms such as Indeed, UpWork, Behance, and LinkedIn.\n Trend Monitoring. Stay updated on industry trends, market conditions, and best practices in recruitment and talent acquisition.\n ATS Utilization. Utilize an applicant tracking system (ATS) to streamline processes and maintain accurate candidate records.\n Skills, Knowledge and Experience\n Enthusiasm. Excited to ask questions and learn more about people and their experiences. You move people quickly through the pipeline.\n Presentation . You represent our company professionally to prospective hires.Â  As our representative, you will help get people excited about the opportunities at Spiralyze.Â \n Quick Learner . You will understand what Spiralyze does and how the various roles work and you will be able to communicate that clearly to candidates.\n Attention to detail : please type \"purple\" in the \"References\" field in the application form below.\n Organization . Must be able to keep track of the various candidates for multiple roles (i.e., their status, resumes, interview notes, assessments, etc.).\n Communication . Excellent verbal and written communication skills.\n Language: Required language is English.\n Tools: Familiarity with ATS tools.\n Nice to Have. Experience hiring or working with UI/UX designers is a plus. Understanding design roles and creative portfolios will be an advantage.Â \n Entry- Level (0-3 years of experience). We welcome recent graduates and early-career professionals with demonstrated interest in the HR industry!\n Benefits\n We offer:\n Cutting-edge work. Learn from the leaders in the high-growth Conversion Rate Optimization sector.\n Work location. Permanently remote.\n Full-time position with semi-flexible working hours. Â 8-hour workday within 3:00 AM â 3:00 PM EST core hours; the start/end times are flexible, and hours may be split into multiple blocks within this window.\n Technological reimbursement. Need a new computer? New software? We will help!\n Education. Youâll have the opportunity to level up your skills with company-sponsored courses and training.\n Paid leave. 20 days of paid vacation plus holidays.\n Compensation. USD $800â$1,200 per month, based on experience and qualifications.\nPlease mention the word **PROMPTLY** and tag RMjAuODMuMjI4LjIzMQ== when applying to show you read the job post completely (#RMjAuODMuMjI4LjIzMQ==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "origin": "RemoteOK",
    "where": "remote",
    "work_mode": "remote",
@@ -1245,6 +1350,33 @@
    "score": 14
   },
   {
+   "id": "smartrecruiters:grab:744000164947209",
+   "title": "Partner Acquisition & Engagement Associate",
+   "company": "Grab",
+   "location": "Jakarta, Indonesia",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000164947209-partner-acquisition-engagement-associate",
+   "source": "smartrecruiters",
+   "posted_at": "2026-12-03T03:25:38+00:00",
+   "text": "Job Description\nGet to Know the Role \n We are looking for a 4W Partner Supply Acquisition & Management team to initiate, acquire, build a strong network, and maintain a good relationship with Grab driver partners community with Humility, Honor, Heart, and Hunger along with maintaining sufficient supply in the Jabodetabek region. You will get an opportunity for endless learning and a rewarding career in the most high profile area in Indonesia. This role will report directly to the City Manager and requires full Work From Office (WFO) with regular field visits.\n The Critical Tasks You Will Perform \n You will lead a team to creatively acquire, build, and maintain a strong network and relationship with upcoming and current Grab driver community through offline and online channels\n You are responsible to ensure supply stability within the designated area, including to manage and expand the 4W hyperlocal driver communities to improve their engagement with Grab\n You plan, do, check, and action (PDCA) for supply and demand initiatives to improve driver partners service quality and incorporated AI during some processes\n You will lead daily operations in Supply Management including and not limited to partner acquisition, investigate, educate driver partners and demand generation\nQualifications\nWhat Essential Skills You Will Need \n Minimum Bachelor's degree in any major\n 3 years of experience in B2B or community networking\n Track record of project management and tasks\n Well-versed with Microsoft excel (can maintain spreadsheets) and data interpretation abilities\n Knowledge of online transport and delivery business would be beneficial\n Proficiency in English with excellent communication skills\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
+   "origin": "Grab",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-12-03T21:34:59+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [
+    "Asks for 3+ years of experience"
+   ],
+   "score": 14
+  },
+  {
    "id": "smartrecruiters:grab:744000160561403",
    "title": "Large Area Associate (Contract)",
    "company": "Grab",
@@ -1262,7 +1394,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 31 days ago"
+    "Posted 32 days ago"
    ],
    "category": "other",
    "timing": "good",
@@ -1368,7 +1500,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 52 days ago"
+    "Posted 53 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1393,7 +1525,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 58 days ago"
+    "Posted 60 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1447,7 +1579,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 69 days ago"
+    "Posted 70 days ago"
    ],
    "category": "other",
    "timing": "good",
@@ -1474,7 +1606,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 44 days ago"
+    "Posted 45 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1501,7 +1633,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 35 days ago"
+    "Posted 36 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1528,7 +1660,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 49 days ago"
+    "Posted 50 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1555,7 +1687,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 215 days ago"
+    "Posted 216 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1582,7 +1714,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 35 days ago"
+    "Posted 36 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1609,7 +1741,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 2061 days ago"
+    "Posted 2062 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1636,7 +1768,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 42 days ago"
+    "Posted 43 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1691,7 +1823,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 423 days ago"
+    "Posted 424 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1745,7 +1877,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 50 days ago"
+    "Posted 51 days ago"
    ],
    "category": "other",
    "timing": "long",
@@ -1927,6 +2059,15 @@
    "title": "AI Intern",
    "closed_at": "2026-12-07T03:32:31+00:00",
    "url": "https://jobs.lever.co/kogan/2a0b552a-2fa8-494c-8d5a-2ca42f91051f"
+  },
+  {
+   "ids": [
+    "workday:motorolasolutions:R68934"
+   ],
+   "company": "Motorola Solutions",
+   "title": "Graduate Engineer",
+   "closed_at": "2026-12-06T03:17:05+00:00",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Melbourne-Australia/Graduate-Engineer_R68934"
   },
   {
    "ids": [

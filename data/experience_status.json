@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-10T10:28:48+00:00",
+ "checked_at": "2026-12-11T11:36:57+00:00",
  "status": {
   "https://picoctf.org/": "ok",
   "https://ctftime.org/event/list/upcoming": "ok",
@@ -21,7 +21,7 @@
   "https://www.monash.edu/jobs/student-jobs": "unknown",
   "https://www.monash.edu/career-connect/find-a-job": "unknown",
   "https://www.monash.edu/students/careers/jobs-board": "unknown",
-  "https://msa.monash.edu/jobs": "dead",
+  "https://msa.monash.edu/jobs": "ok",
   "https://www.volunteer.com.au/": "unknown",
   "https://probonoaustralia.com.au/": "ok",
   "https://www.redcross.org.au/volunteer/": "ok",

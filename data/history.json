@@ -6,7 +6,7 @@
    "ids": [
     "workable:ajaib:19D8AD74B2"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "Business Growth Intern",
    "url": "https://apply.workable.com/j/19D8AD74B2"
@@ -41,7 +41,7 @@
    "ids": [
     "workable:ajaib:1A67D61CEA"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "Multimedia Designer Intern",
    "url": "https://apply.workable.com/j/1A67D61CEA"
@@ -52,7 +52,7 @@
    "ids": [
     "workable:ajaib:F9B5CD37E4"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "Product Manager Internship",
    "url": "https://apply.workable.com/j/F9B5CD37E4"
@@ -63,7 +63,7 @@
    "ids": [
     "arbeitnow:security-engineer-junior-grc-anywhere-in-france-89646"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "origin": "Arbeitnow",
    "reposts": 0,
    "title": "Security Engineer Junior - GRC",
@@ -88,7 +88,7 @@
    "ids": [
     "teamtailor:bobobox:fafed43e-04b3-4e75-8f4f-f96339c09b53"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "Barista Trainee (OJT) - CRiB Kuningan, Jakarta",
    "url": "https://bobobox.teamtailor.com/jobs/8531441-barista-trainee-ojt-crib-kuningan-jakarta"
@@ -111,7 +111,7 @@
    "ids": [
     "teamtailor:bobobox:1f855918-0387-4c2c-a67d-d8f9d8b5f670"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "On The Job Training - Trainee Staff Bobopod Malioboro",
    "url": "https://bobobox.teamtailor.com/jobs/8620732-on-the-job-training-trainee-staff-bobopod-malioboro"
@@ -122,7 +122,7 @@
    "ids": [
     "teamtailor:bobobox:45712f63-10d0-4493-817d-7d65ccd67e87"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "On the Job Training - Trainee Staff (Jakarta)",
    "url": "https://bobobox.teamtailor.com/jobs/6598857-on-the-job-training-trainee-staff-jakarta"
@@ -138,6 +138,17 @@
    "reposts": 0,
    "title": "Finance, Accounting & Tax Intern",
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161985250-finance-accounting-tax-intern"
+  },
+  "bosch|intern control systems engineer": {
+   "company": "Bosch",
+   "first_seen": "2026-12-11T11:35:53+00:00",
+   "ids": [
+    "smartrecruiters:BoschGroup:744000166550129"
+   ],
+   "last_seen": "2026-12-11T11:35:53+00:00",
+   "reposts": 0,
+   "title": "Intern \u2013 Control Systems Engineer",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166550129-intern-control-systems-engineer"
   },
   "bosch|sales and business development intern": {
    "closed_at": "2026-12-09T06:47:13+00:00",
@@ -157,7 +168,7 @@
    "ids": [
     "smartrecruiters:BoschGroup:744000164480249"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "Sales Order Management Intern",
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164480249-sales-order-management-intern"
@@ -168,10 +179,22 @@
    "ids": [
     "smartrecruiters:carsales:744000163104419"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "Media Solutions Specialist (Part Time 16-month Contract)",
    "url": "https://jobs.smartrecruiters.com/carsales/744000163104419-media-solutions-specialist-part-time-16-month-contract-"
+  },
+  "certifyos|technical support engineer contract": {
+   "company": "CertifyOS",
+   "first_seen": "2026-12-11T11:35:53+00:00",
+   "ids": [
+    "remoteok:1138829"
+   ],
+   "last_seen": "2026-12-11T11:35:53+00:00",
+   "origin": "RemoteOK",
+   "reposts": 0,
+   "title": "Technical Support Engineer Contract",
+   "url": "https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829"
   },
   "deloitte (sea)|a a intern audit": {
    "company": "Deloitte (SEA)",
@@ -179,7 +202,7 @@
    "ids": [
     "successfactors:jobs.sea.deloitte.com:1369912066"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "A&A - Intern - Audit",
    "url": "https://jobs.sea.deloitte.com/job/Jakarta-A&A-Intern-Audit/1369912066/"
@@ -190,7 +213,7 @@
    "ids": [
     "successfactors:jobs.sea.deloitte.com:1367043266"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "A&A - Internal Audit - Intern",
    "url": "https://jobs.sea.deloitte.com/job/Jakarta-A&A-Internal-Audit-Intern/1367043266/"
@@ -201,7 +224,7 @@
    "ids": [
     "successfactors:jobs.sea.deloitte.com:1371110866"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "Global Employer Services - Intern 1",
    "url": "https://jobs.sea.deloitte.com/job/Jakarta-Global-Employer-Services-Intern-1/1371110866/"
@@ -212,7 +235,7 @@
    "ids": [
     "successfactors:jobs.sea.deloitte.com:1371386966"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "T&T - Analyst - SOC Analyst (L1) - ID",
    "url": "https://jobs.sea.deloitte.com/job/Jakarta-T&T-Analyst-SOC-Analyst-%28L1%29-ID/1371386966/"
@@ -248,7 +271,7 @@
    "ids": [
     "successfactors:careers.ey.com:1030827101"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "Business Consulting Finance (FSO) - Junior Consultant",
    "url": "https://careers.ey.com/ey/job/Jakarta-Business-Consulting-Finance-%28FSO%29-Junior-Consultant-12190/1030827101/"
@@ -259,7 +282,7 @@
    "ids": [
     "successfactors:careers.ey.com:1442246633"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "CBS - Finance - Account Receivable (AR) Associate",
    "url": "https://careers.ey.com/ey/job/Jakarta-CBS-Finance-Account-Receivable-%28AR%29-Associate-12190/1442246633/"
@@ -270,7 +293,7 @@
    "ids": [
     "successfactors:careers.ey.com:1073580001"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "CBS - Internal Audit (System & Procedure) Associate",
    "url": "https://careers.ey.com/ey/job/Jakarta-CBS-Internal-Audit-%28System-&-Procedure%29-Associate-12190/1073580001/"
@@ -281,7 +304,7 @@
    "ids": [
     "successfactors:careers.ey.com:1427779133"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "Climate Change and Sustainability Services - Associate",
    "url": "https://careers.ey.com/ey/job/Jakarta-Climate-Change-and-Sustainability-Services-Associate-12190/1427779133/"
@@ -292,7 +315,7 @@
    "ids": [
     "successfactors:careers.ey.com:1243950601"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "Junior Consultant - Supply Chain & Operations",
    "url": "https://careers.ey.com/ey/job/Jakarta-Junior-Consultant-Supply-Chain-&-Operations-12190/1243950601/"
@@ -303,7 +326,7 @@
    "ids": [
     "successfactors:careers.ey.com:1268656101"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "Mandarin-Speaking Junior Tax Consultant",
    "url": "https://careers.ey.com/ey/job/Jakarta-Mandarin-Speaking-Junior-Tax-Consultant-12190/1268656101/"
@@ -314,7 +337,7 @@
    "ids": [
     "successfactors:careers.ey.com:1032490801"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "Risk Transformation (FSO) - Junior Consultant",
    "url": "https://careers.ey.com/ey/job/Jakarta-Risk-Transformation-%28FSO%29-Junior-Consultant-12190/1032490801/"
@@ -325,7 +348,7 @@
    "ids": [
     "successfactors:careers.ey.com:1427345133"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "Technology Risk - Associate",
    "url": "https://careers.ey.com/ey/job/Jakarta-Technology-Risk-Associate-12190/1427345133/"
@@ -336,7 +359,7 @@
    "ids": [
     "smartrecruiters:grab:744000165695350"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "Associate, GrabMart Merchant Marketing",
    "url": "https://jobs.smartrecruiters.com/Grab/744000165695350-associate-grabmart-merchant-marketing"
@@ -347,7 +370,7 @@
    "ids": [
     "smartrecruiters:grab:744000164490580"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "Associate, Strategy & Planning, Grab Food ID",
    "url": "https://jobs.smartrecruiters.com/Grab/744000164490580-associate-strategy-planning-grab-food-id"
@@ -358,7 +381,7 @@
    "ids": [
     "smartrecruiters:grab:744000165686740"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "City Associate Mataram",
    "url": "https://jobs.smartrecruiters.com/Grab/744000165686740-city-associate-mataram"
@@ -369,7 +392,7 @@
    "ids": [
     "smartrecruiters:grab:744000125320820"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "City Associate Pangkal Pinang",
    "url": "https://jobs.smartrecruiters.com/Grab/744000125320820-city-associate-pangkal-pinang"
@@ -381,7 +404,7 @@
     "smartrecruiters:grab:744000165685680",
     "smartrecruiters:grab:744000166370250"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "City Associate Pematang Siantar",
    "url": "https://jobs.smartrecruiters.com/Grab/744000166370250-city-associate-pematang-siantar"
@@ -392,7 +415,7 @@
    "ids": [
     "smartrecruiters:grab:744000157043359"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "Enterprise KAM GrabMart, Associate",
    "url": "https://jobs.smartrecruiters.com/Grab/744000157043359-enterprise-kam-grabmart-associate"
@@ -403,7 +426,7 @@
    "ids": [
     "smartrecruiters:grab:744000165713239"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "Finance Associate, RTR - General Ledger",
    "url": "https://jobs.smartrecruiters.com/Grab/744000165713239-finance-associate-rtr-general-ledger"
@@ -414,7 +437,7 @@
    "ids": [
     "smartrecruiters:grab:744000156278269"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "Financial, Planning and Analysis Associate",
    "url": "https://jobs.smartrecruiters.com/Grab/744000156278269-financial-planning-and-analysis-associate"
@@ -425,7 +448,7 @@
    "ids": [
     "smartrecruiters:grab:744000159780229"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "Fleet Assessor Associate",
    "url": "https://jobs.smartrecruiters.com/Grab/744000159780229-fleet-assessor-associate"
@@ -436,7 +459,7 @@
    "ids": [
     "smartrecruiters:grab:744000163137314"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "Fleet Management Associate",
    "url": "https://jobs.smartrecruiters.com/Grab/744000163137314-fleet-management-associate"
@@ -476,6 +499,17 @@
    "reposts": 0,
    "title": "Intern [GIP] - Creative Marketing, Campaign, & Communications",
    "url": "https://jobs.smartrecruiters.com/Grab/744000163097879-intern-gip-creative-marketing-campaign-communications"
+  },
+  "grab|intern gip marketing partnership execution": {
+   "company": "Grab",
+   "first_seen": "2026-12-11T11:35:53+00:00",
+   "ids": [
+    "smartrecruiters:grab:744000166578119"
+   ],
+   "last_seen": "2026-12-11T11:35:53+00:00",
+   "reposts": 0,
+   "title": "Intern [GIP]- Marketing & Partnership Execution",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000166578119-intern-gip-marketing-partnership-execution"
   },
   "grab|intern gip operations project process management": {
    "closed_at": "2026-12-07T03:32:31+00:00",
@@ -543,7 +577,7 @@
    "ids": [
     "smartrecruiters:grab:744000160561403"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "Large Area Associate (Contract)",
    "url": "https://jobs.smartrecruiters.com/Grab/744000160561403-large-area-associate-contract-"
@@ -554,7 +588,7 @@
    "ids": [
     "smartrecruiters:grab:744000163377740"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "Operations Associate, Expansion",
    "url": "https://jobs.smartrecruiters.com/Grab/744000163377740-operations-associate-expansion"
@@ -565,7 +599,7 @@
    "ids": [
     "smartrecruiters:grab:744000164947209"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "Partner Acquisition & Engagement Associate",
    "url": "https://jobs.smartrecruiters.com/Grab/744000164947209-partner-acquisition-engagement-associate"
@@ -600,7 +634,7 @@
    "ids": [
     "smartrecruiters:grab:744000162427979"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "Supply Chain In-Stock Associate",
    "url": "https://jobs.smartrecruiters.com/Grab/744000162427979-supply-chain-in-stock-associate"
@@ -611,7 +645,7 @@
    "ids": [
     "remoteok:1138770"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "origin": "RemoteOK",
    "reposts": 0,
    "title": "Entry Level Market Specialist ( Full Training Provide",
@@ -635,7 +669,7 @@
    "ids": [
     "lever:kogan:73459c41-5840-4df6-a7d8-816f37d26145"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "Customer Service Representative - Part Time",
    "url": "https://jobs.lever.co/kogan/73459c41-5840-4df6-a7d8-816f37d26145"
@@ -646,7 +680,7 @@
    "ids": [
     "lever:kogan:ef7bc25b-2238-468b-a48a-d335bbe9b1d2"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "Graduate Product Tester",
    "url": "https://jobs.lever.co/kogan/ef7bc25b-2238-468b-a48a-d335bbe9b1d2"
@@ -657,7 +691,7 @@
    "ids": [
     "lever:kogan:23c80976-94d4-4464-bedc-cc045b8e0f68"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "Junior Demand Planner In Training",
    "url": "https://jobs.lever.co/kogan/23c80976-94d4-4464-bedc-cc045b8e0f68"
@@ -668,7 +702,7 @@
    "ids": [
     "lever:lalamove:c92476da-6e88-4fb5-804c-229f3909e603"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "Driver Operations Associate (Longhaul Delivery)",
    "url": "https://jobs.lever.co/lalamove/c92476da-6e88-4fb5-804c-229f3909e603"
@@ -679,7 +713,7 @@
    "ids": [
     "lever:lamudi:ebb33dba-b95a-4c32-a9a9-e70750c74c67"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "Business Development Associate",
    "url": "https://jobs.lever.co/lamudi/ebb33dba-b95a-4c32-a9a9-e70750c74c67"
@@ -702,7 +736,7 @@
    "ids": [
     "workday:motorolasolutions:R71232"
    ],
-   "last_seen": "2026-12-09T06:47:13+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "Pre-Sales Engineer Intern",
    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Jakarta-Indonesia/Pre-Sales-Engineer-Intern_R71232"
@@ -713,7 +747,7 @@
    "ids": [
     "lever:nium:bcea9c5e-0b38-4c2e-80f2-76dcda23789e"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "Associate - Business Development & GTM",
    "url": "https://jobs.lever.co/nium/bcea9c5e-0b38-4c2e-80f2-76dcda23789e"
@@ -784,7 +818,7 @@
    "ids": [
     "amazon:10616252"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "origin": "Amazon / AWS",
    "reposts": 0,
    "title": "Critical Infrastructure Engineer Intern, Fielding Engineering",
@@ -1121,7 +1155,7 @@
    "ids": [
     "smartrecruiters:seek:744000164224389"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "reposts": 0,
    "title": "Associate Security Engineer - Pentesting",
    "url": "https://jobs.smartrecruiters.com/SEEK/744000164224389-associate-security-engineer-pentesting"
@@ -1151,13 +1185,25 @@
    "title": "Marketing Associate, Events & Sponsorships",
    "url": "https://jobs.smartrecruiters.com/SEEK/744000163608929-marketing-associate-events-sponsorships"
   },
+  "skydio|field marketing associate": {
+   "company": "Skydio",
+   "first_seen": "2026-12-11T11:35:53+00:00",
+   "ids": [
+    "remoteok:1138817"
+   ],
+   "last_seen": "2026-12-11T11:35:53+00:00",
+   "origin": "RemoteOK",
+   "reposts": 0,
+   "title": "Field Marketing Associate",
+   "url": "https://remoteOK.com/remote-jobs/remote-field-marketing-associate-skydio-1138817"
+  },
   "spiralyze|junior talent recruiter": {
    "company": "Spiralyze",
    "first_seen": "2026-12-09T06:47:13+00:00",
    "ids": [
     "remoteok:1138709"
    ],
-   "last_seen": "2026-12-10T10:27:34+00:00",
+   "last_seen": "2026-12-11T11:35:53+00:00",
    "origin": "RemoteOK",
    "reposts": 0,
    "title": "Junior Talent Recruiter",
@@ -1189,5 +1235,5 @@
    "url": "https://job-boards.greenhouse.io/xendit/jobs/8034310003"
   }
  },
- "updated_at": "2026-12-10T10:27:34+00:00"
+ "updated_at": "2026-12-11T11:35:53+00:00"
 }

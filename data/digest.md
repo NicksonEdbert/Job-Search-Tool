@@ -1,6 +1,6 @@
 # 2 new opportunities (Jakarta + Melbourne + remote)
 
-- [Security Engineer Junior - GRC — Alan](https://www.arbeitnow.fr/jobs/companies/alan/security-engineer-junior-grc-anywhere-in-france-89646) · 🔐 Cyber
-- [T&T - Analyst - SOC Analyst (L1) - ID — Deloitte (SEA)](https://jobs.sea.deloitte.com/job/Jakarta-T&T-Analyst-SOC-Analyst-%28L1%29-ID/1371386966/) · 🔐 Cyber · Asks for 4+ years of experience
+- [Technical Support Engineer Contract — CertifyOS](https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829) · 🔐 Cyber · Asks for 12 months; he's free about 3
+- [Intern – Control Systems Engineer — Bosch](https://jobs.smartrecruiters.com/BoschGroup/744000166550129-intern-control-systems-engineer) · 💻 Tech
 
 Tracker: https://nicksonedbert.github.io/Job-Search-Tool/
