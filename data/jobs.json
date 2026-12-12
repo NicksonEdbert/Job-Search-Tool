@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-11T11:35:53+00:00",
+ "generated_at": "2026-12-12T11:52:58+00:00",
  "counts": {
-  "postings_scanned": 6862,
-  "internships": 50,
-  "cyber": 5,
-  "tech": 6,
-  "jakarta": 38,
+  "postings_scanned": 6876,
+  "internships": 59,
+  "cyber": 4,
+  "tech": 7,
+  "jakarta": 49,
   "melbourne": 6,
-  "remote": 6,
+  "remote": 4,
   "by_type": {
-   "internship": 14,
-   "entry": 36,
+   "internship": 17,
+   "entry": 42,
    "student": 0,
    "volunteer": 0
   },
@@ -46,23 +46,23 @@
    "ats": "greenhouse",
    "slug": "agoda",
    "ok": true,
-   "postings": 312,
+   "postings": 313,
    "error": null
   },
   {
    "company": "AIA",
    "ats": "workday",
    "slug": "aia|wd3|External",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://aia.wd3.myworkdayjobs.com/wday/cxs/aia/External/jobs) (https://aia.wd3.myworkdayjobs.com/wday/cxs/aia/External/jobs)"
+   "error": null
   },
   {
    "company": "Airwallex",
    "ats": "ashby",
    "slug": "airwallex",
    "ok": true,
-   "postings": 527,
+   "postings": 526,
    "error": null
   },
   {
@@ -86,7 +86,7 @@
    "ats": "amazon",
    "slug": "amazon",
    "ok": true,
-   "postings": 95,
+   "postings": 97,
    "error": null
   },
   {
@@ -94,7 +94,7 @@
    "ats": "remoteboard",
    "slug": "arbeitnow",
    "ok": true,
-   "postings": 158,
+   "postings": 134,
    "error": null
   },
   {
@@ -118,7 +118,7 @@
    "ats": "greenhouse",
    "slug": "binance",
    "ok": true,
-   "postings": 230,
+   "postings": 231,
    "error": null
   },
   {
@@ -142,7 +142,7 @@
    "ats": "greenhouse",
    "slug": "block",
    "ok": true,
-   "postings": 183,
+   "postings": 187,
    "error": null
   },
   {
@@ -150,7 +150,7 @@
    "ats": "teamtailor",
    "slug": "bobobox",
    "ok": true,
-   "postings": 48,
+   "postings": 46,
    "error": null
   },
   {
@@ -166,7 +166,7 @@
    "ats": "smartrecruiters",
    "slug": "canva",
    "ok": true,
-   "postings": 38,
+   "postings": 40,
    "error": null
   },
   {
@@ -190,7 +190,7 @@
    "ats": "greenhouse",
    "slug": "datadog",
    "ok": true,
-   "postings": 396,
+   "postings": 405,
    "error": null
   },
   {
@@ -230,7 +230,7 @@
    "ats": "smartrecruiters",
    "slug": "grab",
    "ok": true,
-   "postings": 422,
+   "postings": 421,
    "error": null
   },
   {
@@ -238,16 +238,16 @@
    "ats": "greenhouse",
    "slug": "groupib",
    "ok": true,
-   "postings": 21,
+   "postings": 26,
    "error": null
   },
   {
    "company": "GSK",
    "ats": "workday",
    "slug": "gsk|wd5|GSKCareers",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs) (https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs)"
   },
   {
    "company": "HM Sampoerna",
@@ -310,7 +310,7 @@
    "ats": "lever",
    "slug": "lalamove",
    "ok": true,
-   "postings": 141,
+   "postings": 140,
    "error": null
   },
   {
@@ -342,7 +342,7 @@
    "ats": "greenhouse",
    "slug": "mongodb",
    "ok": true,
-   "postings": 446,
+   "postings": 450,
    "error": null
   },
   {
@@ -350,7 +350,7 @@
    "ats": "workday",
    "slug": "motorolasolutions|wd5|Careers",
    "ok": true,
-   "postings": 1,
+   "postings": 0,
    "error": null
   },
   {
@@ -374,16 +374,16 @@
    "ats": "greenhouse",
    "slug": "okx",
    "ok": true,
-   "postings": 403,
+   "postings": 402,
    "error": null
   },
   {
    "company": "P&G",
    "ats": "workday",
    "slug": "pg|wd5|1000",
-   "ok": false,
-   "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://pg.wd5.myworkdayjobs.com/wday/cxs/pg/1000/jobs) (https://pg.wd5.myworkdayjobs.com/wday/cxs/pg/1000/jobs)"
+   "ok": true,
+   "postings": 4,
+   "error": null
   },
   {
    "company": "Pahamify",
@@ -429,9 +429,9 @@
    "company": "PwC (experienced)",
    "ats": "workday",
    "slug": "pwc|wd3|Global_Experienced_Careers",
-   "ok": false,
-   "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs) (https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs)"
+   "ok": true,
+   "postings": 9,
+   "error": null
   },
   {
    "company": "Reckitt",
@@ -454,7 +454,7 @@
    "ats": "remoteboard",
    "slug": "remoteok",
    "ok": true,
-   "postings": 6,
+   "postings": 4,
    "error": null
   },
   {
@@ -502,7 +502,7 @@
    "ats": "ashby",
    "slug": "sophos",
    "ok": true,
-   "postings": 95,
+   "postings": 96,
    "error": null
   },
   {
@@ -518,16 +518,16 @@
    "ats": "greenhouse",
    "slug": "stripe",
    "ok": true,
-   "postings": 726,
+   "postings": 734,
    "error": null
   },
   {
    "company": "Unilever",
    "ats": "workday",
    "slug": "unilever|wd3|Unilever_Experienced_Professionals",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs) (https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs)"
+   "error": null
   },
   {
    "company": "Versent",
@@ -541,9 +541,9 @@
    "company": "Visa",
    "ats": "workday",
    "slug": "visa|wd5|Visa",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs) (https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs)"
+   "error": null
   },
   {
    "company": "Xendit",
@@ -558,37 +558,11 @@
    "ats": "ashby",
    "slug": "xero",
    "ok": true,
-   "postings": 98,
+   "postings": 95,
    "error": null
   }
  ],
  "jobs": [
-  {
-   "id": "arbeitnow:security-engineer-junior-grc-anywhere-in-france-89646",
-   "title": "Security Engineer Junior - GRC",
-   "company": "Alan",
-   "location": "Anywhere in France, Germany",
-   "url": "https://www.arbeitnow.fr/jobs/companies/alan/security-engineer-junior-grc-anywhere-in-france-89646",
-   "source": "arbeitnow",
-   "posted_at": "2026-12-09T15:40:14+00:00",
-   "text": "Health can’t wait . \n Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t.\n Alan exists to end the wait.\n Health is a universal right, and we believe this right can only become real when it’s coupled with prevention. We need to stop treating health as something we repair and start treating it as something we build, every day. It’s not solely a question of willpower. It’s the healthcare system itself that needs to work for everyone, in a sustainable way.\n So we are building the new standard in prevention insurance. Alan is the first company that integrates insurance, prevention, and care into a single, acclaimed user experience.\n We are on an incredible journey to build a global leading company, with a unique culture . We already partner with 40K+ companies of all sizes, serving more than 1M+ members, and have reached €800M+ in ARR.\n Prevention as the new norm. That's what we're building with our team of 1000+ people. If it speaks to you: we're hiring across France, Spain, Belgium, and Canada. And beyond.\n 🛡️ The role\n Most GRC roles are about keeping auditors happy. This one is about earning our members' trust: every day, they share their diagnoses, their claims and their care with us.\n You'll join Alan's security team to help run our compliance and risk work across ISO 27001, HDS and DORA, across a growing number of countries and regulators. We just earned our HDS certification, and there's much more to build, including how we govern AI across our products: assessing AI risks, setting the controls, and keeping up with the AI Act.\n You'll learn alongside experienced security engineers, with a dedicated coach from day one. You'll take on real ownership early, and your scope grows as we scale from 1M to many millions of members. And you'll learn how we work at Alan: teams own their risks and controls, we automate wherever we can, and we focus on real outcomes, not paperwork.\n 🚀 What you'll do\n Keep our certifications on track. You run the day-to-day of the ISO 27001 and HDS audit cycles: collecting evidence, preparing internal audits, and following up on corrective actions until they're closed.\n Turn regulations into practical actions. With Legal and the DPO, you help translate requirements like DORA, HDS, and GDPR into clear tasks for the teams, and track that they get done.\n Learn the health sector rules. You build your knowledge of health-specific frameworks (ANS, HDS) and help apply them to how we handle health data.\n Contribute to risk management. You help build and update our risk mapping, including AI risks, and follow up on the treatment plans with the teams who own them.\n Support the teams who own the controls. You keep the controls framework up to date, answer teams' questions, and help explain security clearly to every stakeholder, from engineers to managers.\n Support incident governance. You help classify and document incidents, keep Business continuity and Disaster recovery plans up to date, and prepare inputs for DORA incident reports.\n Automate what slows us down. You spot repetitive compliance tasks and automate them with scripts, tools or AI.\n 🏗️ What you'll help build\n One compliance backbone: A single control system for several regulators in several countries, so Alan can scale without rebuilding compliance each time.\n An automated evidence engine: evidence collected straight from engineering systems with scripts and AI, so audits run continuously instead of as a quarterly rush.\n You'll work closely with Legal, the DPO, Internal Audit and Risk, and day to day with engineering and operations teams.\n ⭐ What we're looking for\n You want to do the work yourself and grow with it: a permanent, hands-on role where you build things for the long run.\n 2+ years in security, GRC or compliance (an audit background is fine if you want to move into building).\n You've played a key part in a certification or audit",
-   "origin": "Arbeitnow",
-   "where": "remote",
-   "work_mode": "remote",
-   "role_type": "entry",
-   "first_seen": "2026-12-10T10:27:34+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Not from the company's own hiring page",
-    "No warning signs found"
-   ],
-   "category": "cyber",
-   "timing": "good",
-   "flags": [],
-   "score": 83
-  },
   {
    "id": "successfactors:careers.ey.com:1427345133",
    "title": "Technology Risk - Associate",
@@ -682,7 +656,7 @@
    "work_mode": "onsite",
    "role_type": "internship",
    "first_seen": "2026-12-11T11:35:53+00:00",
-   "is_new": true,
+   "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -707,7 +681,7 @@
    "work_mode": "remote",
    "role_type": "entry",
    "first_seen": "2026-12-11T11:35:53+00:00",
-   "is_new": true,
+   "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -721,31 +695,6 @@
     "Remote: check he can work from Indonesia or Australia"
    ],
    "score": 56
-  },
-  {
-   "id": "workday:motorolasolutions:R71232",
-   "title": "Pre-Sales Engineer Intern",
-   "company": "Motorola Solutions",
-   "location": "Jakarta, Indonesia",
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Jakarta-Indonesia/Pre-Sales-Engineer-Intern_R71232",
-   "source": "workday",
-   "posted_at": "2026-11-30T11:36:27+00:00",
-   "text": "",
-   "origin": "Motorola Solutions",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-12-01T10:57:34+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "tech",
-   "timing": "unknown",
-   "flags": [],
-   "score": 54
   },
   {
    "id": "amazon:10616252",
@@ -771,6 +720,58 @@
    "timing": "unknown",
    "flags": [],
    "score": 54
+  },
+  {
+   "id": "workday:pg:R000160622",
+   "title": "PRIMA Internship Program",
+   "company": "P&G",
+   "location": "JAKARTA PLANT",
+   "url": "https://pg.wd5.myworkdayjobs.com/1000/job/JAKARTA-PLANT/PRIMA-Internship-Program_R000160622",
+   "source": "workday",
+   "posted_at": "2026-11-19T00:00:00+00:00",
+   "text": "Job Location \nJAKARTA PLANT \n Job Description \n Are you ready to develop new skills by mastering the latest production technology for the world’s biggest brands? We invite you to join PRIMA (Plant Technician Ready Makers Academy) Internship Program at PT Procter & Gamble Operations Indonesia.\n This program is designed to equip aspiring plant technicians like you with the essential skills, knowledge, and hands-on experience required for success career in the industry. At P&G, we are committed to investing in and nurturing talented individuals, providing invaluable theoretical and practical experiences right within our plant.\n As a participant in the PRIMA program, you will gain extensive work competencies through a balanced approach: 70% hands-on experience in production operations, 20% guided mentorship from the experts, and 10% engaging classroom training and workshop. You will immerse yourself in P&G’s high standards and methods, enhancing your capabilities and preparing you for future challenges. Plus, you will have the opportunity to lead impactful projects that directly contribute to our business objectives.\n Are you ready to take on this challenge? \n You may be placed in one of the packing or making operations. Your mission will include:\n Supporting the operation as an area operator while following high standards of P&G Jakarta Plant's Foundation (safety, quality, stewardship, and citizenship) to deliver the perfect quality product to our consumers and maintain high performance of production lines\n Contributing to the daily management system\n Leading one or more key projects aimed at eliminating losses in operations\n Job Qualifications \n We are seeking candidates who possess the following qualification and we will prioritize the candidate from Karawang City. \n Willingness to complete a 1-year PRIMA program\n Willingness to follow rotating shift schedule at Jakarta Plant\n Currently enrolled in the penultimate year of a diploma program or a recent graduate in Electrical Engineering, Mechanical Engineering, or Mechatronic Engineering\n Strong academic performance (minimum GPA of 3.2 out of 4.0)\n Active participation in campus activities or external organization\n Proficient in English (writing, reading, and speaking)\n Computer literacy\n Willingness to be based at PT P&G Operations Indonesia in the Karawang Industrial Area, West Java\n ABOUT US \n We produce globally recognized brands and we grow the best business leaders in the industry. With a portfolio of trusted brands as diverse as ours, it is paramount our leaders are able to lead with courage the vast array of brands, categories and functions. We serve consumers around the world with one of the strongest portfolios of trusted, quality, leadership brands, including Always®, Ariel®, Gillette®, Head & Shoulders®, Herbal Essences®, Oral-B®, Pampers®, Pantene®, Tampax® and more. Our community includes operations in approximately 70 countries worldwide.\n Visit http://www.pg.com to know more.\n Our consumers are diverse and our talents - internally - mirror this diversity to best serve it. That is why we’re committed to building a winning culture based on Inclusion and our ideal candidate is passionate about the same principle: you will join our daily effort of being “in touch” so we craft brands and products to improve the lives of the world’s consumers now and in the future. We want you to inspire us with your unrivaled ideas.\n We are committed to providing equal opportunities in employment. We do not discriminate against individuals on the basis of race, color, gender, age, national origin, religion, sexual orientation, gender identity or expression, marital status, citizenship, disability, veteran status, HIV/AIDS status, or any other legally protected factor.\n Job Schedule \nFull time \n Job Number \nR000160622 \n Job Segmentation \nPlant Technicians",
+   "origin": "P&G",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-11-23T14:04:15+00:00",
+   "is_new": true,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "tech",
+   "timing": "unknown",
+   "flags": [
+    "Mentions final-year students or graduates; check eligibility"
+   ],
+   "score": 49
+  },
+  {
+   "id": "workday:pwc:767821WD",
+   "title": "FY27 - Associate 1 - Risk Assurance - IT Governance",
+   "company": "PwC (experienced)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Jakarta/FY27---Associate-1---Risk-Assurance---IT-Governance_767821WD",
+   "source": "workday",
+   "posted_at": "2026-11-15T11:53:38+00:00",
+   "text": "",
+   "origin": "PwC (experienced)",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "tech",
+   "timing": "unknown",
+   "flags": [],
+   "score": 49
   },
   {
    "id": "successfactors:careers.ey.com:1073580001",
@@ -815,7 +816,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 42 days ago"
+    "Posted 43 days ago"
    ],
    "category": "tech",
    "timing": "good",
@@ -840,7 +841,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 52 days ago"
+    "Posted 53 days ago"
    ],
    "category": "tech",
    "timing": "good",
@@ -863,7 +864,7 @@
    "work_mode": "remote",
    "role_type": "entry",
    "first_seen": "2026-12-11T11:35:53+00:00",
-   "is_new": true,
+   "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -912,7 +913,7 @@
    "url": "https://remoteOK.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770",
    "source": "remoteok",
    "posted_at": "2026-12-08T15:23:45+00:00",
-   "text": "Apply URL* \n https://hillside-assets.com/work/remoteok \nHILLSIDE ASSETS LIMITED is an international company working with digital assets, market research, and data-driven trading solutions. We are building a team of specialists who want to understand how markets operate in practice and develop professional skills in a real market environment.\n We are opening an Entry-Level Market Specialist position for candidates who are starting their career in the market space and are interested in analytics, market behavior, and structured decision-making. No prior professional experience is required â training and guidance are provided.\n Your Responsibilities\n Assist in day-to-day market operations with mentor supervision.\n Observe and support trading processes on digital asset markets.\n Monitor price movements, liquidity, and market signals.\n Collect and organize internal data related to market activity.\n Review market news, indicators, and price charts.\n Work with analytical platforms and internal tools.\n Participate in team discussions and gradually develop market intuition.\n What We Offer\n Opportunity to join an early-stage international company.\n Fully remote work â no location restrictions.\n Flexible workload.\n Structured onboarding and practical learning from scratch.\n Access to real market data and professional tools.\n Step-by-step development with increasing responsibility over time.\n Continuous support from experienced market specialists.\n Ideal Candidate\n Has a strong interest in markets, digital assets, and financial analytics.\n Is eager to learn and develop practical skills in a real market environment.\n Comfortable working with numbers, data, and basic analytical tools.\n Able to follow structured processes and mentor guidance.\n Shows attention to detail and responsibility when working with information.\n Can manage time independently in a remote work format.\n Prior experience in trading is a plus, but not required.\nPlease mention the word **WILLING** and tag RMjAuODMuMjI4LjIzMQ== when applying to show you read the job post completely (#RMjAuODMuMjI4LjIzMQ==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "text": "Apply URL* \n https://hillside-assets.com/work/remoteok \nHILLSIDE ASSETS LIMITED is an international company working with digital assets, market research, and data-driven trading solutions. We are building a team of specialists who want to understand how markets operate in practice and develop professional skills in a real market environment.\n We are opening an Entry-Level Market Specialist position for candidates who are starting their career in the market space and are interested in analytics, market behavior, and structured decision-making. No prior professional experience is required â training and guidance are provided.\n Your Responsibilities\n Assist in day-to-day market operations with mentor supervision.\n Observe and support trading processes on digital asset markets.\n Monitor price movements, liquidity, and market signals.\n Collect and organize internal data related to market activity.\n Review market news, indicators, and price charts.\n Work with analytical platforms and internal tools.\n Participate in team discussions and gradually develop market intuition.\n What We Offer\n Opportunity to join an early-stage international company.\n Fully remote work â no location restrictions.\n Flexible workload.\n Structured onboarding and practical learning from scratch.\n Access to real market data and professional tools.\n Step-by-step development with increasing responsibility over time.\n Continuous support from experienced market specialists.\n Ideal Candidate\n Has a strong interest in markets, digital assets, and financial analytics.\n Is eager to learn and develop practical skills in a real market environment.\n Comfortable working with numbers, data, and basic analytical tools.\n Able to follow structured processes and mentor guidance.\n Shows attention to detail and responsibility when working with information.\n Can manage time independently in a remote work format.\n Prior experience in trading is a plus, but not required.\nPlease mention the word **WILLING** and tag RNTIuMjAwLjEwLjEyMg== when applying to show you read the job post completely (#RNTIuMjAwLjEwLjEyMg==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "origin": "RemoteOK",
    "where": "remote",
    "work_mode": "remote",
@@ -946,7 +947,7 @@
    "work_mode": "onsite",
    "role_type": "internship",
    "first_seen": "2026-12-11T11:35:53+00:00",
-   "is_new": true,
+   "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -1073,6 +1074,156 @@
    "posted_at": "2026-11-19T02:24:03+00:00",
    "text": "Job Description\nYou will support day-to-day in-stock execution for fresh products, including produce, meat, and dairy. Your work will help fulfillment teams maintain accurate stock, respond quickly to shortages, and manage products with short shelf lives. You will report to the Supply Chain Manager and work within established replenishment and inventory procedures, escalating exceptions to the right partners.\n This role is suited to someone who enjoys hands-on operations, accurate follow-through, and solving practical inventory issues. You will build experience across replenishment, stock control, and fulfillment operations.\n Review daily stock and availability trackers for fresh products across fulfillment locations, flag stock-outs, low stock, and data gaps, and keep follow-up actions current.\n Support replenishment execution using agreed forecasts and reorder guidelines, including preparing routine order inputs and following up on purchase order confirmations and receipts.\n Track supplier fill rates, delivery delays, and short or incorrect deliveries, maintain an issue log, and escalate urgent or recurring gaps to the Supply Chain Manager.\n Complete routine stock checks and cycle counts, compare physical inventory with system records, document discrepancies, and follow through with the authorized teams on corrections.\n Check product age, expiry dates, and handling records; follow first-expiry, first-out and cold-chain procedures, and flag quality or shelf-life concerns promptly.\n Coordinate approved actions for near-expiry or excess stock with category and fulfillment teams, following existing promotion, transfer, and disposition procedures.\n Maintain routine KPI reports on availability, inventory days, ageing, supplier fill rate, and waste. Use approved AI and productivity tools to summarize data or draft routine updates, and verify all outputs before use.\nQualifications\nA diploma or bachelor's degree in supply chain, logistics, operations, business, or a related field, or equivalent practical experience, plus 1 to 3 years in inventory, replenishment, or supply chain operations.\n Practical understanding of stock replenishment, inventory accuracy, receiving, and expiry or ageing control.\n Working proficiency in Excel or Google Sheets, including formulas, lookups, and pivot tables, to maintain trackers and reconcile inventory data.\n Ability to read operational metrics, keep accurate records, prioritize exceptions, and follow issues through to resolution.\n Fluency in Bahasa Indonesia and working proficiency in English for coordination with local and regional teams.\n Experience engaging with AI tools and emerging technologies to enhance productivity, improve workflows, and contribute new ideas, with care to verify outputs before acting.\n Experience in fresh grocery, FMCG, e-commerce, or quick-commerce operations.\n Exposure to an inventory, enterprise resource planning, or warehouse management system.\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For at Grab \n We are committed to building an inclusive and equitable workplace that enables diverse Grabbers to grow and perform at their best. As an equal opportunity employer, we consider all candidates fairly and equally regardless of nationality, ethnicity, religion, age, gender identity, sexual orientation",
    "origin": "Grab",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 19
+  },
+  {
+   "id": "workday:pg:R000162235",
+   "title": "P&G Indonesia Management Internship - SALES",
+   "company": "P&G",
+   "location": "JAKARTA GENERAL OFFICE",
+   "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-GENERAL-OFFICE/P-G-Indonesia-Management-Internship---SALES_R000162235",
+   "source": "workday",
+   "posted_at": "2026-11-11T11:53:23+00:00",
+   "text": "",
+   "origin": "P&G",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-11-23T14:04:15+00:00",
+   "is_new": true,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 19
+  },
+  {
+   "id": "workday:pg:R000162231",
+   "title": "P&G Indonesia Management Internship - PRODUCT SUPPLY",
+   "company": "P&G",
+   "location": "JAKARTA PLANT",
+   "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-PLANT/P-G-Indonesia-Management-Internship---PRODUCT-SUPPLY_R000162231",
+   "source": "workday",
+   "posted_at": "2026-11-11T11:53:32+00:00",
+   "text": "",
+   "origin": "P&G",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-11-23T14:04:15+00:00",
+   "is_new": true,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 19
+  },
+  {
+   "id": "workday:pg:R000162972",
+   "title": "PEAKathon 2026 – Business Case Competition & Management Internship Pathway",
+   "company": "P&G",
+   "location": "JAKARTA GENERAL OFFICE",
+   "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-GENERAL-OFFICE/PEAKathon-2026---Business-Case-Competition---Management-Internship-Pathway_R000162972",
+   "source": "workday",
+   "posted_at": "2026-11-18T11:53:43+00:00",
+   "text": "",
+   "origin": "P&G",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-11-23T14:04:15+00:00",
+   "is_new": true,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 19
+  },
+  {
+   "id": "workday:pwc:776561WD",
+   "title": "Associate - Advisory Deals - Corporate Valuation Advisory",
+   "company": "PwC (experienced)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Jakarta/Associate---Advisory-Deals---Corporate-Valuation-Advisory_776561WD",
+   "source": "workday",
+   "posted_at": "2026-11-26T11:53:28+00:00",
+   "text": "",
+   "origin": "PwC (experienced)",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-26T04:10:44+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 19
+  },
+  {
+   "id": "workday:pwc:762256WD-1",
+   "title": "Associate - Deals Advisory - Transaction Services",
+   "company": "PwC (experienced)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Jakarta/Associate---Deals-Advisory---Transaction-Services_762256WD-1",
+   "source": "workday",
+   "posted_at": "2026-11-11T11:53:58+00:00",
+   "text": "",
+   "origin": "PwC (experienced)",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 19
+  },
+  {
+   "id": "workday:pwc:597136WD",
+   "title": "Associate  - Advisory Deals - Business Recovery Services",
+   "company": "PwC (experienced)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Jakarta/Senior-Associate----Advisory-Deals---Business-Recovery-Services_597136WD",
+   "source": "workday",
+   "posted_at": "2026-11-11T11:54:08+00:00",
+   "text": "",
+   "origin": "PwC (experienced)",
    "where": "jakarta",
    "work_mode": "onsite",
    "role_type": "entry",
@@ -1268,34 +1419,6 @@
    "score": 19
   },
   {
-   "id": "remoteok:1138709",
-   "title": "Junior Talent Recruiter",
-   "company": "Spiralyze",
-   "location": "Remote (Asia)",
-   "url": "https://remoteOK.com/remote-jobs/remote-junior-talent-recruiter-spiralyze-1138709",
-   "source": "remoteok",
-   "posted_at": "2026-12-07T09:00:05+00:00",
-   "text": "Spiralyze is a data-driven A/B testing company headquartered in the United States with clients from major brands such as Pepsi, Netflix, General Electric, Abbott, American Express, Dream Host, TechSmith, VWO, and many more. We use design and optimization to help our clients generate more revenue from their website traffic.\nWe are looking for an awesome Associate Recruiter to help us attract, identify, and hire great talent.Â  Â \n Key Responsibilities\n Your key responsibilities will be:\n Sourcing. Source and attract candidates through various channels, including job boards, social media, and networking events. Â  \n Screening. Screen resumes and applications to identify qualified candidates.\n Interviewing : Conduct interviews to assess candidates' qualifications, experience, and cultural fit.\n Advertising. Assist in creating and posting job advertisements.\n Database Management and Analysis. Maintain candidate databases and track recruitment metrics.\n Candidate Experience. Provide a positive candidate experience throughout the hiring process.\n Collaboration. Collaborate with HR and hiring managers to understand staffing needs and job requirements.\n Talent Scouting. Scout talent on various hiring platforms such as Indeed, UpWork, Behance, and LinkedIn.\n Trend Monitoring. Stay updated on industry trends, market conditions, and best practices in recruitment and talent acquisition.\n ATS Utilization. Utilize an applicant tracking system (ATS) to streamline processes and maintain accurate candidate records.\n Skills, Knowledge and Experience\n Enthusiasm. Excited to ask questions and learn more about people and their experiences. You move people quickly through the pipeline.\n Presentation . You represent our company professionally to prospective hires.Â  As our representative, you will help get people excited about the opportunities at Spiralyze.Â \n Quick Learner . You will understand what Spiralyze does and how the various roles work and you will be able to communicate that clearly to candidates.\n Attention to detail : please type \"purple\" in the \"References\" field in the application form below.\n Organization . Must be able to keep track of the various candidates for multiple roles (i.e., their status, resumes, interview notes, assessments, etc.).\n Communication . Excellent verbal and written communication skills.\n Language: Required language is English.\n Tools: Familiarity with ATS tools.\n Nice to Have. Experience hiring or working with UI/UX designers is a plus. Understanding design roles and creative portfolios will be an advantage.Â \n Entry- Level (0-3 years of experience). We welcome recent graduates and early-career professionals with demonstrated interest in the HR industry!\n Benefits\n We offer:\n Cutting-edge work. Learn from the leaders in the high-growth Conversion Rate Optimization sector.\n Work location. Permanently remote.\n Full-time position with semi-flexible working hours. Â 8-hour workday within 3:00 AM â 3:00 PM EST core hours; the start/end times are flexible, and hours may be split into multiple blocks within this window.\n Technological reimbursement. Need a new computer? New software? We will help!\n Education. Youâll have the opportunity to level up your skills with company-sponsored courses and training.\n Paid leave. 20 days of paid vacation plus holidays.\n Compensation. USD $800â$1,200 per month, based on experience and qualifications.\nPlease mention the word **PROMPTLY** and tag RMjAuODMuMjI4LjIzMQ== when applying to show you read the job post completely (#RMjAuODMuMjI4LjIzMQ==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
-   "origin": "RemoteOK",
-   "where": "remote",
-   "work_mode": "remote",
-   "role_type": "entry",
-   "first_seen": "2026-12-09T06:47:13+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Not from the company's own hiring page",
-    "No warning signs found"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [
-    "Asks for 3+ years of experience"
-   ],
-   "score": 15
-  },
-  {
    "id": "smartrecruiters:grab:744000166370250",
    "title": "City Associate Pematang Siantar",
    "company": "Grab",
@@ -1394,7 +1517,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 32 days ago"
+    "Posted 33 days ago"
    ],
    "category": "other",
    "timing": "good",
@@ -1500,38 +1623,11 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 53 days ago"
+    "Posted 54 days ago"
    ],
    "category": "other",
    "timing": "unknown",
    "flags": [],
-   "score": 6
-  },
-  {
-   "id": "teamtailor:bobobox:fafed43e-04b3-4e75-8f4f-f96339c09b53",
-   "title": "Barista Trainee (OJT) - CRiB Kuningan, Jakarta",
-   "company": "Bobobox",
-   "location": "Kecamatan Setiabudi, Indonesia, Kecamatan Sawah Besar, Kecamatan Kebayoran Baru, Kecamatan Taman Sari, Kecamatan Pancoran, Kecamatan Gambir, Kecamatan Menteng, Kecamatan Bekasi Selatan, Kecamatan Benda",
-   "url": "https://bobobox.teamtailor.com/jobs/8531441-barista-trainee-ojt-crib-kuningan-jakarta",
-   "source": "teamtailor",
-   "posted_at": "2026-10-12T17:51:48+07:00",
-   "text": "Join our On the Job Training (OJT) programme at CRiB Kuningan and learn the day-to-day of a café: making coffee and non-coffee drinks, preparing simple food, running the cashier and serving guests, with guidance from a mentor.\n Benefits for Trainees: \n Pocket allowance of Rp1,000,000/month\n Certificate upon completing the OJT programme\n Hands-on training and mentoring\n Career opportunities at Bobobox\n What you will do: \n Food & Beverage Preparation \n Help prepare and serve coffee and non-coffee drinks according to recipes and quality standards.\n Prepare and cook simple food, including frozen food, using the available kitchen equipment and SOPs.\n Learn food and beverage presentation standards to keep quality and consistency.\n Learn to check product freshness, expiry dates and correct storage of ingredients.\n Keep the kitchen and drink-making area clean and tidy, and apply food safety and sanitation procedures.\n Cashier & Customer Service \n Learn to use the cashier (POS) system to take orders and process transactions.\n Practise handling cash and cashless payments according to procedure.\n Make sure customer orders are recorded correctly and passed to the right team.\n Serve customers in a friendly, professional way, answer their questions and recommend menu items.\n Stock & F&B Operations \n Help monitor stock of food, drinks, ingredients and operational supplies.\n Learn correct stock storage and handling to maintain product quality.\n Help restock items and minimise waste.\n Follow F&B operating procedures and coordinate with the team for smooth service.\n You will fit in this job if you: \n Are a Senior High School/Vocational High School (SMA/SMK) student or recent graduate, preferably in Culinary Arts, Hospitality or a related field.\n Are interested in learning Food & Beverage, especially drink-making, simple food preparation and cashier service.\n Have basic experience or knowledge of operating a coffee machine (a plus).\n Communicate well and are friendly when serving customers.\n Care about cleanliness, tidiness and food safety.\n Are disciplined, proactive, eager to learn and open to direction and feedback.\n Work well in a team and adapt easily to a dynamic environment.\n Placement: CRiB Bobopod Kuningan, Jakarta",
-   "origin": "Bobobox",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T14:04:15+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "medium",
-   "ghost_reasons": [
-    "Posted 60 days ago"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [
-    "Mentions final-year students or graduates; check eligibility"
-   ],
    "score": 6
   },
   {
@@ -1579,7 +1675,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 70 days ago"
+    "Posted 71 days ago"
    ],
    "category": "other",
    "timing": "good",
@@ -1606,7 +1702,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 45 days ago"
+    "Posted 46 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1633,7 +1729,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 36 days ago"
+    "Posted 37 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1660,7 +1756,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 50 days ago"
+    "Posted 51 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1687,7 +1783,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 216 days ago"
+    "Posted 218 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1714,7 +1810,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 36 days ago"
+    "Posted 37 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1741,7 +1837,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 2062 days ago"
+    "Posted 2063 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1768,7 +1864,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 43 days ago"
+    "Posted 44 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1806,6 +1902,33 @@
    "score": 0
   },
   {
+   "id": "teamtailor:bobobox:fafed43e-04b3-4e75-8f4f-f96339c09b53",
+   "title": "Barista Trainee (OJT) - CRiB Kuningan, Jakarta",
+   "company": "Bobobox",
+   "location": "Kecamatan Setiabudi, Indonesia, Kecamatan Sawah Besar, Kecamatan Kebayoran Baru, Kecamatan Taman Sari, Kecamatan Pancoran, Kecamatan Gambir, Kecamatan Menteng, Kecamatan Bekasi Selatan, Kecamatan Benda",
+   "url": "https://bobobox.teamtailor.com/jobs/8531441-barista-trainee-ojt-crib-kuningan-jakarta",
+   "source": "teamtailor",
+   "posted_at": "2026-10-12T17:51:48+07:00",
+   "text": "Join our On the Job Training (OJT) programme at CRiB Kuningan and learn the day-to-day of a café: making coffee and non-coffee drinks, preparing simple food, running the cashier and serving guests, with guidance from a mentor.\n Benefits for Trainees: \n Pocket allowance of Rp1,000,000/month\n Certificate upon completing the OJT programme\n Hands-on training and mentoring\n Career opportunities at Bobobox\n What you will do: \n Food & Beverage Preparation \n Help prepare and serve coffee and non-coffee drinks according to recipes and quality standards.\n Prepare and cook simple food, including frozen food, using the available kitchen equipment and SOPs.\n Learn food and beverage presentation standards to keep quality and consistency.\n Learn to check product freshness, expiry dates and correct storage of ingredients.\n Keep the kitchen and drink-making area clean and tidy, and apply food safety and sanitation procedures.\n Cashier & Customer Service \n Learn to use the cashier (POS) system to take orders and process transactions.\n Practise handling cash and cashless payments according to procedure.\n Make sure customer orders are recorded correctly and passed to the right team.\n Serve customers in a friendly, professional way, answer their questions and recommend menu items.\n Stock & F&B Operations \n Help monitor stock of food, drinks, ingredients and operational supplies.\n Learn correct stock storage and handling to maintain product quality.\n Help restock items and minimise waste.\n Follow F&B operating procedures and coordinate with the team for smooth service.\n You will fit in this job if you: \n Are a Senior High School/Vocational High School (SMA/SMK) student or recent graduate, preferably in Culinary Arts, Hospitality or a related field.\n Are interested in learning Food & Beverage, especially drink-making, simple food preparation and cashier service.\n Have basic experience or knowledge of operating a coffee machine (a plus).\n Communicate well and are friendly when serving customers.\n Care about cleanliness, tidiness and food safety.\n Are disciplined, proactive, eager to learn and open to direction and feedback.\n Work well in a team and adapt easily to a dynamic environment.\n Placement: CRiB Bobopod Kuningan, Jakarta",
+   "origin": "Bobobox",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-11-23T14:04:15+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "high",
+   "ghost_reasons": [
+    "Posted 61 days ago"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [
+    "Mentions final-year students or graduates; check eligibility"
+   ],
+   "score": 0
+  },
+  {
    "id": "teamtailor:bobobox:45712f63-10d0-4493-817d-7d65ccd67e87",
    "title": "On the Job Training - Trainee Staff (Jakarta)",
    "company": "Bobobox",
@@ -1823,13 +1946,114 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 424 days ago"
+    "Posted 425 days ago"
    ],
    "category": "other",
    "timing": "unknown",
    "flags": [
     "Mentions final-year students or graduates; check eligibility"
    ],
+   "score": 0
+  },
+  {
+   "id": "workday:pwc:65578WD-1",
+   "title": "Associate - IFS - Secretary and Admin (Talent pool)",
+   "company": "PwC (experienced)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Jakarta/Associate---IFS---Secretary-and-Admin_65578WD-1",
+   "source": "workday",
+   "posted_at": "2026-11-11T11:53:48+00:00",
+   "text": "",
+   "origin": "PwC (experienced)",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "high",
+   "ghost_reasons": [
+    "Title says talent pool / future openings: likely collecting CVs"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 0
+  },
+  {
+   "id": "workday:pwc:638171WD",
+   "title": "Associate - Consulting - SAP (Talent Pool) - Placement Yogyakarta",
+   "company": "PwC (experienced)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Jakarta/Associate---Consulting---SAP--Talent-Pool----Placement-Yogyakarta_638171WD",
+   "source": "workday",
+   "posted_at": "2026-11-11T11:54:18+00:00",
+   "text": "",
+   "origin": "PwC (experienced)",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "high",
+   "ghost_reasons": [
+    "Title says talent pool / future openings: likely collecting CVs"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 0
+  },
+  {
+   "id": "workday:pwc:456532WD",
+   "title": "Consulting - Associate - Strategy & Operations (Talent Pool)",
+   "company": "PwC (experienced)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Jakarta/ID-FY24---Associate---Strategy---Operations---Talent-Pool_456532WD",
+   "source": "workday",
+   "posted_at": "2024-12-03T00:00:00+00:00",
+   "text": "Line of Service \nAdvisory \n Industry/Sector \nNot Applicable \n Specialism \nOperations \n Management Level \nAssociate \n Job Description & Summary \nA career within Corporate and Business Strategy services, will provide you with the opportunity to help our clients solve their toughest problems and seize essential advantages by defining and evaluating strategies of all types. We analyse business and market trends to explore new approaches that help our clients make tough choices and surpass the competition. At both the business unit and corporate level, we help organisations with organic enterprise growth, pricing and profitability, shareholder value, and sustainable corporate strategies. \n PwC Indonesia is an inclusive and equal-opportunity employer that does not discriminate based on physical disabilities, gender, race, religion, or age. Your application will be treated fairly and assessed solely based on job requirements and competencies. \n Associates at Strategy & Operations are typically high achievers with an Undergraduate or a Master’s degree and an exceptional academic record. Our Associate hires come from a variety of degree disciplines. They will have demonstrated international experience, participation in extracurricular activities and demonstrate the energy, commitment and drive necessary to succeed at Strategy&. \n Associates provide support on client assignments that help to develop a strategy and then refocus an organization on making that strategy a reality.  This includes generating hypotheses against those issues, structuring & performing analyses, identifying creative but pragmatic options against potential market scenarios, developing conclusions, making strategic recommendations, and then developing plans to operationalize the agreed upon strategy. \n On any given project, you might be asked to analyze a company’s costs to identify savings, build a business case to evaluate an opportunity, construct a presentation to demonstrate solutions to client executives, conduct interviews to gather data or research companies to gain external market perspectives. Associates also contribute to other activities in the office; they are often at the forefront of organizing social activities, get involved in pro bono work and attend recruiting events.  \n As an Associate you will work across a variety of industries, including: \n Consumer & Retail \n Communications, Media & Technology \n Energy, Chemicals & Utilities \n Industrial Products \n Financial Services \n Health \n To really stand out and make us fit for the future in a constantly changing world, each and every one of us at PwC needs to be a purpose-led and values-driven leader at every level. To help us achieve this we have the PwC Professional; our global leadership development framework. It gives us a single set of expectations across our lines, geographies and career paths, and provides transparency on the skills we need as individuals to be successful and progress in our careers, now and in the future.\n As an Associate, you'll work as part of a team of problem solvers, helping to solve complex business issues from strategy to execution. PwC Professional skills and responsibilities for this management level include but are not limited to:\n Invite and give in the moment feedback in a constructive manner.\n Share and collaborate effectively with others.\n Identify and make suggestions for improvements when problems and/or opportunities arise.\n Handle, manipulate and analyse data and information responsibly.\n Follow risk management and compliance procedures.\n Keep up-to-date with developments in area of specialism.\n Communicate confidently in a clear, concise and articulate manner - verbally and in the materials I produce.\n Build and maintain an internal and external network.\n Seek opportunities to learn about how PwC works as a global network of firms.\n Uphold the firm's code of ethics and business conduct.\n About you  \n A blend of talents and skills is required of successful As",
+   "origin": "PwC (experienced)",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "high",
+   "ghost_reasons": [
+    "Posted 739 days ago",
+    "Title says talent pool / future openings: likely collecting CVs"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 0
+  },
+  {
+   "id": "workday:pwc:512981WD-1",
+   "title": "FY25 - Talent Pool - Consulting - Associate",
+   "company": "PwC (experienced)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Jakarta/FY25---Talent-Pool---Consulting---Associate_512981WD-1",
+   "source": "workday",
+   "posted_at": "2026-11-11T11:54:34+00:00",
+   "text": "",
+   "origin": "PwC (experienced)",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "high",
+   "ghost_reasons": [
+    "Title says talent pool / future openings: likely collecting CVs"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
    "score": 0
   },
   {
@@ -1877,7 +2101,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 51 days ago"
+    "Posted 52 days ago"
    ],
    "category": "other",
    "timing": "long",
@@ -1906,6 +2130,15 @@
    "title": "Graphic Designer Intern",
    "closed_at": "2026-12-10T10:27:34+00:00",
    "url": "https://apply.workable.com/j/A5210FB53F"
+  },
+  {
+   "ids": [
+    "arbeitnow:security-engineer-junior-grc-anywhere-in-france-89646"
+   ],
+   "company": "Alan",
+   "title": "Security Engineer Junior - GRC",
+   "closed_at": "2026-12-12T11:52:58+00:00",
+   "url": "https://www.arbeitnow.fr/jobs/companies/alan/security-engineer-junior-grc-anywhere-in-france-89646"
   },
   {
    "ids": [
@@ -2071,6 +2304,24 @@
   },
   {
    "ids": [
+    "workday:motorolasolutions:R71232"
+   ],
+   "company": "Motorola Solutions",
+   "title": "Pre-Sales Engineer Intern",
+   "closed_at": "2026-12-12T11:52:58+00:00",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Jakarta-Indonesia/Pre-Sales-Engineer-Intern_R71232"
+  },
+  {
+   "ids": [
+    "workday:pg:R000162236"
+   ],
+   "company": "P&G",
+   "title": "P&G Indonesia Management Internship - BRAND",
+   "closed_at": "2026-12-03T21:34:59+00:00",
+   "url": "https://pg.wd5.myworkdayjobs.com/1000/job/JAKARTA-GENERAL-OFFICE/P-G-Indonesia-Management-Internship---BRAND_R000162236"
+  },
+  {
+   "ids": [
     "successfactors:careers.reckitt.com:1460461033"
    ],
    "company": "Reckitt",
@@ -2114,6 +2365,15 @@
    "title": "Marketing Associate, Events & Sponsorships",
    "closed_at": "2026-12-01T10:57:34+00:00",
    "url": "https://jobs.smartrecruiters.com/SEEK/744000163608929-marketing-associate-events-sponsorships"
+  },
+  {
+   "ids": [
+    "remoteok:1138709"
+   ],
+   "company": "Spiralyze",
+   "title": "Junior Talent Recruiter",
+   "closed_at": "2026-12-12T11:52:58+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-junior-talent-recruiter-spiralyze-1138709"
   },
   {
    "ids": [

@@ -1,6 +1,5 @@
-# 2 new opportunities (Jakarta + Melbourne + remote)
+# 1 new opportunity (Jakarta + Melbourne + remote)
 
-- [Technical Support Engineer Contract — CertifyOS](https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829) · 🔐 Cyber · Asks for 12 months; he's free about 3
-- [Intern – Control Systems Engineer — Bosch](https://jobs.smartrecruiters.com/BoschGroup/744000166550129-intern-control-systems-engineer) · 💻 Tech
+- [PRIMA Internship Program — P&G](https://pg.wd5.myworkdayjobs.com/1000/job/JAKARTA-PLANT/PRIMA-Internship-Program_R000160622) · 💻 Tech · Mentions final-year students or graduates; check eligibility
 
 Tracker: https://nicksonedbert.github.io/Job-Search-Tool/
