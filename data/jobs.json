@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-13T09:41:20+00:00",
+ "generated_at": "2026-12-14T09:59:54+00:00",
  "counts": {
-  "postings_scanned": 6861,
-  "internships": 49,
+  "postings_scanned": 6863,
+  "internships": 56,
   "cyber": 4,
-  "tech": 5,
-  "jakarta": 39,
-  "melbourne": 6,
+  "tech": 7,
+  "jakarta": 45,
+  "melbourne": 7,
   "remote": 4,
   "by_type": {
-   "internship": 15,
+   "internship": 22,
    "entry": 34,
    "student": 0,
    "volunteer": 0
   },
-  "new": 2
+  "new": 6
  },
  "sources": [
   {
@@ -37,16 +37,16 @@
    "company": "Abbott",
    "ats": "workday",
    "slug": "abbott|wd5|abbottcareers",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://abbott.wd5.myworkdayjobs.com/wday/cxs/abbott/abbottcareers/jobs) (https://abbott.wd5.myworkdayjobs.com/wday/cxs/abbott/abbottcareers/jobs)"
+   "error": null
   },
   {
    "company": "Agoda",
    "ats": "greenhouse",
    "slug": "agoda",
    "ok": true,
-   "postings": 312,
+   "postings": 302,
    "error": null
   },
   {
@@ -62,7 +62,7 @@
    "ats": "ashby",
    "slug": "airwallex",
    "ok": true,
-   "postings": 526,
+   "postings": 529,
    "error": null
   },
   {
@@ -86,7 +86,7 @@
    "ats": "amazon",
    "slug": "amazon",
    "ok": true,
-   "postings": 97,
+   "postings": 99,
    "error": null
   },
   {
@@ -94,7 +94,7 @@
    "ats": "remoteboard",
    "slug": "arbeitnow",
    "ok": true,
-   "postings": 132,
+   "postings": 130,
    "error": null
   },
   {
@@ -118,7 +118,7 @@
    "ats": "greenhouse",
    "slug": "binance",
    "ok": true,
-   "postings": 229,
+   "postings": 236,
    "error": null
   },
   {
@@ -142,7 +142,7 @@
    "ats": "greenhouse",
    "slug": "block",
    "ok": true,
-   "postings": 187,
+   "postings": 186,
    "error": null
   },
   {
@@ -150,7 +150,7 @@
    "ats": "teamtailor",
    "slug": "bobobox",
    "ok": true,
-   "postings": 46,
+   "postings": 47,
    "error": null
   },
   {
@@ -166,7 +166,7 @@
    "ats": "smartrecruiters",
    "slug": "canva",
    "ok": true,
-   "postings": 40,
+   "postings": 41,
    "error": null
   },
   {
@@ -174,7 +174,7 @@
    "ats": "smartrecruiters",
    "slug": "carsales",
    "ok": true,
-   "postings": 9,
+   "postings": 8,
    "error": null
   },
   {
@@ -198,7 +198,7 @@
    "ats": "successfactors",
    "slug": "jobs.sea.deloitte.com",
    "ok": true,
-   "postings": 4,
+   "postings": 5,
    "error": null
   },
   {
@@ -214,7 +214,7 @@
    "ats": "teamtailor",
    "slug": "fuse",
    "ok": true,
-   "postings": 30,
+   "postings": 31,
    "error": null
   },
   {
@@ -230,7 +230,7 @@
    "ats": "smartrecruiters",
    "slug": "grab",
    "ok": true,
-   "postings": 422,
+   "postings": 420,
    "error": null
   },
   {
@@ -245,9 +245,9 @@
    "company": "GSK",
    "ats": "workday",
    "slug": "gsk|wd5|GSKCareers",
-   "ok": true,
-   "postings": 2,
-   "error": null
+   "ok": false,
+   "postings": 0,
+   "error": "failed after 3 tries: HTTP 429 (https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs) (https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs)"
   },
   {
    "company": "HM Sampoerna",
@@ -310,7 +310,7 @@
    "ats": "lever",
    "slug": "lalamove",
    "ok": true,
-   "postings": 140,
+   "postings": 133,
    "error": null
   },
   {
@@ -333,9 +333,9 @@
    "company": "Mastercard",
    "ats": "workday",
    "slug": "mastercard|wd1|CorporateCareers",
-   "ok": false,
-   "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs) (https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs)"
+   "ok": true,
+   "postings": 1,
+   "error": null
   },
   {
    "company": "MongoDB",
@@ -374,16 +374,16 @@
    "ats": "greenhouse",
    "slug": "okx",
    "ok": true,
-   "postings": 402,
+   "postings": 407,
    "error": null
   },
   {
    "company": "P&G",
    "ats": "workday",
    "slug": "pg|wd5|1000",
-   "ok": false,
-   "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://pg.wd5.myworkdayjobs.com/wday/cxs/pg/1000/jobs) (https://pg.wd5.myworkdayjobs.com/wday/cxs/pg/1000/jobs)"
+   "ok": true,
+   "postings": 4,
+   "error": null
   },
   {
    "company": "Pahamify",
@@ -413,9 +413,9 @@
    "company": "Pfizer",
    "ats": "workday",
    "slug": "pfizer|wd1|PfizerCareers",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs) (https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs)"
   },
   {
    "company": "PwC (campus)",
@@ -454,7 +454,7 @@
    "ats": "remoteboard",
    "slug": "remoteok",
    "ok": true,
-   "postings": 6,
+   "postings": 7,
    "error": null
   },
   {
@@ -494,7 +494,7 @@
    "ats": "smartrecruiters",
    "slug": "seek",
    "ok": true,
-   "postings": 42,
+   "postings": 43,
    "error": null
   },
   {
@@ -518,7 +518,7 @@
    "ats": "greenhouse",
    "slug": "stripe",
    "ok": true,
-   "postings": 732,
+   "postings": 731,
    "error": null
   },
   {
@@ -614,6 +614,31 @@
     "Asks for 4+ years of experience"
    ],
    "score": 69
+  },
+  {
+   "id": "workday:mastercard:R-296510",
+   "title": "Associate Managing Consultant – Deploy",
+   "company": "Mastercard",
+   "location": "Jakarta, Indonesia (6th Floor)",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Jakarta-Indonesia-6th-Floor/Associate-Managing-Consultant---Deploy_R-296510",
+   "source": "workday",
+   "posted_at": "2026-12-10T00:00:00+00:00",
+   "text": "About Mastercard \n Mastercard is a trusted partner for the world’s economies. Across payments, we build, power and secure solutions that move value—from money and data to insights and digital assets, at scale.\n Through our global network, technology and standards, and together with our partners, we connect and empower people, businesses and governments across 200+ countries and territories to participate with confidence, unlock opportunity, and realize their potential. Because realizing potential is priceless.\n Title and Summary \nAssociate Managing Consultant – Deploy \nOverview\nMake an Impact as an Associate Managing Consultant, Deploy is an execution-oriented client facing competency that applies proven, accredited change skills and domain experience to partner with clients and help them drive measurable value by:\n• Delivering new products and strategies to market smoothly and efficiently\n• Successfully implementing complex technology assets and delivering the most challenging transformation programs to create the new business as usual\n• Strengthening client’s internal skills, knowledge and experience in critical areas\n• Transforming client processes and optimizing their management practices\nAll About the Role\nDeploy is a new suite of consulting solutions designed to respond to fast evolving customer needs for execution support, with a dual mission: deployment and value realization over the entire lifetime of major assets. Value realization is a complex task, we can de-risk the entire client/asset journey, from implementation to adoption, usage, and product evolution. This is done through a set of new capabilities focused on expert execution support, that we are bringing in to complement the traditional Advisors areas of strength.\nAs an Associate Managing Consultant, you will manage multiple projects within a portfolio providing efficient and effective coordination of a complex range of activities by clearly defining project team and stakeholder roles and responsibilities that are aligned with the delivery of the expected benefits. You will also ensure effective identification of risks and pro-active solutioning to mitigate risks and impact on timelines.\nAll About You\n• Experience delivering large, complex projects and programs of varying scale in cross-functional, multicultural environments\n• Formally trained in a range of project management and change management methodologies and techniques; accreditation in one or more recognized PM/PMO/Change/Service management methodologies is an advantage\n• Proven ability to plan and manage multi-workstream programs from inception through delivery, providing support, direction, and/or technical expertise to project teams across multiple disciplines and geographies\n• Strong banking domain knowledge or prior experience working within the banking or financial services industry is required, with a solid understanding of banking operations, products, and regulatory considerations\n• Demonstrated ability to build a strong presence within the client organization, extending beyond the immediate boundaries of the program\n• Ability to bring relevant and insightful industry perspectives, ideas, and best practices to key stakeholders within the client organization\n• Strong interpersonal, communication, and presentation skills; able to clearly define scope, timelines, and budgets both verbally and in writing, and to accurately report on issues, risks, progress, and milestones, summarizing insights with sound analysis, options, and credible solutions\n• Ability to handle multiple priorities, work independently, think laterally, and manage competing demands under pressure and resource constraints; capable of performing and articulating cost, benefit, and risk analysis\n• Proven capability to lead, motivate, and develop a team of professionals\nAll About Your Education & Skills\n• Bachelor’s degree or equivalent qualification. Advanced degree or MBA preferred\n• Professional accreditation such as Project Man",
+   "origin": "Mastercard",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-12-14T09:59:54+00:00",
+   "is_new": true,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "tech",
+   "timing": "good",
+   "flags": [],
+   "score": 67
   },
   {
    "id": "smartrecruiters:seek:744000164224389",
@@ -764,7 +789,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 44 days ago"
+    "Posted 45 days ago"
    ],
    "category": "tech",
    "timing": "good",
@@ -789,7 +814,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 54 days ago"
+    "Posted 55 days ago"
    ],
    "category": "tech",
    "timing": "good",
@@ -797,6 +822,33 @@
     "Mentions final-year students or graduates; check eligibility"
    ],
    "score": 44
+  },
+  {
+   "id": "amazon:10627577",
+   "title": "Datacenter IT Technician Trainee (12 months), Data Centre Operations, Melbourne",
+   "company": "Amazon Corporate Services Pty Ltd",
+   "location": "Melbourne, Victoria, AUS; AU, VIC, Melbourne",
+   "url": "https://www.amazon.jobs/en/jobs/10627577/datacenter-it-technician-trainee-12-months-data-centre-operations-melbourne",
+   "source": "amazon",
+   "posted_at": "2026-12-14T00:00:00+00:00",
+   "text": "Are you excited about Server and Networking Technology and want to work in the Largest Data Centers in the World? If so, we want to meet you and help grow your technical skills! At Amazon, career progression is part of our environment. We want you to progress, so come and work for the world’s most Customer-centric Company.\nYou will work with the world’s largest computing infrastructure. Your work involves some periods' independence from your team. You will learn the daily operations of a large data center. You will be working and troubleshooting hands on with servers and network equipment. \nYou will interact with other teams like logistics, networking, security, and etc in order to get the job done. There is never a dull moment as each day presents itself with different challenges. Work with multiple teams (DC operations, DC Engineering, Logistics, Security and Projects etc.)\nData Center Operations designs, installs and maintains the world’s largest Computing Infrastructure. Our scope of work includes systems, repairing, dealing with issues, handling and tracking parts and assisting in Data Center maintenance. Amazon Data Centers are large-scale high-density centers where you will help change the face of Technology in the region.\nWe are looking for candidates to commit to a 12-month contract and we are committed to provide coaching and periodic assessments to help develop your skills. \nIf successful after the 12 month period you might be interviewed to join the Amazon family full-time. For more info you can visit http://infrastructure.aws .\nSome of the key responsibilities you will undertake are:\n- Perform diagnostics and troubleshoot all hardware and related problems\n- Perform basic level OS troubleshooting\n- Perform basic level configuration troubleshooting\n- Perform replacement of our parts of and devices\n- Perform storage media (HDD, SSD etc.) sanitization and destruction tasks\n- Maintain a high level of system reliability by prioritizing resolution of trouble tickets efficiently\n- Follow DC operations, Logistics, Security and Safety related processes and guidelines \n- Practice and enforce Amazons Security and Safety best practices\n- 24/7 shift coverage is required and includes 12 hour rotating shifts. This may change based on the future needs of the business.\nAbout the team\nDiverse Experiences\nAWS values diverse experiences. Even if you do not meet all of the qualifications and skills listed in the job description, we encourage candidates to apply. If your career is just starting, hasn’t followed a traditional path, or includes alternative experiences, don’t let it stop you from applying.\nWhy AWS?\nAmazon Web Services (AWS) is the world’s most comprehensive and broadly adopted cloud platform. We pioneered cloud computing and never stopped innovating — that’s why customers from the most successful startups to Global 500 companies trust our robust suite of products and services to power their businesses.\nInclusive Team Culture\nHere at AWS, it’s in our nature to learn and be curious. Our employee-led affinity groups foster a culture of inclusion that empower us to be proud of our differences. Ongoing events and learning experiences, including our Conversations on Race and Ethnicity (CORE) and AmazeCon (gender diversity) conferences, inspire us to never stop embracing our uniqueness.\nMentorship & Career Growth\nWe’re continuously raising our performance bar as we strive to become Earth’s Best Employer. That’s why you’ll find endless knowledge-sharing, mentorship and other career-advancing resources here to help you develop into a better-rounded professional.\nWork/Life Balance\nWe value work-life harmony. Achieving success at work should never come at the expense of sacrifices at home, which is why we strive for flexibility as part of our working culture. When we feel supported in the workplace and at home, there’s nothing we can’t achieve in the cloud. - Basic knowledge of IT hardware (desktops, laptops, servers) and troubleshoo",
+   "origin": "Amazon / AWS",
+   "where": "melbourne",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-12-14T09:59:54+00:00",
+   "is_new": true,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "tech",
+   "timing": "long",
+   "flags": [
+    "Asks for 12 months; he's free about 3"
+   ],
+   "score": 40
   },
   {
    "id": "remoteok:1138817",
@@ -827,19 +879,19 @@
    "score": 33
   },
   {
-   "id": "workday:gsk:452660",
-   "title": "Site Intern - Logistics",
-   "company": "GSK",
-   "location": "Indonesia - DKI Jakarta - Jakarta Timur",
-   "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Indonesia---DKI-Jakarta---Jakarta-Timur/Site-Intern---Logistics_452660",
-   "source": "workday",
-   "posted_at": "2026-12-11T09:41:53+00:00",
-   "text": "",
-   "origin": "GSK",
+   "id": "successfactors:jobs.sea.deloitte.com:1371627266",
+   "title": "SR&T Intern, M&A Transaction Diligence, Execution & Rpt - ID",
+   "company": "Deloitte (SEA)",
+   "location": "Jakarta, ID",
+   "url": "https://jobs.sea.deloitte.com/job/Jakarta-SR&T-Intern%2C-M&A-Transaction-Diligence%2C-Execution-&-Rpt-ID/1371627266/",
+   "source": "successfactors",
+   "posted_at": null,
+   "text": "Title: SR&T Intern, M&A Transaction Diligence, Execution & Rpt\n Are you ready to unleash your potential? \n At Deloitte, our purpose is to make an impact that matters for our clients, our people, and the communities we serve.\n We believe we have a responsibility to be a force for good, and WorldImpact is our portfolio of initiatives focused on making a tangible impact on society’s biggest challenges and creating a better future. We strive to advise clients on how to deliver purpose-led growth and embed more equitable, inclusive as well as sustainable business practices.\n Hence, we seek talented individuals driven to excel and innovate, working together to achieve our shared goals.\n We are committed to creating positive work experiences that foster a culture of respect and inclusion, where diverse perspectives are celebrated, and everyone is recognised for their contributions.\n Ready to unleash your potential with us? Join the winning team now!\n Work you will do \n Deloitte is growing its Strategy, Risk, and Transaction (SR&T) – Mergers & Acquisitions (M&A) practice in Southeast Asia. We work with senior executives of our clients on shareholder value, inorganic growth, and portfolio rationalization by offering financial, M&A, and debt & equity advice. Use deep analytics and AI to align deal strategy with corporate goals, maximize benefits, and support integrations, separations, and transformation.\n The Transaction Diligence, Execution & Reporting team offers buy-side and sell-side diligence to help corporate, private equity, and government clients assess targets, identify risks, and inform price negotiations to maximize value during integrations or separations. For acquisitions, it identifies cost and growth synergy opportunities to support post-deal synergy goals. For divestitures, it helps sellers understand risks, preserve transaction value, and explore value-creation and non-complementary synergies with the remaining organization.\n You will work alongside our clients to bring a rigorous, evidence based analytical capability to help them solve pressing and complex issues. This includes revealing insight and delivering value through pragmatic and actionable recommendations. You will have the opportunity to work collaboratively with our clients to understand the forces that are driving change, identifying opportunities and develop solutions across the whole organization.\n The nature of the work we do includes:\n Actively participate and work with the team in client engagements.\n Review financial documents and analyze financial data.\n Prepare presentations and reports.\n Contribute to the development of client proposals and business development activities.\n Perform administrative tasks as needed to support project teams.\n Your role as a team member: \n At Deloitte, we believe in the importance of empowering our people to be leaders at all levels. We expect our people to embrace and live our purpose and shared values, challenging themselves everyday to identify issues that are most important to our clients, our people and the communities, and to make an impact that matters. In addition to living our purpose, Interns across our Firm are expected to:\n Understand objectives for stakeholders, clients and Deloitte whilst aligning own performance to objectives and sets personal priorities.\n Develop themselves by actively seeking opportunities for growth, shares knowledge and experiences with others, and acts as a strong brand ambassador.\n Seek opportunities to challenge themselves, collaborate with others to deliver and takes accountability for results.\n Build relationships and communicates effectively in order to positively influence peers and stakeholders.\n Work effectively in diverse teams within a highly inclusive team culture where everyone is supported, respected and recognized for their contribution.\n Requirements \n Current students who will have graduated or completed an accredited university degree.\n Graduates who have completed a",
+   "origin": "Deloitte (SEA)",
    "where": "jakarta",
    "work_mode": "onsite",
    "role_type": "internship",
-   "first_seen": "2026-12-13T09:41:20+00:00",
+   "first_seen": "2026-12-14T09:59:54+00:00",
    "is_new": true,
    "reposts": 0,
    "ghost_risk": "low",
@@ -848,32 +900,9 @@
    ],
    "category": "other",
    "timing": "unknown",
-   "flags": [],
-   "score": 29
-  },
-  {
-   "id": "workday:gsk:452661",
-   "title": "Site Intern - Production",
-   "company": "GSK",
-   "location": "Indonesia - DKI Jakarta - Jakarta Timur",
-   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Indonesia---DKI-Jakarta---Jakarta-Timur/Site-Intern---Production_452661",
-   "source": "workday",
-   "posted_at": "2026-12-11T00:00:00+00:00",
-   "text": "GSK remains committed to achieving bold commercial ambitions for the future. By 2031, we aim to deliver £40 billion in annual sales, leveraging our existing strong performance momentum to significantly increase our positive impact on the health of billions of patients globally. Our Ahead Together strategy is centred on early intervention to prevent and alter the course of disease, thereby protecting people and supporting healthcare systems.\nOur diverse portfolio consists of vaccines, specialty medicines, and general medicines.\nThrough continuous innovation and a dedicated focus on scientific and technical excellence, we strive to develop and launch new, groundbreaking treatments that address critical health challenges.By 2031, we aim to deliver more than £33 billion in annual sales – a step-change in performance and growth which will significantly increase the positive impact we can have on the health of billions of patients around the world. And we’re confident in our future. Our pipeline of 21 vaccines and 43 medicines includes many with potential to be first or best-in-class opportunities for patients.\n We are currently looking for Site Intern. \n As Site Intern you will be responsible for reviewing and analyzing accuracy and compliance in QA on site.  You will also provide updates on all administration tasks in your assigned department.\n Why you? \n We look for people who appreciate the importance of safety and quality and strive to continuously improve our performance and practices.  We work in an open and transparent environment so you’ll be someone who treats others with respect and integrity – as you will be treated yourself. \n Ideally, we are looking for someone with :\n Student in reputable University\n Major in Pharmaceuticals or natural Science\n Proficient in Microsoft Office (Excel, Word, PowerPoint)\n Knowledge of SAP\n Skills \nBusiness Application Support, Customer Service, Data Management, Digital Fluency, Office Management  \n Why GSK? \n Uniting science, technology and talent to get ahead of disease together. \n GSK is a global biopharma company with a purpose to unite science, technology and talent to get ahead of disease together. We aim to positively impact the health of 2.5 billion people by the end of the decade, as a successful, growing company where people can thrive. We get ahead of disease by preventing and treating it with innovation in specialty medicines and vaccines. We focus on four therapeutic areas: respiratory, immunology and inflammation; oncology; HIV; and infectious diseases – to impact health at scale.\n People and patients around the world count on the medicines and vaccines we make, so we’re committed to creating an environment where our people can thrive and focus on what matters most. Our culture of being ambitious for patients, accountable for impact and doing the right thing is the foundation for how, together, we deliver for patients, shareholders and our people.\n We are committed to creating an inclusive workplace and providing equal opportunities for all applicants. We embrace an agile working culture across our roles, so if flexibility is important to you please discuss opportunities with our hiring team. If you need any adjustments to the recruitment process to help you demonstrate your strengths and capabilities, contact APACRecruitment.Adjustments@gsk.com . Please note this email is for adjustment requests only; for other enquiries please use our standard contact channels.\n Important notice to Employment businesses/ Agencies \n GSK does not accept referrals from employment businesses and/or employment agencies in respect of the vacancies posted on this site. All employment businesses/agencies are required to contact GSK's commercial and general procurement/human resources department to obtain prior written authorization before referring any candidates to GSK. The obtaining of prior written authorization is a condition precedent to any agreement (verbal or written) between the employment",
-   "origin": "GSK",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-12-13T09:41:20+00:00",
-   "is_new": true,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
+   "flags": [
+    "Mentions final-year students or graduates; check eligibility"
    ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [],
    "score": 29
   },
   {
@@ -911,7 +940,7 @@
    "url": "https://remoteOK.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770",
    "source": "remoteok",
    "posted_at": "2026-12-08T15:23:45+00:00",
-   "text": "Apply URL* \n https://hillside-assets.com/work/remoteok \nHILLSIDE ASSETS LIMITED is an international company working with digital assets, market research, and data-driven trading solutions. We are building a team of specialists who want to understand how markets operate in practice and develop professional skills in a real market environment.\n We are opening an Entry-Level Market Specialist position for candidates who are starting their career in the market space and are interested in analytics, market behavior, and structured decision-making. No prior professional experience is required â training and guidance are provided.\n Your Responsibilities\n Assist in day-to-day market operations with mentor supervision.\n Observe and support trading processes on digital asset markets.\n Monitor price movements, liquidity, and market signals.\n Collect and organize internal data related to market activity.\n Review market news, indicators, and price charts.\n Work with analytical platforms and internal tools.\n Participate in team discussions and gradually develop market intuition.\n What We Offer\n Opportunity to join an early-stage international company.\n Fully remote work â no location restrictions.\n Flexible workload.\n Structured onboarding and practical learning from scratch.\n Access to real market data and professional tools.\n Step-by-step development with increasing responsibility over time.\n Continuous support from experienced market specialists.\n Ideal Candidate\n Has a strong interest in markets, digital assets, and financial analytics.\n Is eager to learn and develop practical skills in a real market environment.\n Comfortable working with numbers, data, and basic analytical tools.\n Able to follow structured processes and mentor guidance.\n Shows attention to detail and responsibility when working with information.\n Can manage time independently in a remote work format.\n Prior experience in trading is a plus, but not required.\nPlease mention the word **WILLING** and tag RMTI4Ljg1LjQ2LjIyNA== when applying to show you read the job post completely (#RMTI4Ljg1LjQ2LjIyNA==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+   "text": "Apply URL* \n https://hillside-assets.com/work/remoteok \nHILLSIDE ASSETS LIMITED is an international company working with digital assets, market research, and data-driven trading solutions. We are building a team of specialists who want to understand how markets operate in practice and develop professional skills in a real market environment.\n We are opening an Entry-Level Market Specialist position for candidates who are starting their career in the market space and are interested in analytics, market behavior, and structured decision-making. No prior professional experience is required â training and guidance are provided.\n Your Responsibilities\n Assist in day-to-day market operations with mentor supervision.\n Observe and support trading processes on digital asset markets.\n Monitor price movements, liquidity, and market signals.\n Collect and organize internal data related to market activity.\n Review market news, indicators, and price charts.\n Work with analytical platforms and internal tools.\n Participate in team discussions and gradually develop market intuition.\n What We Offer\n Opportunity to join an early-stage international company.\n Fully remote work â no location restrictions.\n Flexible workload.\n Structured onboarding and practical learning from scratch.\n Access to real market data and professional tools.\n Step-by-step development with increasing responsibility over time.\n Continuous support from experienced market specialists.\n Ideal Candidate\n Has a strong interest in markets, digital assets, and financial analytics.\n Is eager to learn and develop practical skills in a real market environment.\n Comfortable working with numbers, data, and basic analytical tools.\n Able to follow structured processes and mentor guidance.\n Shows attention to detail and responsibility when working with information.\n Can manage time independently in a remote work format.\n Prior experience in trading is a plus, but not required.\nPlease mention the word **WILLING** and tag RMjAuMjIxLjc5Ljcx when applying to show you read the job post completely (#RMjAuMjIxLjc5Ljcx). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
    "origin": "RemoteOK",
    "where": "remote",
    "work_mode": "remote",
@@ -979,6 +1008,33 @@
    "category": "other",
    "timing": "unknown",
    "flags": [],
+   "score": 24
+  },
+  {
+   "id": "teamtailor:bobobox:6f0e787f-e0c1-4139-ad80-592adad525a4",
+   "title": "Payroll Intern",
+   "company": "Bobobox",
+   "location": "Kecamatan Cicendo, Indonesia, Hybrid",
+   "url": "https://bobobox.teamtailor.com/jobs/8870316-payroll-intern",
+   "source": "teamtailor",
+   "posted_at": "2026-12-11T13:54:13+07:00",
+   "text": "As the Payroll Intern, you will support the Reward & Compliance team in maintaining accurate, complete, and well-documented payroll administration while developing practical knowledge of payroll processes, employee data management, and HR operations.\n This position will focus on administrative preparation and data accuracy, while payroll calculation, final validation, approval, and payment authorization remain under the responsibility of authorized R&C and Finance personnel.\n What you will do: \n Collect, update, and maintain employee payroll data, ensuring data completeness and consistency with the employee masterfile\n Prepare attendance, overtime, leave, and other payroll-related supporting data\n Organize and maintain payroll documents, records, and structured folders\n Assist in preparing payroll input files based on approved supporting documents\n Perform basic data checks to identify missing information, duplicate entries, or inconsistencies\n Maintain payroll trackers, monitor outstanding inputs, and follow up on incomplete documentation\n Prepare simple payroll administration status reports and escalate discrepancies to the assigned PIC\n You will fit in this job if you: \n Are a final-year student or fresh graduate from any major\n Are detail-oriented and comfortable working with numbers and data\n Have good administrative, organizational, and documentation skills\n Have a basic understanding of Microsoft Excel or Google Sheets\n Are able to maintain the confidentiality of employee information\n Have good communication skills and a strong willingness to learn\n Are comfortable working with deadlines and handling repetitive tasks\n Are willing to be placed at Bobobox HQ, Bandung",
+   "origin": "Bobobox",
+   "where": "indonesia",
+   "work_mode": "hybrid",
+   "role_type": "internship",
+   "first_seen": "2026-12-14T09:59:54+00:00",
+   "is_new": true,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [
+    "Mentions final-year students or graduates; check eligibility"
+   ],
    "score": 24
   },
   {
@@ -1076,6 +1132,133 @@
    "work_mode": "onsite",
    "role_type": "entry",
    "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 19
+  },
+  {
+   "id": "teamtailor:fuse:3283f2b7-414d-4bd6-8a65-534eb649546d",
+   "title": "Health Insurance Claims Intern",
+   "company": "Fuse",
+   "location": "Jakarta Selatan, Indonesia",
+   "url": "https://careers.fuse.co.id/jobs/8878654-health-insurance-claims-intern",
+   "source": "teamtailor",
+   "posted_at": "2026-12-14T12:56:44+07:00",
+   "text": "About the Role\n We are looking for a detail-oriented and proactive Health Insurance Claims Intern to join our Corporate & Retail team at FUSE.\n In this role, you will support daily claims administration, manage claim documentation, and coordinate with healthcare providers, insurance partners, and internal teams to ensure timely and accurate claims processing.\n This is a great opportunity to gain hands-on experience in health insurance operations and develop a deeper understanding of the insurance claims process.\n What You’ll Do\n Support the Claims Team in daily administrative and operational activities.\n Assist in collecting, reviewing, and organizing claim documents to ensure completeness and accuracy.\n Coordinate with hospitals, clinics, insurance partners, clients, and internal teams regarding claim-related matters.\n Monitor claim progress and follow up on pending claims and outstanding documents.\n Maintain and update claim records, databases, and tracking reports accurately and regularly.\n Assist in preparing claim reports, correspondence, and other supporting documentation.\n Support the team in responding to client inquiries and providing timely claim status updates.\n Ensure proper documentation and confidentiality of client and medical information.\n What We’re Looking For\n Minimum Diploma (D3) in any major, preferably in Insurance, Nursing, Public Health, Health Administration, or other medical-related fields.\n 1–3 years of relevant experience in insurance claims, healthcare, or administration.\n Previous internship experience in insurance companies, insurance brokers, Third-Party Administrators (TPAs), hospitals, or other healthcare institutions is a plus.\n Basic understanding of health insurance, claims processes, or medical terminology is highly preferred.\n Proficient in Microsoft Office, particularly Excel, Word, and PowerPoint.\n Strong communication and interpersonal skills.\n Detail-oriented, organized, and able to manage multiple tasks effectively.\n Able to work independently and collaboratively within a team.\n Willing to learn and committed to a three-month assignment in Jakarta.",
+   "origin": "Fuse",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-12-14T09:59:54+00:00",
+   "is_new": true,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [
+    "Asks for 3+ years of experience"
+   ],
+   "score": 19
+  },
+  {
+   "id": "workday:pg:R000162235",
+   "title": "P&G Indonesia Management Internship - SALES",
+   "company": "P&G",
+   "location": "JAKARTA GENERAL OFFICE",
+   "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-GENERAL-OFFICE/P-G-Indonesia-Management-Internship---SALES_R000162235",
+   "source": "workday",
+   "posted_at": "2026-11-13T10:00:02+00:00",
+   "text": "",
+   "origin": "P&G",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-11-23T14:04:15+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 19
+  },
+  {
+   "id": "workday:pg:R000162231",
+   "title": "P&G Indonesia Management Internship - PRODUCT SUPPLY",
+   "company": "P&G",
+   "location": "JAKARTA PLANT",
+   "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-PLANT/P-G-Indonesia-Management-Internship---PRODUCT-SUPPLY_R000162231",
+   "source": "workday",
+   "posted_at": "2026-11-13T10:00:11+00:00",
+   "text": "",
+   "origin": "P&G",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-11-23T14:04:15+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 19
+  },
+  {
+   "id": "workday:pg:R000160622",
+   "title": "PRIMA Internship Program",
+   "company": "P&G",
+   "location": "JAKARTA PLANT",
+   "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-PLANT/PRIMA-Internship-Program_R000160622",
+   "source": "workday",
+   "posted_at": "2026-11-19T10:00:20+00:00",
+   "text": "",
+   "origin": "P&G",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-11-23T14:04:15+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 19
+  },
+  {
+   "id": "workday:pg:R000162972",
+   "title": "PEAKathon 2026 – Business Case Competition & Management Internship Pathway",
+   "company": "P&G",
+   "location": "JAKARTA GENERAL OFFICE",
+   "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-GENERAL-OFFICE/PEAKathon-2026---Business-Case-Competition---Management-Internship-Pathway_R000162972",
+   "source": "workday",
+   "posted_at": "2026-11-18T10:00:30+00:00",
+   "text": "",
+   "origin": "P&G",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-11-23T14:04:15+00:00",
    "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
@@ -1365,12 +1548,39 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 34 days ago"
+    "Posted 35 days ago"
    ],
    "category": "other",
    "timing": "good",
    "flags": [],
    "score": 14
+  },
+  {
+   "id": "amazon:10627551",
+   "title": "Logistics Associate Trainee, MEL Logistics (12-months)",
+   "company": "Amazon Corporate Services Pty Ltd",
+   "location": "Melbourne, Victoria, AUS; AU, VIC, Melbourne",
+   "url": "https://www.amazon.jobs/en/jobs/10627551/logistics-associate-trainee-mel-logistics-12-months",
+   "source": "amazon",
+   "posted_at": "2026-12-14T00:00:00+00:00",
+   "text": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we’re the people who keep the cloud running. We support all AWS data centers and all of the servers, storage, networking, power, and cooling equipment that ensure our customers have continual access to the innovation they rely on. We work on the most challenging problems, with thousands of variables impacting the supply chain — and we’re looking for talented people who want to help.\nYou’ll join a diverse team of software, hardware, and network engineers, supply chain specialists, security experts, operations managers, and other vital roles. You’ll collaborate with people across AWS to help us deliver the highest standards for safety and security while providing seemingly infinite capacity at the lowest possible cost for our customers. And you’ll experience an inclusive culture that welcomes bold ideas and empowers you to own them to completion.\nDo you want to be part of operating the world’s largest cloud computing infrastructure operation?\nLogistics specialists play a vital role in the success of Amazon Web Services by providing the right part, in the right place at the right time.\nYour contribution to this success would be maintaining the onsite parts room in AWS Data Centres, by managing the custody of computer hardware through their entire lifecycle. This involves receiving parts, safely storing parts, picking and delivering parts to hardware technicians, cycle counts, and shipping faulty hardware back to the vendor.\nThis is a trainee role. You'll complete our structured training program, so no previous data center experience is needed. This 12-month role will provide an introduction to working in Logistics at AWS. You will work closely with Data Centre Operations and Engineering teams to ensure reliable functioning and repair activities to support our customers, while adhering to our operational tenants of safety, security and availability.\nWe are committed to provide coaching and periodic assessments to help develop your skills. If successful after the12-month period you may have an opportunity to join the Amazon family full time.\nTravel\nThe role may require the successful candidate to travel to other sites in the Melbourne metro area to assist in conducting cycle counts, receiving stock into the inventory control system, replenishing stock and returning defective stock. Travel between sites will require your own transport.\nPhysical / Environmental Demands\n• Amazon operates with a principle of safety first. With this principle, we take significant care to ensure all employees operate in a safe manner and have appropriate tools to support them in undertaking their roles safely. The activities below are required with the safety principle applied.\n• Loading and unloading shipments.\n• Standing, sitting, and walking (including stairs) for prolonged periods of time.\n• Willing and able to frequently push, pull, squat, bend and kneel.\n• Reach and stretch to position equipment and fixtures while maintaining balance.\n• Push or pull heavy objects of up to 16 kg into position and participate in group lifts of 20 kg or more.\n• Coordinate body movements when using tools or equipment.\n• Work with and/or around moving mechanical parts.\n• Work in an office and warehouse environment where the noise level is low to moderate\nKey job responsibilities\n• Maintaining inventory to ensure that proper stock levels are managed to support build and repair activities.\n• Physically receiving and issuing out parts as needed for internal customers.\n• Loading unloading and transporting parts between different sites.\n• Keeping accurate stock records for all items within our care through physical cycle counts.\n• Maintaining the safety, organization, and cleanliness of all workspaces using Amazon 7S principles.\nA day in the life\nYour day will be spent carrying out Logistical support functions for our Data Centers. This will involv",
+   "origin": "Amazon / AWS",
+   "where": "melbourne",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-12-14T09:59:54+00:00",
+   "is_new": true,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "long",
+   "flags": [
+    "Asks for 12 months; he's free about 3"
+   ],
+   "score": 10
   },
   {
    "id": "smartrecruiters:grab:744000163377740",
@@ -1471,7 +1681,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 54 days ago"
+    "Posted 55 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1523,7 +1733,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 72 days ago"
+    "Posted 73 days ago"
    ],
    "category": "other",
    "timing": "good",
@@ -1550,7 +1760,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 47 days ago"
+    "Posted 48 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1577,7 +1787,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 38 days ago"
+    "Posted 39 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1604,7 +1814,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 52 days ago"
+    "Posted 53 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1631,7 +1841,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 218 days ago"
+    "Posted 219 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1658,7 +1868,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 37 days ago"
+    "Posted 38 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1685,7 +1895,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 2064 days ago"
+    "Posted 2065 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1712,7 +1922,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 45 days ago"
+    "Posted 46 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1767,7 +1977,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 61 days ago"
+    "Posted 62 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1794,39 +2004,12 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 426 days ago"
+    "Posted 427 days ago"
    ],
    "category": "other",
    "timing": "unknown",
    "flags": [
     "Mentions final-year students or graduates; check eligibility"
-   ],
-   "score": 0
-  },
-  {
-   "id": "smartrecruiters:carsales:744000163104419",
-   "title": "Media Solutions Specialist (Part Time 16-month Contract)",
-   "company": "carsales",
-   "location": "Melbourne, VIC, Australia, Hybrid",
-   "url": "https://jobs.smartrecruiters.com/carsales/744000163104419-media-solutions-specialist-part-time-16-month-contract-",
-   "source": "smartrecruiters",
-   "posted_at": "2026-11-22T23:18:58+00:00",
-   "text": "Job Description\nWhat you'll be doing: \n You'll join the Commercial Solutions team, focused on delivering value to our customers through full-funnel solutions, and get hands-on exposure to campaign implementation, product launches, project management and cross-functional stakeholder management.\n Reporting to the Sales Enablement Manager, the Commercial Solutions Specialist works with internal and external stakeholders to develop tailored campaigns and integrated media solutions across Commercial Content, OEM Services, GTM and Ad Specs. You'll manage implementation, set up effective processes and support campaign delivery, so every solution sold is brought to life and delivers the best value for our clients.\n Work with Sales, FUSE, Creative, Editorial and Content teams to manage end-to-end delivery of sponsored, bespoke and commercial content campaigns, from initial proposal through to implementation and final campaign reporting.\n Keep campaign processes smooth for both sales teams and clients, supporting implementation, delivery and reporting.\n Collaborate with Media Product, Sales Enablement and Media Sales teams to support the rollout of new and existing media products.\n Support Go-To-Market (GTM) activity for new product launches, including maintaining collateral, supporting sales enablement resources and keeping the Mindtickle asset library up to date.\n Work cross-functionally with Sales, Dev and Product to support OEM services beyond media, including OEM listing rules, VIN Block, CPO and other operational OEM programs.\n Provide product knowledge across the carsales suite and verticals to support sales enablement and sales teams.\n Collaborate with Product, Creative, DIT/DST, Editorial and Sales teams to identify opportunities to grow revenue, market share and profitability across the portfolio.\n Maintain and update ad specifications and the master MI sheet so they stay accurate, consistent and clear across the portfolio.\n Establish, improve and streamline internal processes to support efficient campaign delivery and reduce manual workload.\n Identify opportunities to improve workflows through stronger cross-functional processes and the use of AI tools.\nQualifications\nWhat we're looking for: \n Experience in a sales, media, product or integration team within media, advertising, marketing or publishing.\n A strong written and verbal communicator, comfortable working with and influencing teams across the business to deliver to a deadline.\n Exceptional organisational skills and the ability to prioritise multiple projects with varied timelines.\n Experience developing and delivering successful client solutions, campaigns and partnerships.\n An understanding of the commercial outcomes needed to win client business, and how to work within a team to get there.\n Outstanding general computer skills, with a strong ability to produce polished, well-presented documents and presentations.\n Sound knowledge of advertising and media, integrated marketing, content and data.\n An eye for detail and an acumen for numbers, with strong presentation and communication skills.\nAdditional Information\nA few other things we want you to know...  \n As an equal opportunity employer, carsales welcomes applications from individuals of all backgrounds, identities, abilities, and life experiences. We are committed to fostering a diverse and inclusive workplace where everyone feels valued and supported. \n If you have a disability or require adjustments to participate fully in the recruitment process, please let us know - we’re here to support you. \n We understand the importance of work-life balance and offer flexible working arrangements, including part-time options. If you’d like to explore this, just ask during the process. \n We’re also a proud Circle Back Initiative employer, which means we commit to responding to every applicant. \n Successful candidates joining the carsales team will need to complete a National Police Record check and must have full-time Austra",
-   "origin": "carsales",
-   "where": "melbourne",
-   "work_mode": "hybrid",
-   "role_type": "entry",
-   "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "long",
-   "flags": [
-    "Asks for 16 months; he's free about 3"
    ],
    "score": 0
   },
@@ -1848,7 +2031,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 53 days ago"
+    "Posted 54 days ago"
    ],
    "category": "other",
    "timing": "long",
@@ -1922,6 +2105,15 @@
    "title": "Sales and Business Development Intern",
    "closed_at": "2026-12-09T06:47:13+00:00",
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162475699-sales-and-business-development-intern"
+  },
+  {
+   "ids": [
+    "smartrecruiters:carsales:744000163104419"
+   ],
+   "company": "carsales",
+   "title": "Media Solutions Specialist (Part Time 16-month Contract)",
+   "closed_at": "2026-12-14T09:59:54+00:00",
+   "url": "https://jobs.smartrecruiters.com/carsales/744000163104419-media-solutions-specialist-part-time-16-month-contract-"
   },
   {
    "ids": [
@@ -2039,6 +2231,15 @@
    "title": "AI Intern",
    "closed_at": "2026-12-07T03:32:31+00:00",
    "url": "https://jobs.lever.co/kogan/2a0b552a-2fa8-494c-8d5a-2ca42f91051f"
+  },
+  {
+   "ids": [
+    "workday:pg:R000162236"
+   ],
+   "company": "P&G",
+   "title": "P&G Indonesia Management Internship - BRAND",
+   "closed_at": "2026-12-03T21:34:59+00:00",
+   "url": "https://pg.wd5.myworkdayjobs.com/1000/job/JAKARTA-GENERAL-OFFICE/P-G-Indonesia-Management-Internship---BRAND_R000162236"
   },
   {
    "ids": [
