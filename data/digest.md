@@ -1,6 +1,6 @@
 # 2 new opportunities (Jakarta + Melbourne + remote)
 
-- [Associate Managing Consultant – Deploy — Mastercard](https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Jakarta-Indonesia-6th-Floor/Associate-Managing-Consultant---Deploy_R-296510) · 💻 Tech
-- [Datacenter IT Technician Trainee (12 months), Data Centre Operations, Melbourne — Amazon Corporate Services Pty Ltd](https://www.amazon.jobs/en/jobs/10627577/datacenter-it-technician-trainee-12-months-data-centre-operations-melbourne) · 💻 Tech · Asks for 12 months; he's free about 3
+- [Associate Data Analyst — Grab](https://jobs.smartrecruiters.com/Grab/744000167077429-associate-data-analyst) · 💻 Tech
+- [Associate Data Analyst, Finance Product & Data Integration — Grab](https://jobs.smartrecruiters.com/Grab/744000167078009-associate-data-analyst-finance-product-data-integration) · 💻 Tech · Asks for 4+ years of experience
 
 Tracker: https://nicksonedbert.github.io/Job-Search-Tool/
