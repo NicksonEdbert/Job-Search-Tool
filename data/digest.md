@@ -1,6 +1,6 @@
 # 2 new opportunities (Jakarta + Melbourne + remote)
 
-- [Associate Data Analyst — Grab](https://jobs.smartrecruiters.com/Grab/744000167077429-associate-data-analyst) · 💻 Tech
-- [Associate Data Analyst, Finance Product & Data Integration — Grab](https://jobs.smartrecruiters.com/Grab/744000167078009-associate-data-analyst-finance-product-data-integration) · 💻 Tech · Asks for 4+ years of experience
+- [Data Center IT Support Engineer, Data Centre Operations — Amazon Web Services Australia Pty Ltd](https://www.amazon.jobs/en/jobs/10630482/data-center-it-support-engineer-data-centre-operations) · 💻 Tech
+- [Sales Data Analyst Intern — Bosch](https://jobs.smartrecruiters.com/BoschGroup/744000167364609-sales-data-analyst-intern) · 💻 Tech · Asks for 6 months; he's free about 3
 
 Tracker: https://nicksonedbert.github.io/Job-Search-Tool/

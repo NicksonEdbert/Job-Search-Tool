@@ -1,29 +1,29 @@
 {
- "generated_at": "2026-12-15T16:02:44+00:00",
+ "generated_at": "2026-12-16T09:51:51+00:00",
  "counts": {
-  "postings_scanned": 6879,
-  "internships": 44,
+  "postings_scanned": 6862,
+  "internships": 53,
   "cyber": 3,
-  "tech": 7,
-  "jakarta": 36,
-  "melbourne": 5,
-  "remote": 3,
+  "tech": 10,
+  "jakarta": 45,
+  "melbourne": 6,
+  "remote": 2,
   "by_type": {
-   "internship": 12,
-   "entry": 32,
+   "internship": 17,
+   "entry": 36,
    "student": 0,
    "volunteer": 0
   },
-  "new": 3
+  "new": 4
  },
  "sources": [
   {
    "company": "3M",
    "ats": "workday",
    "slug": "3m|wd1|Search",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://3m.wd1.myworkdayjobs.com/wday/cxs/3m/Search/jobs) (https://3m.wd1.myworkdayjobs.com/wday/cxs/3m/Search/jobs)"
   },
   {
    "company": "99 Group (Rumah123)",
@@ -37,16 +37,16 @@
    "company": "Abbott",
    "ats": "workday",
    "slug": "abbott|wd5|abbottcareers",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://abbott.wd5.myworkdayjobs.com/wday/cxs/abbott/abbottcareers/jobs) (https://abbott.wd5.myworkdayjobs.com/wday/cxs/abbott/abbottcareers/jobs)"
+   "error": null
   },
   {
    "company": "Agoda",
    "ats": "greenhouse",
    "slug": "agoda",
    "ok": true,
-   "postings": 310,
+   "postings": 307,
    "error": null
   },
   {
@@ -62,7 +62,7 @@
    "ats": "ashby",
    "slug": "airwallex",
    "ok": true,
-   "postings": 529,
+   "postings": 528,
    "error": null
   },
   {
@@ -86,7 +86,7 @@
    "ats": "amazon",
    "slug": "amazon",
    "ok": true,
-   "postings": 97,
+   "postings": 94,
    "error": null
   },
   {
@@ -94,7 +94,7 @@
    "ats": "remoteboard",
    "slug": "arbeitnow",
    "ok": true,
-   "postings": 154,
+   "postings": 146,
    "error": null
   },
   {
@@ -118,7 +118,7 @@
    "ats": "greenhouse",
    "slug": "binance",
    "ok": true,
-   "postings": 239,
+   "postings": 235,
    "error": null
   },
   {
@@ -142,7 +142,7 @@
    "ats": "greenhouse",
    "slug": "block",
    "ok": true,
-   "postings": 182,
+   "postings": 174,
    "error": null
   },
   {
@@ -150,7 +150,7 @@
    "ats": "teamtailor",
    "slug": "bobobox",
    "ok": true,
-   "postings": 47,
+   "postings": 48,
    "error": null
   },
   {
@@ -174,7 +174,7 @@
    "ats": "smartrecruiters",
    "slug": "carsales",
    "ok": true,
-   "postings": 7,
+   "postings": 4,
    "error": null
   },
   {
@@ -190,7 +190,7 @@
    "ats": "greenhouse",
    "slug": "datadog",
    "ok": true,
-   "postings": 398,
+   "postings": 401,
    "error": null
   },
   {
@@ -214,7 +214,7 @@
    "ats": "teamtailor",
    "slug": "fuse",
    "ok": true,
-   "postings": 31,
+   "postings": 30,
    "error": null
   },
   {
@@ -230,7 +230,7 @@
    "ats": "smartrecruiters",
    "slug": "grab",
    "ok": true,
-   "postings": 421,
+   "postings": 422,
    "error": null
   },
   {
@@ -270,7 +270,7 @@
    "ats": "smartrecruiters",
    "slug": "judobank",
    "ok": true,
-   "postings": 20,
+   "postings": 21,
    "error": null
   },
   {
@@ -301,16 +301,16 @@
    "company": "Kyndryl",
    "ats": "workday",
    "slug": "kyndryl|wd5|KyndrylProfessionalCareers",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://kyndryl.wd5.myworkdayjobs.com/wday/cxs/kyndryl/KyndrylProfessionalCareers/jobs) (https://kyndryl.wd5.myworkdayjobs.com/wday/cxs/kyndryl/KyndrylProfessionalCareers/jobs)"
   },
   {
    "company": "Lalamove",
    "ats": "lever",
    "slug": "lalamove",
    "ok": true,
-   "postings": 130,
+   "postings": 129,
    "error": null
   },
   {
@@ -325,9 +325,9 @@
    "company": "Manulife",
    "ats": "workday",
    "slug": "manulife|wd3|MFCJH_Jobs",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://manulife.wd3.myworkdayjobs.com/wday/cxs/manulife/MFCJH_Jobs/jobs) (https://manulife.wd3.myworkdayjobs.com/wday/cxs/manulife/MFCJH_Jobs/jobs)"
+   "error": null
   },
   {
    "company": "Mastercard",
@@ -342,7 +342,7 @@
    "ats": "greenhouse",
    "slug": "mongodb",
    "ok": true,
-   "postings": 449,
+   "postings": 452,
    "error": null
   },
   {
@@ -358,7 +358,7 @@
    "ats": "lever",
    "slug": "ninjavan",
    "ok": true,
-   "postings": 120,
+   "postings": 121,
    "error": null
   },
   {
@@ -366,7 +366,7 @@
    "ats": "lever",
    "slug": "nium",
    "ok": true,
-   "postings": 38,
+   "postings": 39,
    "error": null
   },
   {
@@ -374,16 +374,16 @@
    "ats": "greenhouse",
    "slug": "okx",
    "ok": true,
-   "postings": 402,
+   "postings": 403,
    "error": null
   },
   {
    "company": "P&G",
    "ats": "workday",
    "slug": "pg|wd5|1000",
-   "ok": false,
-   "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://pg.wd5.myworkdayjobs.com/wday/cxs/pg/1000/jobs) (https://pg.wd5.myworkdayjobs.com/wday/cxs/pg/1000/jobs)"
+   "ok": true,
+   "postings": 4,
+   "error": null
   },
   {
    "company": "Pahamify",
@@ -429,9 +429,9 @@
    "company": "PwC (experienced)",
    "ats": "workday",
    "slug": "pwc|wd3|Global_Experienced_Careers",
-   "ok": false,
-   "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs) (https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs)"
+   "ok": true,
+   "postings": 5,
+   "error": null
   },
   {
    "company": "Reckitt",
@@ -454,7 +454,7 @@
    "ats": "remoteboard",
    "slug": "remoteok",
    "ok": true,
-   "postings": 4,
+   "postings": 3,
    "error": null
   },
   {
@@ -502,7 +502,7 @@
    "ats": "ashby",
    "slug": "sophos",
    "ok": true,
-   "postings": 96,
+   "postings": 95,
    "error": null
   },
   {
@@ -541,9 +541,9 @@
    "company": "Visa",
    "ats": "workday",
    "slug": "visa|wd5|Visa",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs) (https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs)"
+   "error": null
   },
   {
    "company": "Xendit",
@@ -558,7 +558,7 @@
    "ats": "ashby",
    "slug": "xero",
    "ok": true,
-   "postings": 92,
+   "postings": 88,
    "error": null
   }
  ],
@@ -602,7 +602,7 @@
    "work_mode": "onsite",
    "role_type": "entry",
    "first_seen": "2026-12-15T16:02:44+00:00",
-   "is_new": true,
+   "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -666,6 +666,31 @@
    "score": 59
   },
   {
+   "id": "amazon:10630482",
+   "title": "Data Center IT Support Engineer, Data Centre Operations",
+   "company": "Amazon Web Services Australia Pty Ltd",
+   "location": "Melbourne, Victoria, AUS; AU, VIC, Melbourne",
+   "url": "https://www.amazon.jobs/en/jobs/10630482/data-center-it-support-engineer-data-centre-operations",
+   "source": "amazon",
+   "posted_at": "2026-12-16T00:00:00+00:00",
+   "text": "Are you excited about Server and Networking Technology and want to work in the Largest Data Centers in the World? We are looking for skilled Data Center Technicians with a passion for technology to help us expand our data centers to the next level. At Amazon, career progression is part of our environment. We want you to progress, so come and work for the world’s most Customer-centric Company.\nYou will work on installing and troubleshooting the infrastructure that supports the AWS cloud. You will also be responsible to work with logistics and other teams to maintain daily operations. There is never a dull moment as each day presents itself with different challenges.\nData Center Operations designs, installs & maintains the world’s largest Computing Infrastructure. This role is a unique opportunity to work in some of the most advanced data centers in the world. Amazon data centers are large-scale high-density centers where you will be working on changing the face of cloud technology in the region.\nKey job responsibilities\n- Escalation point and technical troubleshooter for all Systems and problems.\n- Deep diving into Linux server issues.\n- Remediation of physical layer outages, both Systems & Network.\n- Remediation or recovery of physical power issues on racks and participate in Data Center power & cooling events.\n- Shift work (4 days on and 4 days off including night shifts on a rotational basis).\n- Install & configure racks of hosts in line with internal SLAs.\n- Triage & resolve trouble tickets for all devices in your region.\n- Physical replacement of server and network device parts.\n- Ensure correct rotation of parts & spares.\n- Enforcing Amazons Security Best Practices.\n- Interact with third party vendors & contractors.\n- Engage with Remote Hands & Eyes in EU Regional Cloudfront POPs.\n- This position also has a physical component requiring the ability to lift & rack equipment using our lifting equipment.\n- It may require working in cramped spaces or in elevated locations while adhering to health & safety guidelines.\n- Candidates must possess a valid driver’s license and their own vehicle to travel between sites.\n - 2+ years of computer hardware troubleshooting and repair experience\n- 1+ years of computer networking experience\n- High school or equivalent diploma - Experience dealing effectively with customers during problem resolution and operating efficiently under pressure\nAcknowledgement of country:\nIn the spirit of reconciliation Amazon acknowledges the Traditional Custodians of country throughout Australia and their connections to land, sea and community. We pay our respect to their elders past and present and extend that respect to all Aboriginal and Torres Strait Islander peoples today.\nIDE statement:\nAmazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.\nOur inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.",
+   "origin": "Amazon / AWS",
+   "where": "melbourne",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-12-16T09:51:51+00:00",
+   "is_new": true,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "tech",
+   "timing": "unknown",
+   "flags": [],
+   "score": 59
+  },
+  {
    "id": "remoteok:1138829",
    "title": "Technical Support Engineer Contract",
    "company": "CertifyOS",
@@ -708,7 +733,7 @@
    "work_mode": "onsite",
    "role_type": "entry",
    "first_seen": "2026-12-15T16:02:44+00:00",
-   "is_new": true,
+   "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -719,6 +744,31 @@
    "flags": [
     "Asks for 4+ years of experience"
    ],
+   "score": 49
+  },
+  {
+   "id": "workday:pwc:767821WD",
+   "title": "FY27 - Associate 1 - Risk Assurance - IT Governance",
+   "company": "PwC (experienced)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Jakarta/FY27---Associate-1---Risk-Assurance---IT-Governance_767821WD",
+   "source": "workday",
+   "posted_at": "2026-11-15T09:52:27+00:00",
+   "text": "",
+   "origin": "PwC (experienced)",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "tech",
+   "timing": "unknown",
+   "flags": [],
    "score": 49
   },
   {
@@ -789,7 +839,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 46 days ago"
+    "Posted 47 days ago"
    ],
    "category": "tech",
    "timing": "good",
@@ -814,7 +864,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 56 days ago"
+    "Posted 57 days ago"
    ],
    "category": "tech",
    "timing": "good",
@@ -824,32 +874,31 @@
    "score": 44
   },
   {
-   "id": "remoteok:1138817",
-   "title": "Field Marketing Associate",
-   "company": "Skydio",
-   "location": "Remote (location not stated)",
-   "url": "https://remoteOK.com/remote-jobs/remote-field-marketing-associate-skydio-1138817",
-   "source": "remoteok",
-   "posted_at": "2026-12-09T16:00:11+00:00",
-   "text": "Skydio is the leading US drone company and the world leader in autonomous flight, the key technology for the future of drones and aerial mobility. The Skydio team combines deep expertise in artificial intelligence, best-in-class hardware and software product development, operational excellence, and customer obsession to empower a broader, more diverse audience of drone users, from utility inspectors to first responders , soldiers in battlefield scenarios , and beyond .\n About the role: \nWe're seeking an enthusiastic and skilled Field Marketing Associate to serve as one of the faces of Skydio's marketing roadshow. You'll be one half of a two-person roadshow team, working alongside a Field Marketing Manager who leads the team's day-to-day operations and equipment. You'll travel across your region in our roadshow vehicle to support field marketing events, deliver product demos, and engage with customers and partners. The ideal candidate brings technical aptitude, strong interpersonal skills, and a passion for showing off cutting-edge drone technology.\n This is a frontline marketing role. You'll be in front of prospective customers, showcasing technology live and sometimes on your own, so you must be comfortable in those situations. It's also a great start to a career in sales or marketing.\n Location: This role is remote and based in the U.S. We're hiring in the following regions:\n West Coast\n West Central (Rocky Mountain and Great Plains states, including Colorado and Texas)\n East Central (Great Lakes and Mississippi Valley states)\n Northeast\n Southeast\n Candidates must live within 1 hour of a major international airport.\n How you'll make an impact: \n Roadshow vehicle operation \n Drive and maintain the roadshow vehicle and trailer with your Field Marketing Manager, and arrive at events on time.\n Set up and break down event displays and equipment with precision and care.\n Help keep the vehicle and equipment clean and event-ready, and arrange detailing and maintenance as needed.\n Product demonstrations \n Support live product demos for public safety, government and national security, energy and utility, commercial and other audiences.\n Show what drones, and Skydio drones in particular, can do to transform how work gets done.\n Handle hard and skeptical questions with confidence.\n Troubleshoot drone operations and on-board audiovisual equipment so demos run smoothly.\n Event support \n Represent Skydio at field marketing events, trade shows and customer engagements, and embody Skydio's values.\n Talk with attendees, answer questions, and collect feedback to share with the marketing and sales teams.\n Work with Skydio's go-to-market (GTM) teams to match demos to customer needs and drive lead generation.\n Help your Field Marketing Manager plan the roadshow calendar and route, fitting in as many stops as possible while you're on the road.\n Technical maintenance \n Run routine checks on drones, audiovisual equipment and the vehicle so everything is ready for each event.\n Resolve technical issues on-site with a proactive, resourceful approach.\n Relationship building \n Build rapport with attendees, customers and partners to strengthen brand loyalty and support sales goals.\n Share customer insights with the marketing and product teams.\n What makes you a good fit: \n Experience in field marketing, events, technical sales or a similar customer-facing role.\n Strong communication and presentation skills, including explaining technical concepts to a wide range of audiences.\n Friendly, approachable and confident with people at every level.\n A humble, low-ego teammate who works well with a partner in close quarters on the road.\n Able to adapt to technical challenges and find solutions quickly under pressure.\n A valid driver's license, a clean driving record, and experience driving large vehicles such as vans or trailers. Towing experience is a plus.\n Able to earn an FAA Part 107 Remote Pilot Certificate within 30 days of hire.\n Willing to travel 75â90%",
-   "origin": "RemoteOK",
-   "where": "remote",
-   "work_mode": "remote",
-   "role_type": "entry",
-   "first_seen": "2026-12-11T11:35:53+00:00",
-   "is_new": false,
+   "id": "smartrecruiters:BoschGroup:744000167364609",
+   "title": "Sales Data Analyst Intern",
+   "company": "Bosch",
+   "location": "South Jakarta, DKI Jakarta, Indonesia, Hybrid",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167364609-sales-data-analyst-intern",
+   "source": "smartrecruiters",
+   "posted_at": "2026-12-16T06:22:52+00:00",
+   "text": "Job Description\n1. Data analysis: Prepare and update sales reports, customer purchasing trends, and account performance data to identify growth opportunities.\n2. Backorder monitoring: Track outstanding orders, follow up on delivery status with relevant teams, and provide regular updates to salespeople.\n3. Product inquiries: Support routine customer questions regarding product information and specifications, with technical matters escalated to the responsible team.\n4. Part number and pricing support: Check product part numbers, availability, and approved price information to help the sales team respond promptly and accurately.\n5. Account coordination: Maintain organized records of customer requests, pending issues, and follow-up actions.\nQualifications\n1. Undergraduate student in Business, Management, Industrial Engineering, or related fields.\n2. Proficient in Microsoft Excel (Pivot Tables, VLOOKUP/XLOOKUP); Power BI knowledge is an advantage.\n3. Good analytical, communication, and problem-solving skills.\n4. Basic understanding of sales operations and order processing.\n5. Good command of English and Bahasa Indonesia.\n6. Interest in the automotive aftermarket industry is an advantage.\nAdditional Information\nFor January 2027 - June 2027 period\n Open for COLLEGE STUDENTS ONLY (will not graduate during the internship program)\n Contact Person: Aqila Shekina Putri",
+   "origin": "Bosch",
+   "where": "jakarta",
+   "work_mode": "hybrid",
+   "role_type": "internship",
+   "first_seen": "2026-12-16T09:51:51+00:00",
+   "is_new": true,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
-    "Not from the company's own hiring page",
-    "No warning signs found"
+    "Fresh posting on the company's own hiring page"
    ],
-   "category": "other",
-   "timing": "good",
+   "category": "tech",
+   "timing": "long",
    "flags": [
-    "Remote: check he can work from Indonesia or Australia"
+    "Asks for 6 months; he's free about 3"
    ],
-   "score": 33
+   "score": 40
   },
   {
    "id": "workable:ajaib:1A67D61CEA",
@@ -904,31 +953,6 @@
    "score": 24
   },
   {
-   "id": "smartrecruiters:grab:744000164490580",
-   "title": "Associate, Strategy & Planning, Grab Food ID",
-   "company": "Grab",
-   "location": "Jakarta, Indonesia",
-   "url": "https://jobs.smartrecruiters.com/Grab/744000164490580-associate-strategy-planning-grab-food-id",
-   "source": "smartrecruiters",
-   "posted_at": "2026-12-01T07:29:03+00:00",
-   "text": "Job Description\nGet to Know the Team \n The ID Food Delivery Team acts as the strategic and operation orchestrator for GrabFood Indonesia. Our main focus is on developing executable business strategies that align with our growth mission and connect multiple teams together to translate business priorities into coordinated execution via rigorous data analysis and strong cross-functional partnerships\n Get to Know the Role \n As an Associate in the Strategy & Planning team for GrabFood Indonesia, you will support Head of Food Deliveries in driving strategic initiatives and operational executions for one of Indonesia's leading food delivery platforms. You will work closely with cross-functional teams to analyze market opportunities, optimize operations, and develop data-driven recommendations.\n This role is ideal for someone who enjoys working across different business domains, turning ambiguous problems into structured decisions, and ensuring strategic initiatives deliver measurable outcomes. You will be based onsite in Grab's Jakarta office.\n The Critical Tasks You Will Perform \n Identify and analyze business problems, develop solutions, and implement process improvements to enhance efficiency and effectiveness\n Collect, analyze, and interpret large datasets to identify key trends, patterns, and insights. Develop data-driven recommendations to improve business performance and drive growth\n Lead end-to-end execution of strategic special projects as assigned by the leadership team, from initial problem structuring through to implementation and monitoring, with guidance from your manager\n Monitor key performance indicators (KPIs) and track progress against strategic project's objectives. Prepare regular reports and presentations to communicate performance and insights to stakeholders\nQualifications\nWhat Essential Skills You Will Need \n Bachelor's degree in Business, Economics, Engineering, or related field\n 2 or more years of experience in e-commerce/tech, strategy, consulting, or related fields\n Proficiency in data analysis and business intelligence tools, working knowledge of SQL with the ability to translate data into actionable insights\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
-   "origin": "Grab",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-12-01T10:57:34+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [],
-   "score": 24
-  },
-  {
    "id": "teamtailor:bobobox:6f0e787f-e0c1-4139-ad80-592adad525a4",
    "title": "Payroll Intern",
    "company": "Bobobox",
@@ -969,7 +993,7 @@
    "work_mode": "onsite",
    "role_type": "entry",
    "first_seen": "2026-12-15T16:02:44+00:00",
-   "is_new": true,
+   "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -979,6 +1003,31 @@
    "timing": "unknown",
    "flags": [],
    "score": 24
+  },
+  {
+   "id": "smartrecruiters:grab:744000164490580",
+   "title": "Associate, Strategy & Planning, Grab Food ID",
+   "company": "Grab",
+   "location": "Jakarta, Indonesia",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000164490580-associate-strategy-planning-grab-food-id",
+   "source": "smartrecruiters",
+   "posted_at": "2026-12-01T07:29:03+00:00",
+   "text": "Job Description\nGet to Know the Team \n The ID Food Delivery Team acts as the strategic and operation orchestrator for GrabFood Indonesia. Our main focus is on developing executable business strategies that align with our growth mission and connect multiple teams together to translate business priorities into coordinated execution via rigorous data analysis and strong cross-functional partnerships\n Get to Know the Role \n As an Associate in the Strategy & Planning team for GrabFood Indonesia, you will support Head of Food Deliveries in driving strategic initiatives and operational executions for one of Indonesia's leading food delivery platforms. You will work closely with cross-functional teams to analyze market opportunities, optimize operations, and develop data-driven recommendations.\n This role is ideal for someone who enjoys working across different business domains, turning ambiguous problems into structured decisions, and ensuring strategic initiatives deliver measurable outcomes. You will be based onsite in Grab's Jakarta office.\n The Critical Tasks You Will Perform \n Identify and analyze business problems, develop solutions, and implement process improvements to enhance efficiency and effectiveness\n Collect, analyze, and interpret large datasets to identify key trends, patterns, and insights. Develop data-driven recommendations to improve business performance and drive growth\n Lead end-to-end execution of strategic special projects as assigned by the leadership team, from initial problem structuring through to implementation and monitoring, with guidance from your manager\n Monitor key performance indicators (KPIs) and track progress against strategic project's objectives. Prepare regular reports and presentations to communicate performance and insights to stakeholders\nQualifications\nWhat Essential Skills You Will Need \n Bachelor's degree in Business, Economics, Engineering, or related field\n 2 or more years of experience in e-commerce/tech, strategy, consulting, or related fields\n Proficiency in data analysis and business intelligence tools, working knowledge of SQL with the ability to translate data into actionable insights\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
+   "origin": "Grab",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-12-01T10:57:34+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 19
   },
   {
    "id": "smartrecruiters:grab:744000162427979",
@@ -1030,6 +1079,156 @@
    "flags": [
     "Asks for 3+ years of experience"
    ],
+   "score": 19
+  },
+  {
+   "id": "workday:pg:R000162235",
+   "title": "P&G Indonesia Management Internship - SALES",
+   "company": "P&G",
+   "location": "JAKARTA GENERAL OFFICE",
+   "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-GENERAL-OFFICE/P-G-Indonesia-Management-Internship---SALES_R000162235",
+   "source": "workday",
+   "posted_at": "2026-11-15T09:51:55+00:00",
+   "text": "",
+   "origin": "P&G",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-11-23T14:04:15+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 19
+  },
+  {
+   "id": "workday:pg:R000162231",
+   "title": "P&G Indonesia Management Internship - PRODUCT SUPPLY",
+   "company": "P&G",
+   "location": "JAKARTA PLANT",
+   "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-PLANT/P-G-Indonesia-Management-Internship---PRODUCT-SUPPLY_R000162231",
+   "source": "workday",
+   "posted_at": "2026-11-15T09:52:05+00:00",
+   "text": "",
+   "origin": "P&G",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-11-23T14:04:15+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 19
+  },
+  {
+   "id": "workday:pg:R000160622",
+   "title": "PRIMA Internship Program",
+   "company": "P&G",
+   "location": "JAKARTA PLANT",
+   "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-PLANT/PRIMA-Internship-Program_R000160622",
+   "source": "workday",
+   "posted_at": "2026-11-19T09:52:14+00:00",
+   "text": "",
+   "origin": "P&G",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-11-23T14:04:15+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 19
+  },
+  {
+   "id": "workday:pg:R000162972",
+   "title": "PEAKathon 2026 – Business Case Competition & Management Internship Pathway",
+   "company": "P&G",
+   "location": "JAKARTA GENERAL OFFICE",
+   "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-GENERAL-OFFICE/PEAKathon-2026---Business-Case-Competition---Management-Internship-Pathway_R000162972",
+   "source": "workday",
+   "posted_at": "2026-11-18T09:52:23+00:00",
+   "text": "",
+   "origin": "P&G",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-11-23T14:04:15+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 19
+  },
+  {
+   "id": "workday:pwc:776561WD",
+   "title": "Associate - Advisory Deals - Corporate Valuation Advisory",
+   "company": "PwC (experienced)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Jakarta/Associate---Advisory-Deals---Corporate-Valuation-Advisory_776561WD",
+   "source": "workday",
+   "posted_at": "2026-11-26T09:52:16+00:00",
+   "text": "",
+   "origin": "PwC (experienced)",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-26T04:10:44+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 19
+  },
+  {
+   "id": "workday:pwc:762256WD-1",
+   "title": "Associate - Deals Advisory - Transaction Services",
+   "company": "PwC (experienced)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Jakarta/Associate---Deals-Advisory---Transaction-Services_762256WD-1",
+   "source": "workday",
+   "posted_at": "2026-11-15T09:52:47+00:00",
+   "text": "",
+   "origin": "PwC (experienced)",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
    "score": 19
   },
   {
@@ -1216,29 +1415,58 @@
    "score": 14
   },
   {
-   "id": "smartrecruiters:grab:744000160561403",
-   "title": "Large Area Associate (Contract)",
+   "id": "smartrecruiters:grab:744000167383609",
+   "title": "KAM GrabFood, Associate",
    "company": "Grab",
    "location": "Jakarta, Indonesia",
-   "url": "https://jobs.smartrecruiters.com/Grab/744000160561403-large-area-associate-contract-",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000167383609-kam-grabfood-associate",
    "source": "smartrecruiters",
-   "posted_at": "2026-11-09T09:32:21+00:00",
-   "text": "Job Description\nGet to Know the Role \n We are looking for a field-oriented Large Area Associate (LAA) to join our team. In this role, you will work on the ground to build strong relationships with merchants in strategically identified, high-density areas. Your core mission is to help these merchants grow their businesses through data-backed engagement, campaign participation, and the adoption of high-impact commercial solutions. You will report to the Large Area Manager Lead and work onsite in our Jakarta office.\n The Critical Tasks You Will Perform \n Identify high-potential merchants based on cuisine relevance, performance, and offline traffic.\n Act as a dedicated monthly growth consultant for merchants within your assigned zone.\n Build trust through frequent in-person visits and strategic follow-up calls.\n Serve as the primary advisor for merchants upgrading their delivery and digital presence.\n Drive high merchant campaign participation to beat city-level benchmarks.\n Increase the take-up of ads, new products, and exclusive \"bet deals\" or pilots.\n Operate effectively within a tightly defined, high-density geographic territory.\n Prioritize and hit targeted business growth and campaign metrics.\nQualifications\nWhat Essential Skills You Will Need \n 3+ years in sales, business development, or account management, specifically within food/on-demand delivery, e-commerce, retail, F&B, or logistics.\n Hands-on experience in field sales or territory management, with the willingness to maintain high mobility across Jabodetabek.\n Proven track record of managing partners, driving revenue through partnerships, and balancing multiple sales opportunities.\n Great at listening to partners, solving their unique challenges, and explaining product benefits in a way that truly clicks with them.\n Comfortable diving into Excel data & SQL to find practical solutions and turn insights into clear actions.\n Loves taking ownership of projects and seeing them through to success.\n Comfortable communicating in English.\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For at Grab \n We are committed to building an inclusive and equitable workplace that enables diverse Grabbers to grow and perform at their best. As an equal opportunity employer, we consider all candidates fairly and equally regardless of nationality, ethnicity, religion, age, gender identity, sexual orientation, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
+   "posted_at": "2026-12-16T09:11:25+00:00",
+   "text": "Job Description\nGet to Know the Team \n GrabFood Commercial is a team responsible for growing existing partners' business. We make critical decisions to serve the lives of merchant partners and provide the best offers for our consumers. If this excites you, you should join our team!\n Get to Know the Role \n GrabFood Commercial is a team responsible for growing existing partners' business. We make critical decisions to serve the lives of merchant partners and provide the best offers for our consumers.\n We're looking for people who love being challenged and are excited by the idea of growing Merchant Organization. You will report to National KAM GrabFood, Manager, and will work fully on-site in Jakarta office.\n The Critical Tasks You Will Perform \n Be the primary contact for merchants, engaging them to understand their needs, gather feedback, and provide solutions that build mutual business growth.\n Design and implement compelling co-marketing campaigns in partnership with merchants to deliver value to customers and enhance partner revenue streams.\n Use a data-driven approach to analyze partner performance, forecast Return on investment, and provide actionable insights on main metrics to increase basket size and customer loyalty.\n Be the internal advocate for merchant success, collaborating with Strategy, Growth, Marketing, and Operations teams to provide a seamless and the best partner experience.\n Deepen strategic partnerships by identifying and capitalizing on synergistic opportunities across the Grab ecosystem, including Grab Dine-Out, GrabAds, GrabExpress, and Grab For Business.\nQualifications\nWhat Essential Skills You Will Need \n 3+ years of experience in a commercial role such as Business Development, Sales, or Account Management within the technology, startup, or financial services sectors.\n Experience managing a client or account portfolio to improved revenue targets.\n Expertise in managing the full sales cycle, including qualifying prospects, assessing product fit, and identifying growth opportunities.\n Experience using data analysis to inform strategy, guide decision-making, and build compelling business cases.\n Experience developing scalable processes to manage partner relationships, ensuring a high-quality experience from initial outreach to ongoing engagement.\n Proficiency in English.\n Direct experience with the on-demand delivery industry—especially food or grocery delivery.\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
    "origin": "Grab",
    "where": "jakarta",
    "work_mode": "onsite",
    "role_type": "entry",
    "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": false,
-   "reposts": 0,
+   "is_new": true,
+   "reposts": 1,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 36 days ago"
+    "Taken down and reposted"
    ],
    "category": "other",
-   "timing": "good",
-   "flags": [],
-   "score": 14
+   "timing": "unknown",
+   "flags": [
+    "Asks for 3+ years of experience"
+   ],
+   "score": 11
+  },
+  {
+   "id": "smartrecruiters:BoschGroup:744000167369139",
+   "title": "Tax Admin Intern (VAT)",
+   "company": "Bosch",
+   "location": "South Jakarta, DKI Jakarta, Indonesia, Hybrid",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167369139-tax-admin-intern-vat-",
+   "source": "smartrecruiters",
+   "posted_at": "2026-12-16T07:31:32+00:00",
+   "text": "Job Description\nInput VAT local and VAT impor to Coretax\n Input sales export, nota retur, and nota pelabuhan to Coretax\n Upload and approve VAT Out to Coretax\n Check the completeness document from vendor for the VAT local and VAT impor\n Create ID Billing & payment voucher for VAT Payment\n Prepare SPT PPN\nQualifications\nPursuing a bachelor's degree of Accounting/Tax/Fiscal Administration\n Advanced knowledge in taxation\n Advanced knowledge in operating tax software (Coretax & E-Faktur)\n Intermediate to advanced knowledge in Microsoft Excel, Word, and PowerPoint\nAdditional Information\nFull-time paid internship\n For January-June 2027 period\n Open for  COLLEGE STUDENTS ONLY  (will not graduate during the internship program)\n HR Contact Person: Aqila Shekina Putri",
+   "origin": "Bosch",
+   "where": "jakarta",
+   "work_mode": "hybrid",
+   "role_type": "internship",
+   "first_seen": "2026-12-16T09:51:51+00:00",
+   "is_new": true,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "long",
+   "flags": [
+    "Asks for 6 months; he's free about 3"
+   ],
+   "score": 10
   },
   {
    "id": "smartrecruiters:grab:744000165686740",
@@ -1374,33 +1602,6 @@
    "score": 6
   },
   {
-   "id": "smartrecruiters:BoschGroup:744000164480249",
-   "title": "Sales Order Management Intern",
-   "company": "Bosch",
-   "location": "South Jakarta, DKI Jakarta, Indonesia, Hybrid",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164480249-sales-order-management-intern",
-   "source": "smartrecruiters",
-   "posted_at": "2026-12-01T06:29:12+00:00",
-   "text": "Job Description\nSubmit invoices to the customer portal and review the status on a weekly basis\n Monitor customers’ ETA for incoming goods and update the forecast file accordingly\n Create and monitoring Sales Order based on PO Approved from Sales Dept\n Attach Purchase Orders and Quotations to the SAP Sales Order\n Request Sales Order release on a twice a week, and checking material status\n Prepare forms for Goodwill and Credit Note\n Prepare quotations for customers when required\n Prepare Proforma Invoice and Kwitansi, if needed\n Perform ad-hoc tasks as assigned\nQualifications\nUndergraduate active students (min. S-1) coming from Logistics background\n Ability to handle administrative tasks and ad hoc tasks\n Must be able to work independently or in a team.\n Good verbal and written communication skills in English and Bahasa Indonesia\nAdditional Information\nFull-time paid internship\n For January-June 2027 period\n Open for  COLLEGE STUDENTS ONLY  (will not graduate during the internship program)\n HR Contact Person: Aqila Shekina Putri",
-   "origin": "Bosch",
-   "where": "jakarta",
-   "work_mode": "hybrid",
-   "role_type": "internship",
-   "first_seen": "2026-12-01T10:57:34+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "long",
-   "flags": [
-    "Asks for 6 months; he's free about 3"
-   ],
-   "score": 5
-  },
-  {
    "id": "lever:kogan:73459c41-5840-4df6-a7d8-816f37d26145",
    "title": "Customer Service Representative - Part Time",
    "company": "Kogan",
@@ -1418,7 +1619,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 74 days ago"
+    "Posted 75 days ago"
    ],
    "category": "other",
    "timing": "good",
@@ -1445,7 +1646,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 49 days ago"
+    "Posted 50 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1472,7 +1673,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 40 days ago"
+    "Posted 41 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1499,7 +1700,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 54 days ago"
+    "Posted 55 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1580,7 +1781,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 2066 days ago"
+    "Posted 2067 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1607,7 +1808,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 47 days ago"
+    "Posted 48 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1689,13 +1890,38 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 428 days ago"
+    "Posted 429 days ago"
    ],
    "category": "other",
    "timing": "unknown",
    "flags": [
     "Mentions final-year students or graduates; check eligibility"
    ],
+   "score": 0
+  },
+  {
+   "id": "workday:pwc:65578WD-1",
+   "title": "Associate - IFS - Secretary and Admin (Talent pool)",
+   "company": "PwC (experienced)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Jakarta/Associate---IFS---Secretary-and-Admin_65578WD-1",
+   "source": "workday",
+   "posted_at": "2026-11-15T09:52:37+00:00",
+   "text": "",
+   "origin": "PwC (experienced)",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "high",
+   "ghost_reasons": [
+    "Title says talent pool / future openings: likely collecting CVs"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
    "score": 0
   },
   {
@@ -1716,7 +1942,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 55 days ago"
+    "Posted 56 days ago"
    ],
    "category": "other",
    "timing": "long",
@@ -1808,6 +2034,15 @@
    "title": "Sales and Business Development Intern",
    "closed_at": "2026-12-09T06:47:13+00:00",
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162475699-sales-and-business-development-intern"
+  },
+  {
+   "ids": [
+    "smartrecruiters:BoschGroup:744000164480249"
+   ],
+   "company": "Bosch",
+   "title": "Sales Order Management Intern",
+   "closed_at": "2026-12-16T09:51:51+00:00",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164480249-sales-order-management-intern"
   },
   {
    "ids": [
@@ -1919,12 +2154,12 @@
   },
   {
    "ids": [
-    "smartrecruiters:grab:744000158439469"
+    "smartrecruiters:grab:744000160561403"
    ],
    "company": "Grab",
-   "title": "KAM GrabFood, Associate",
-   "closed_at": "2026-12-08T07:44:22+00:00",
-   "url": "https://jobs.smartrecruiters.com/Grab/744000158439469-kam-grabfood-associate"
+   "title": "Large Area Associate (Contract)",
+   "closed_at": "2026-12-16T09:51:51+00:00",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000160561403-large-area-associate-contract-"
   },
   {
    "ids": [
@@ -1961,6 +2196,51 @@
    "title": "AI Intern",
    "closed_at": "2026-12-07T03:32:31+00:00",
    "url": "https://jobs.lever.co/kogan/2a0b552a-2fa8-494c-8d5a-2ca42f91051f"
+  },
+  {
+   "ids": [
+    "workday:pg:R000162236"
+   ],
+   "company": "P&G",
+   "title": "P&G Indonesia Management Internship - BRAND",
+   "closed_at": "2026-12-03T21:34:59+00:00",
+   "url": "https://pg.wd5.myworkdayjobs.com/1000/job/JAKARTA-GENERAL-OFFICE/P-G-Indonesia-Management-Internship---BRAND_R000162236"
+  },
+  {
+   "ids": [
+    "workday:pwc:597136WD"
+   ],
+   "company": "PwC (experienced)",
+   "title": "Associate  - Advisory Deals - Business Recovery Services",
+   "closed_at": "2026-12-16T09:51:51+00:00",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Jakarta/Senior-Associate----Advisory-Deals---Business-Recovery-Services_597136WD"
+  },
+  {
+   "ids": [
+    "workday:pwc:638171WD"
+   ],
+   "company": "PwC (experienced)",
+   "title": "Associate - Consulting - SAP (Talent Pool) - Placement Yogyakarta",
+   "closed_at": "2026-12-16T09:51:51+00:00",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Jakarta/Associate---Consulting---SAP--Talent-Pool----Placement-Yogyakarta_638171WD"
+  },
+  {
+   "ids": [
+    "workday:pwc:456532WD"
+   ],
+   "company": "PwC (experienced)",
+   "title": "Consulting - Associate - Strategy & Operations (Talent Pool)",
+   "closed_at": "2026-12-16T09:51:51+00:00",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Jakarta/ID-FY24---Associate---Strategy---Operations---Talent-Pool_456532WD"
+  },
+  {
+   "ids": [
+    "workday:pwc:512981WD-1"
+   ],
+   "company": "PwC (experienced)",
+   "title": "FY25 - Talent Pool - Consulting - Associate",
+   "closed_at": "2026-12-16T09:51:51+00:00",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Jakarta/FY25---Talent-Pool---Consulting---Associate_512981WD-1"
   },
   {
    "ids": [
@@ -2007,6 +2287,15 @@
    "title": "Marketing Associate, Events & Sponsorships",
    "closed_at": "2026-12-01T10:57:34+00:00",
    "url": "https://jobs.smartrecruiters.com/SEEK/744000163608929-marketing-associate-events-sponsorships"
+  },
+  {
+   "ids": [
+    "remoteok:1138817"
+   ],
+   "company": "Skydio",
+   "title": "Field Marketing Associate",
+   "closed_at": "2026-12-16T09:51:51+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-field-marketing-associate-skydio-1138817"
   },
   {
    "ids": [
