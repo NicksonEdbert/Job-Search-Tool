@@ -1,29 +1,29 @@
 {
- "generated_at": "2026-12-16T09:51:51+00:00",
+ "generated_at": "2026-12-17T02:29:43+00:00",
  "counts": {
-  "postings_scanned": 6862,
-  "internships": 53,
-  "cyber": 3,
+  "postings_scanned": 6881,
+  "internships": 50,
+  "cyber": 2,
   "tech": 10,
-  "jakarta": 45,
+  "jakarta": 43,
   "melbourne": 6,
-  "remote": 2,
+  "remote": 1,
   "by_type": {
-   "internship": 17,
-   "entry": 36,
+   "internship": 18,
+   "entry": 32,
    "student": 0,
    "volunteer": 0
   },
-  "new": 4
+  "new": 1
  },
  "sources": [
   {
    "company": "3M",
    "ats": "workday",
    "slug": "3m|wd1|Search",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://3m.wd1.myworkdayjobs.com/wday/cxs/3m/Search/jobs) (https://3m.wd1.myworkdayjobs.com/wday/cxs/3m/Search/jobs)"
+   "error": null
   },
   {
    "company": "99 Group (Rumah123)",
@@ -46,23 +46,23 @@
    "ats": "greenhouse",
    "slug": "agoda",
    "ok": true,
-   "postings": 307,
+   "postings": 309,
    "error": null
   },
   {
    "company": "AIA",
    "ats": "workday",
    "slug": "aia|wd3|External",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://aia.wd3.myworkdayjobs.com/wday/cxs/aia/External/jobs) (https://aia.wd3.myworkdayjobs.com/wday/cxs/aia/External/jobs)"
   },
   {
    "company": "Airwallex",
    "ats": "ashby",
    "slug": "airwallex",
    "ok": true,
-   "postings": 528,
+   "postings": 530,
    "error": null
   },
   {
@@ -86,7 +86,7 @@
    "ats": "amazon",
    "slug": "amazon",
    "ok": true,
-   "postings": 94,
+   "postings": 96,
    "error": null
   },
   {
@@ -94,7 +94,7 @@
    "ats": "remoteboard",
    "slug": "arbeitnow",
    "ok": true,
-   "postings": 146,
+   "postings": 149,
    "error": null
   },
   {
@@ -118,7 +118,7 @@
    "ats": "greenhouse",
    "slug": "binance",
    "ok": true,
-   "postings": 235,
+   "postings": 234,
    "error": null
   },
   {
@@ -166,7 +166,7 @@
    "ats": "smartrecruiters",
    "slug": "canva",
    "ok": true,
-   "postings": 42,
+   "postings": 41,
    "error": null
   },
   {
@@ -182,7 +182,7 @@
    "ats": "greenhouse",
    "slug": "cultureamp",
    "ok": true,
-   "postings": 19,
+   "postings": 21,
    "error": null
   },
   {
@@ -190,7 +190,7 @@
    "ats": "greenhouse",
    "slug": "datadog",
    "ok": true,
-   "postings": 401,
+   "postings": 400,
    "error": null
   },
   {
@@ -230,7 +230,7 @@
    "ats": "smartrecruiters",
    "slug": "grab",
    "ok": true,
-   "postings": 422,
+   "postings": 419,
    "error": null
   },
   {
@@ -245,9 +245,9 @@
    "company": "GSK",
    "ats": "workday",
    "slug": "gsk|wd5|GSKCareers",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs) (https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs)"
+   "error": null
   },
   {
    "company": "HM Sampoerna",
@@ -301,16 +301,16 @@
    "company": "Kyndryl",
    "ats": "workday",
    "slug": "kyndryl|wd5|KyndrylProfessionalCareers",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://kyndryl.wd5.myworkdayjobs.com/wday/cxs/kyndryl/KyndrylProfessionalCareers/jobs) (https://kyndryl.wd5.myworkdayjobs.com/wday/cxs/kyndryl/KyndrylProfessionalCareers/jobs)"
+   "error": null
   },
   {
    "company": "Lalamove",
    "ats": "lever",
    "slug": "lalamove",
    "ok": true,
-   "postings": 129,
+   "postings": 130,
    "error": null
   },
   {
@@ -325,33 +325,33 @@
    "company": "Manulife",
    "ats": "workday",
    "slug": "manulife|wd3|MFCJH_Jobs",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://manulife.wd3.myworkdayjobs.com/wday/cxs/manulife/MFCJH_Jobs/jobs) (https://manulife.wd3.myworkdayjobs.com/wday/cxs/manulife/MFCJH_Jobs/jobs)"
   },
   {
    "company": "Mastercard",
    "ats": "workday",
    "slug": "mastercard|wd1|CorporateCareers",
-   "ok": false,
-   "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs) (https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs)"
+   "ok": true,
+   "postings": 1,
+   "error": null
   },
   {
    "company": "MongoDB",
    "ats": "greenhouse",
    "slug": "mongodb",
    "ok": true,
-   "postings": 452,
+   "postings": 448,
    "error": null
   },
   {
    "company": "Motorola Solutions",
    "ats": "workday",
    "slug": "motorolasolutions|wd5|Careers",
-   "ok": false,
-   "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/Careers/jobs) (https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/Careers/jobs)"
+   "ok": true,
+   "postings": 1,
+   "error": null
   },
   {
    "company": "Ninja Van",
@@ -374,7 +374,7 @@
    "ats": "greenhouse",
    "slug": "okx",
    "ok": true,
-   "postings": 403,
+   "postings": 407,
    "error": null
   },
   {
@@ -429,9 +429,9 @@
    "company": "PwC (experienced)",
    "ats": "workday",
    "slug": "pwc|wd3|Global_Experienced_Careers",
-   "ok": true,
-   "postings": 5,
-   "error": null
+   "ok": false,
+   "postings": 0,
+   "error": "failed after 3 tries: HTTP 429 (https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs) (https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs)"
   },
   {
    "company": "Reckitt",
@@ -454,7 +454,7 @@
    "ats": "remoteboard",
    "slug": "remoteok",
    "ok": true,
-   "postings": 3,
+   "postings": 2,
    "error": null
   },
   {
@@ -502,7 +502,7 @@
    "ats": "ashby",
    "slug": "sophos",
    "ok": true,
-   "postings": 95,
+   "postings": 111,
    "error": null
   },
   {
@@ -518,16 +518,16 @@
    "ats": "greenhouse",
    "slug": "stripe",
    "ok": true,
-   "postings": 734,
+   "postings": 737,
    "error": null
   },
   {
    "company": "Unilever",
    "ats": "workday",
    "slug": "unilever|wd3|Unilever_Experienced_Professionals",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs) (https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs)"
   },
   {
    "company": "Versent",
@@ -558,7 +558,7 @@
    "ats": "ashby",
    "slug": "xero",
    "ok": true,
-   "postings": 88,
+   "postings": 86,
    "error": null
   }
  ],
@@ -679,7 +679,7 @@
    "work_mode": "onsite",
    "role_type": "entry",
    "first_seen": "2026-12-16T09:51:51+00:00",
-   "is_new": true,
+   "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -689,35 +689,6 @@
    "timing": "unknown",
    "flags": [],
    "score": 59
-  },
-  {
-   "id": "remoteok:1138829",
-   "title": "Technical Support Engineer Contract",
-   "company": "CertifyOS",
-   "location": "Remote (Bengaluru)",
-   "url": "https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829",
-   "source": "remoteok",
-   "posted_at": "2026-12-10T00:00:25+00:00",
-   "text": "About CertifyOS \n CertifyOS is building the data infrastructure that powers modern healthcare.\n Today, healthcare organizations rely on fragmented and outdated provider data. This creates unnecessary administrative work, regulatory risk, and higher costs across the system. Weâre solving that problem.\n Our API-first platform automates provider licensing, enrollment, credentialing, and network monitoring by connecting directly to hundreds of primary data sources. We help healthcare organizations maintain accurate, compliant, and reliable provider networks at scale.\n Our vision is simple: One API. One provider ID. Frictionless provider data. \n Weâre backed by leading investors and built by a team with deep experience in provider data systems. At CertifyOS, we value authenticity, accountability, collaboration, results, and openness to feedback. Weâre building a high-ownership team focused on solving real infrastructure problems that impact millions of patients.\n About the role \n This is a 12 month contract role. \n Technical Support is the team that handles everything our operations team can't solve with a process: platform bugs, data that looks wrong, failed file loads, API and integration issues, and access problems on the client and provider portals. When something needs Engineering, we bring it to them already diagnosed.\n We are a small team with a clear direction. An AI triage agent and new automations are taking over the routine work, so the people on this team spend their time on judgment: investigating, fixing and preventing. You will help shape that, by telling the Automation team which patterns to automate next and testing what they build.\n What you will do \n Investigate and resolve \n Own technical tickets from first look to confirmed fix: data discrepancies, platform errors, file and API integration failures, portal access and configuration requests.\n Reproduce issues, query the data, read logs and API responses, and isolate the root cause before you escalate.\n Fix what's in your reach directly, such as configuration, data corrections and bulk updates, following our change and audit rules.\n Keep clients and internal teams updated in clear, plain writing, and meet the response and resolution times we commit to.\n Work with Engineering and Product \n Escalate only what needs a code change, with steps to reproduce, impact, affected records and evidence attached.\n Track escalations to closure, verify the fix in production, and tell the people affected.\n Join incident response when something breaks for many users at once, and write up what happened.\n Prevent the next ticket \n Spot repeat problems in the queue and turn them into fixes, product requests, runbooks or automations.\n Give the Automation team requirements for the triage agent and new automations, test them, and flag where they get it wrong.\n Write and maintain runbooks, known-issue notes and troubleshooting guides so the wider Support team can solve more on its own.\n What success looks like in your first 6 months \n Month 1: You know the platform's main workflows and data model, and you resolve common ticket types on your own.\n Month 3: You handle a full share of the queue within our response and resolution times, and Engineering rarely sends an escalation back to you for more detail.\n Month 6: You own at least one recurring problem end to end and have measurably cut the tickets it creates, through a fix, a runbook or an automation.\n What you will need \n 3+ years in technical support, support engineering or technical operations for a B2B SaaS product.\n Working SQL: you can write joins and aggregations to check whether data is right, without help.\n Hands-on API troubleshooting: reading REST requests and responses, JSON, status codes and auth errors, using tools such as Postman or curl.\n Experience debugging file-based integrations (CSV, SFTP, scheduled loads) and finding where a record went wrong.\n Comfort reading application logs and browser developer tools to na",
-   "origin": "RemoteOK",
-   "where": "remote",
-   "work_mode": "remote",
-   "role_type": "entry",
-   "first_seen": "2026-12-11T11:35:53+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Not from the company's own hiring page",
-    "No warning signs found"
-   ],
-   "category": "cyber",
-   "timing": "long",
-   "flags": [
-    "Asks for 12 months; he's free about 3",
-    "Remote: check he can work from Indonesia or Australia"
-   ],
-   "score": 56
   },
   {
    "id": "smartrecruiters:grab:744000167078009",
@@ -747,20 +718,20 @@
    "score": 49
   },
   {
-   "id": "workday:pwc:767821WD",
-   "title": "FY27 - Associate 1 - Risk Assurance - IT Governance",
-   "company": "PwC (experienced)",
-   "location": "Jakarta",
-   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Jakarta/FY27---Associate-1---Risk-Assurance---IT-Governance_767821WD",
+   "id": "workday:motorolasolutions:R71232",
+   "title": "Pre-Sales Engineer Intern",
+   "company": "Motorola Solutions",
+   "location": "Jakarta, Indonesia",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Jakarta-Indonesia/Pre-Sales-Engineer-Intern_R71232",
    "source": "workday",
-   "posted_at": "2026-11-15T09:52:27+00:00",
+   "posted_at": "2026-12-01T02:30:17+00:00",
    "text": "",
-   "origin": "PwC (experienced)",
+   "origin": "Motorola Solutions",
    "where": "jakarta",
    "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": false,
+   "role_type": "internship",
+   "first_seen": "2026-12-01T10:57:34+00:00",
+   "is_new": true,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -839,7 +810,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 47 days ago"
+    "Posted 48 days ago"
    ],
    "category": "tech",
    "timing": "good",
@@ -887,7 +858,7 @@
    "work_mode": "hybrid",
    "role_type": "internship",
    "first_seen": "2026-12-16T09:51:51+00:00",
-   "is_new": true,
+   "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -899,6 +870,31 @@
     "Asks for 6 months; he's free about 3"
    ],
    "score": 40
+  },
+  {
+   "id": "workday:mastercard:R-296510",
+   "title": "Associate Managing Consultant – Deploy",
+   "company": "Mastercard",
+   "location": "Jakarta, Indonesia (6th Floor)",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Jakarta-Indonesia-6th-Floor/Associate-Managing-Consultant---Deploy_R-296510",
+   "source": "workday",
+   "posted_at": "2026-12-11T02:29:48+00:00",
+   "text": "",
+   "origin": "Mastercard",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-12-14T09:59:54+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 29
   },
   {
    "id": "workable:ajaib:1A67D61CEA",
@@ -1082,38 +1078,13 @@
    "score": 19
   },
   {
-   "id": "workday:pg:R000162235",
-   "title": "P&G Indonesia Management Internship - SALES",
-   "company": "P&G",
-   "location": "JAKARTA GENERAL OFFICE",
-   "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-GENERAL-OFFICE/P-G-Indonesia-Management-Internship---SALES_R000162235",
-   "source": "workday",
-   "posted_at": "2026-11-15T09:51:55+00:00",
-   "text": "",
-   "origin": "P&G",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T14:04:15+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [],
-   "score": 19
-  },
-  {
    "id": "workday:pg:R000162231",
    "title": "P&G Indonesia Management Internship - PRODUCT SUPPLY",
    "company": "P&G",
    "location": "JAKARTA PLANT",
    "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-PLANT/P-G-Indonesia-Management-Internship---PRODUCT-SUPPLY_R000162231",
    "source": "workday",
-   "posted_at": "2026-11-15T09:52:05+00:00",
+   "posted_at": "2026-11-16T02:29:47+00:00",
    "text": "",
    "origin": "P&G",
    "where": "jakarta",
@@ -1138,7 +1109,7 @@
    "location": "JAKARTA PLANT",
    "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-PLANT/PRIMA-Internship-Program_R000160622",
    "source": "workday",
-   "posted_at": "2026-11-19T09:52:14+00:00",
+   "posted_at": "2026-11-20T02:29:57+00:00",
    "text": "",
    "origin": "P&G",
    "where": "jakarta",
@@ -1163,63 +1134,13 @@
    "location": "JAKARTA GENERAL OFFICE",
    "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-GENERAL-OFFICE/PEAKathon-2026---Business-Case-Competition---Management-Internship-Pathway_R000162972",
    "source": "workday",
-   "posted_at": "2026-11-18T09:52:23+00:00",
+   "posted_at": "2026-11-19T02:30:06+00:00",
    "text": "",
    "origin": "P&G",
    "where": "jakarta",
    "work_mode": "onsite",
    "role_type": "internship",
    "first_seen": "2026-11-23T14:04:15+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [],
-   "score": 19
-  },
-  {
-   "id": "workday:pwc:776561WD",
-   "title": "Associate - Advisory Deals - Corporate Valuation Advisory",
-   "company": "PwC (experienced)",
-   "location": "Jakarta",
-   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Jakarta/Associate---Advisory-Deals---Corporate-Valuation-Advisory_776561WD",
-   "source": "workday",
-   "posted_at": "2026-11-26T09:52:16+00:00",
-   "text": "",
-   "origin": "PwC (experienced)",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-11-26T04:10:44+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [],
-   "score": 19
-  },
-  {
-   "id": "workday:pwc:762256WD-1",
-   "title": "Associate - Deals Advisory - Transaction Services",
-   "company": "PwC (experienced)",
-   "location": "Jakarta",
-   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Jakarta/Associate---Deals-Advisory---Transaction-Services_762256WD-1",
-   "source": "workday",
-   "posted_at": "2026-11-15T09:52:47+00:00",
-   "text": "",
-   "origin": "PwC (experienced)",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-11-23T16:46:43+00:00",
    "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
@@ -1415,6 +1336,31 @@
    "score": 14
   },
   {
+   "id": "workday:pg:R000162235",
+   "title": "P&G Indonesia Management Internship - SALES",
+   "company": "P&G",
+   "location": "JAKARTA GENERAL OFFICE",
+   "url": "https://pg.wd5.myworkdayjobs.com/1000/job/JAKARTA-GENERAL-OFFICE/P-G-Indonesia-Management-Internship---SALES_R000162235",
+   "source": "workday",
+   "posted_at": "2026-11-04T00:00:00+00:00",
+   "text": "Job Location \nJAKARTA GENERAL OFFICE \n Job Description \n Do you want to be in the driver's seat, selling our global leading brands? Are you intrigued by the idea of building long-term business relationships with our customers? Would you like to develop and negotiate plans which provide mutual benefit for our shoppers, our customers, and our Company? We want people who can bring their best selves to work every single day as a part of our best-in-class sales organization.\n What we offer: \nAs a Sales Intern, you'll need to be highly motivated, results-oriented, and comfortable in drawing insights from data. For all the work we put into creating the world's leading consumer products, it means nothing if we can't sell them to our customers. You can help us there!\n During three months of internship, you will be externally focused, emphasizing efforts on national key customers and retailers. You'll get an understanding of the customers and shoppers needs. Your contributions to negotiations on prices, assortment, merchandising and promotions will be essential to our success. You'll have to collaborate with the whole customer team to prepare business plans and external negotiations.\n Internship Information \n Our interns are considered the best pipeline of talent for our permanent positions. Based on your performance, you may get full-time job offer from P&G.\n Job Qualifications \n You are 3rd or last-year student. \n You are still an active university student (haven't attended graduation ceremony yet) as of 18th January 2027 \n Committed to do a full-time internship for 3-month/12-week (18th January - 30 April 2027). This duration is extended by 1-week to accommodate the Lebaran holiday.\n Have base analytical thinking for insights-based decision making.\n Born leaders and are passionate to make things happen.\n Have an external focus and a real passion for sales.\n Like to bring creativity & innovation to their work.\n Have strong analytical thinking and skills.\n Collaborate well with diverse groups of people.\n Willing to be relocated.\n About us \n We produce globally recognized brands and we grow the best business leaders in the industry. With a portfolio of trusted brands as diverse as ours, it is paramount our leaders are able to lead with courage the vast array of brands, categories and functions. We serve consumers around the world with one of the strongest portfolios of trusted, quality, leadership brands, including Always®, Ariel®, Gillette®, Head & Shoulders®, Herbal Essences®, Oral-B®, Pampers®, Pantene®, Tampax® and more. Our community includes operations in approximately 70 countries worldwide.\n Visit http://www.pg.com to know more.\n We are an equal opportunity employer and value diversity at our company. We do not discriminate against individuals on the basis of race, color, gender, age, national origin, religion, sexual orientation, gender identity or expression, marital status, citizenship, disability, HIV/AIDS status, or any other legally protected factor.\n Job Schedule \nFull time \n Job Number \nR000162235 \n Job Segmentation \nInternships",
+   "origin": "P&G",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-11-23T14:04:15+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "medium",
+   "ghost_reasons": [
+    "Posted 43 days ago"
+   ],
+   "category": "other",
+   "timing": "good",
+   "flags": [],
+   "score": 14
+  },
+  {
    "id": "smartrecruiters:grab:744000167383609",
    "title": "KAM GrabFood, Associate",
    "company": "Grab",
@@ -1428,7 +1374,7 @@
    "work_mode": "onsite",
    "role_type": "entry",
    "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": true,
+   "is_new": false,
    "reposts": 1,
    "ghost_risk": "medium",
    "ghost_reasons": [
@@ -1455,7 +1401,7 @@
    "work_mode": "hybrid",
    "role_type": "internship",
    "first_seen": "2026-12-16T09:51:51+00:00",
-   "is_new": true,
+   "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -1594,7 +1540,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 57 days ago"
+    "Posted 58 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1646,7 +1592,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 50 days ago"
+    "Posted 51 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1727,7 +1673,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 221 days ago"
+    "Posted 222 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1754,7 +1700,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 40 days ago"
+    "Posted 41 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1808,7 +1754,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 48 days ago"
+    "Posted 49 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1863,7 +1809,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 64 days ago"
+    "Posted 65 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1890,38 +1836,13 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 429 days ago"
+    "Posted 430 days ago"
    ],
    "category": "other",
    "timing": "unknown",
    "flags": [
     "Mentions final-year students or graduates; check eligibility"
    ],
-   "score": 0
-  },
-  {
-   "id": "workday:pwc:65578WD-1",
-   "title": "Associate - IFS - Secretary and Admin (Talent pool)",
-   "company": "PwC (experienced)",
-   "location": "Jakarta",
-   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Jakarta/Associate---IFS---Secretary-and-Admin_65578WD-1",
-   "source": "workday",
-   "posted_at": "2026-11-15T09:52:37+00:00",
-   "text": "",
-   "origin": "PwC (experienced)",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "high",
-   "ghost_reasons": [
-    "Title says talent pool / future openings: likely collecting CVs"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [],
    "score": 0
   },
   {
@@ -1942,7 +1863,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 56 days ago"
+    "Posted 57 days ago"
    ],
    "category": "other",
    "timing": "long",
@@ -2052,6 +1973,15 @@
    "title": "Media Solutions Specialist (Part Time 16-month Contract)",
    "closed_at": "2026-12-14T09:59:54+00:00",
    "url": "https://jobs.smartrecruiters.com/carsales/744000163104419-media-solutions-specialist-part-time-16-month-contract-"
+  },
+  {
+   "ids": [
+    "remoteok:1138829"
+   ],
+   "company": "CertifyOS",
+   "title": "Technical Support Engineer Contract",
+   "closed_at": "2026-12-17T02:29:43+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829"
   },
   {
    "ids": [
@@ -2181,6 +2111,24 @@
   },
   {
    "ids": [
+    "workday:gsk:452660"
+   ],
+   "company": "GSK",
+   "title": "Site Intern - Logistics",
+   "closed_at": "2026-12-17T02:29:43+00:00",
+   "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Indonesia---DKI-Jakarta---Jakarta-Timur/Site-Intern---Logistics_452660"
+  },
+  {
+   "ids": [
+    "workday:gsk:452661"
+   ],
+   "company": "GSK",
+   "title": "Site Intern - Production",
+   "closed_at": "2026-12-17T02:29:43+00:00",
+   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Indonesia---DKI-Jakarta---Jakarta-Timur/Site-Intern---Production_452661"
+  },
+  {
+   "ids": [
     "remoteok:1138770"
    ],
    "company": "HILLSIDE ASSETS LIMITED",
@@ -2199,48 +2147,21 @@
   },
   {
    "ids": [
+    "workday:motorolasolutions:R68934"
+   ],
+   "company": "Motorola Solutions",
+   "title": "Graduate Engineer",
+   "closed_at": "2026-12-06T03:17:05+00:00",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Melbourne-Australia/Graduate-Engineer_R68934"
+  },
+  {
+   "ids": [
     "workday:pg:R000162236"
    ],
    "company": "P&G",
    "title": "P&G Indonesia Management Internship - BRAND",
    "closed_at": "2026-12-03T21:34:59+00:00",
    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/JAKARTA-GENERAL-OFFICE/P-G-Indonesia-Management-Internship---BRAND_R000162236"
-  },
-  {
-   "ids": [
-    "workday:pwc:597136WD"
-   ],
-   "company": "PwC (experienced)",
-   "title": "Associate  - Advisory Deals - Business Recovery Services",
-   "closed_at": "2026-12-16T09:51:51+00:00",
-   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Jakarta/Senior-Associate----Advisory-Deals---Business-Recovery-Services_597136WD"
-  },
-  {
-   "ids": [
-    "workday:pwc:638171WD"
-   ],
-   "company": "PwC (experienced)",
-   "title": "Associate - Consulting - SAP (Talent Pool) - Placement Yogyakarta",
-   "closed_at": "2026-12-16T09:51:51+00:00",
-   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Jakarta/Associate---Consulting---SAP--Talent-Pool----Placement-Yogyakarta_638171WD"
-  },
-  {
-   "ids": [
-    "workday:pwc:456532WD"
-   ],
-   "company": "PwC (experienced)",
-   "title": "Consulting - Associate - Strategy & Operations (Talent Pool)",
-   "closed_at": "2026-12-16T09:51:51+00:00",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Jakarta/ID-FY24---Associate---Strategy---Operations---Talent-Pool_456532WD"
-  },
-  {
-   "ids": [
-    "workday:pwc:512981WD-1"
-   ],
-   "company": "PwC (experienced)",
-   "title": "FY25 - Talent Pool - Consulting - Associate",
-   "closed_at": "2026-12-16T09:51:51+00:00",
-   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Jakarta/FY25---Talent-Pool---Consulting---Associate_512981WD-1"
   },
   {
    "ids": [
