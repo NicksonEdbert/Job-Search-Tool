@@ -1,5 +1,5 @@
 # 1 new opportunity (Jakarta + Melbourne + remote)
 
-- [Pre-Sales Engineer Intern — Motorola Solutions](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Jakarta-Indonesia/Pre-Sales-Engineer-Intern_R71232) · 💻 Tech
+- [Cloud Support Engineer (Analytics) — Amazon Web Services Australia Pty Ltd](https://www.amazon.jobs/en/jobs/10632666/cloud-support-engineer-analytics) · 💻 Tech
 
 Tracker: https://nicksonedbert.github.io/Job-Search-Tool/

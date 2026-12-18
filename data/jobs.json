@@ -1,29 +1,29 @@
 {
- "generated_at": "2026-12-17T02:29:43+00:00",
+ "generated_at": "2026-12-18T01:30:11+00:00",
  "counts": {
-  "postings_scanned": 6881,
-  "internships": 50,
+  "postings_scanned": 6941,
+  "internships": 48,
   "cyber": 2,
-  "tech": 10,
-  "jakarta": 43,
+  "tech": 11,
+  "jakarta": 41,
   "melbourne": 6,
   "remote": 1,
   "by_type": {
-   "internship": 18,
-   "entry": 32,
+   "internship": 12,
+   "entry": 36,
    "student": 0,
    "volunteer": 0
   },
-  "new": 1
+  "new": 2
  },
  "sources": [
   {
    "company": "3M",
    "ats": "workday",
    "slug": "3m|wd1|Search",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://3m.wd1.myworkdayjobs.com/wday/cxs/3m/Search/jobs) (https://3m.wd1.myworkdayjobs.com/wday/cxs/3m/Search/jobs)"
   },
   {
    "company": "99 Group (Rumah123)",
@@ -37,9 +37,9 @@
    "company": "Abbott",
    "ats": "workday",
    "slug": "abbott|wd5|abbottcareers",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://abbott.wd5.myworkdayjobs.com/wday/cxs/abbott/abbottcareers/jobs) (https://abbott.wd5.myworkdayjobs.com/wday/cxs/abbott/abbottcareers/jobs)"
   },
   {
    "company": "Agoda",
@@ -86,7 +86,7 @@
    "ats": "amazon",
    "slug": "amazon",
    "ok": true,
-   "postings": 96,
+   "postings": 93,
    "error": null
   },
   {
@@ -94,7 +94,7 @@
    "ats": "remoteboard",
    "slug": "arbeitnow",
    "ok": true,
-   "postings": 149,
+   "postings": 204,
    "error": null
   },
   {
@@ -118,7 +118,7 @@
    "ats": "greenhouse",
    "slug": "binance",
    "ok": true,
-   "postings": 234,
+   "postings": 235,
    "error": null
   },
   {
@@ -142,7 +142,7 @@
    "ats": "greenhouse",
    "slug": "block",
    "ok": true,
-   "postings": 174,
+   "postings": 173,
    "error": null
   },
   {
@@ -150,7 +150,7 @@
    "ats": "teamtailor",
    "slug": "bobobox",
    "ok": true,
-   "postings": 48,
+   "postings": 49,
    "error": null
   },
   {
@@ -174,7 +174,7 @@
    "ats": "smartrecruiters",
    "slug": "carsales",
    "ok": true,
-   "postings": 4,
+   "postings": 7,
    "error": null
   },
   {
@@ -182,7 +182,7 @@
    "ats": "greenhouse",
    "slug": "cultureamp",
    "ok": true,
-   "postings": 21,
+   "postings": 22,
    "error": null
   },
   {
@@ -190,7 +190,7 @@
    "ats": "greenhouse",
    "slug": "datadog",
    "ok": true,
-   "postings": 400,
+   "postings": 404,
    "error": null
   },
   {
@@ -230,7 +230,7 @@
    "ats": "smartrecruiters",
    "slug": "grab",
    "ok": true,
-   "postings": 419,
+   "postings": 410,
    "error": null
   },
   {
@@ -270,7 +270,7 @@
    "ats": "smartrecruiters",
    "slug": "judobank",
    "ok": true,
-   "postings": 21,
+   "postings": 22,
    "error": null
   },
   {
@@ -286,7 +286,7 @@
    "ats": "lever",
    "slug": "kogan",
    "ok": true,
-   "postings": 18,
+   "postings": 19,
    "error": null
   },
   {
@@ -301,16 +301,16 @@
    "company": "Kyndryl",
    "ats": "workday",
    "slug": "kyndryl|wd5|KyndrylProfessionalCareers",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://kyndryl.wd5.myworkdayjobs.com/wday/cxs/kyndryl/KyndrylProfessionalCareers/jobs) (https://kyndryl.wd5.myworkdayjobs.com/wday/cxs/kyndryl/KyndrylProfessionalCareers/jobs)"
   },
   {
    "company": "Lalamove",
    "ats": "lever",
    "slug": "lalamove",
    "ok": true,
-   "postings": 130,
+   "postings": 133,
    "error": null
   },
   {
@@ -342,7 +342,7 @@
    "ats": "greenhouse",
    "slug": "mongodb",
    "ok": true,
-   "postings": 448,
+   "postings": 450,
    "error": null
   },
   {
@@ -350,7 +350,7 @@
    "ats": "workday",
    "slug": "motorolasolutions|wd5|Careers",
    "ok": true,
-   "postings": 1,
+   "postings": 0,
    "error": null
   },
   {
@@ -366,7 +366,7 @@
    "ats": "lever",
    "slug": "nium",
    "ok": true,
-   "postings": 39,
+   "postings": 40,
    "error": null
   },
   {
@@ -381,9 +381,9 @@
    "company": "P&G",
    "ats": "workday",
    "slug": "pg|wd5|1000",
-   "ok": true,
-   "postings": 4,
-   "error": null
+   "ok": false,
+   "postings": 0,
+   "error": "failed after 3 tries: HTTP 429 (https://pg.wd5.myworkdayjobs.com/wday/cxs/pg/1000/jobs) (https://pg.wd5.myworkdayjobs.com/wday/cxs/pg/1000/jobs)"
   },
   {
    "company": "Pahamify",
@@ -413,9 +413,9 @@
    "company": "Pfizer",
    "ats": "workday",
    "slug": "pfizer|wd1|PfizerCareers",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs) (https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs)"
   },
   {
    "company": "PwC (campus)",
@@ -429,9 +429,9 @@
    "company": "PwC (experienced)",
    "ats": "workday",
    "slug": "pwc|wd3|Global_Experienced_Careers",
-   "ok": false,
-   "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs) (https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs)"
+   "ok": true,
+   "postings": 5,
+   "error": null
   },
   {
    "company": "Reckitt",
@@ -502,7 +502,7 @@
    "ats": "ashby",
    "slug": "sophos",
    "ok": true,
-   "postings": 111,
+   "postings": 113,
    "error": null
   },
   {
@@ -518,7 +518,7 @@
    "ats": "greenhouse",
    "slug": "stripe",
    "ok": true,
-   "postings": 737,
+   "postings": 742,
    "error": null
   },
   {
@@ -541,16 +541,16 @@
    "company": "Visa",
    "ats": "workday",
    "slug": "visa|wd5|Visa",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs) (https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs)"
   },
   {
    "company": "Xendit",
    "ats": "greenhouse",
    "slug": "xendit",
    "ok": true,
-   "postings": 18,
+   "postings": 17,
    "error": null
   },
   {
@@ -558,7 +558,7 @@
    "ats": "ashby",
    "slug": "xero",
    "ok": true,
-   "postings": 86,
+   "postings": 80,
    "error": null
   }
  ],
@@ -587,6 +587,31 @@
    "timing": "unknown",
    "flags": [],
    "score": 69
+  },
+  {
+   "id": "workday:mastercard:R-296510",
+   "title": "Associate Managing Consultant – Deploy",
+   "company": "Mastercard",
+   "location": "Jakarta, Indonesia (6th Floor)",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Jakarta-Indonesia-6th-Floor/Associate-Managing-Consultant---Deploy_R-296510",
+   "source": "workday",
+   "posted_at": "2026-12-10T00:00:00+00:00",
+   "text": "About Mastercard \n Mastercard is a trusted partner for the world’s economies. Across payments, we build, power and secure solutions that move value—from money and data to insights and digital assets, at scale.\n Through our global network, technology and standards, and together with our partners, we connect and empower people, businesses and governments across 200+ countries and territories to participate with confidence, unlock opportunity, and realize their potential. Because realizing potential is priceless.\n Title and Summary \nAssociate Managing Consultant – Deploy \nOverview\nMake an Impact as an Associate Managing Consultant, Deploy is an execution-oriented client facing competency that applies proven, accredited change skills and domain experience to partner with clients and help them drive measurable value by:\n• Delivering new products and strategies to market smoothly and efficiently\n• Successfully implementing complex technology assets and delivering the most challenging transformation programs to create the new business as usual\n• Strengthening client’s internal skills, knowledge and experience in critical areas\n• Transforming client processes and optimizing their management practices\nAll About the Role\nDeploy is a new suite of consulting solutions designed to respond to fast evolving customer needs for execution support, with a dual mission: deployment and value realization over the entire lifetime of major assets. Value realization is a complex task, we can de-risk the entire client/asset journey, from implementation to adoption, usage, and product evolution. This is done through a set of new capabilities focused on expert execution support, that we are bringing in to complement the traditional Advisors areas of strength.\nAs an Associate Managing Consultant, you will manage multiple projects within a portfolio providing efficient and effective coordination of a complex range of activities by clearly defining project team and stakeholder roles and responsibilities that are aligned with the delivery of the expected benefits. You will also ensure effective identification of risks and pro-active solutioning to mitigate risks and impact on timelines.\nAll About You\n• Experience delivering large, complex projects and programs of varying scale in cross-functional, multicultural environments\n• Formally trained in a range of project management and change management methodologies and techniques; accreditation in one or more recognized PM/PMO/Change/Service management methodologies is an advantage\n• Proven ability to plan and manage multi-workstream programs from inception through delivery, providing support, direction, and/or technical expertise to project teams across multiple disciplines and geographies\n• Strong banking domain knowledge or prior experience working within the banking or financial services industry is required, with a solid understanding of banking operations, products, and regulatory considerations\n• Demonstrated ability to build a strong presence within the client organization, extending beyond the immediate boundaries of the program\n• Ability to bring relevant and insightful industry perspectives, ideas, and best practices to key stakeholders within the client organization\n• Strong interpersonal, communication, and presentation skills; able to clearly define scope, timelines, and budgets both verbally and in writing, and to accurately report on issues, risks, progress, and milestones, summarizing insights with sound analysis, options, and credible solutions\n• Ability to handle multiple priorities, work independently, think laterally, and manage competing demands under pressure and resource constraints; capable of performing and articulating cost, benefit, and risk analysis\n• Proven capability to lead, motivate, and develop a team of professionals\nAll About Your Education & Skills\n• Bachelor’s degree or equivalent qualification. Advanced degree or MBA preferred\n• Professional accreditation such as Project Man",
+   "origin": "Mastercard",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-12-14T09:59:54+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "tech",
+   "timing": "good",
+   "flags": [],
+   "score": 62
   },
   {
    "id": "smartrecruiters:grab:744000167077429",
@@ -666,20 +691,20 @@
    "score": 59
   },
   {
-   "id": "amazon:10630482",
-   "title": "Data Center IT Support Engineer, Data Centre Operations",
+   "id": "amazon:10632666",
+   "title": "Cloud Support Engineer (Analytics)",
    "company": "Amazon Web Services Australia Pty Ltd",
    "location": "Melbourne, Victoria, AUS; AU, VIC, Melbourne",
-   "url": "https://www.amazon.jobs/en/jobs/10630482/data-center-it-support-engineer-data-centre-operations",
+   "url": "https://www.amazon.jobs/en/jobs/10632666/cloud-support-engineer-analytics",
    "source": "amazon",
-   "posted_at": "2026-12-16T00:00:00+00:00",
-   "text": "Are you excited about Server and Networking Technology and want to work in the Largest Data Centers in the World? We are looking for skilled Data Center Technicians with a passion for technology to help us expand our data centers to the next level. At Amazon, career progression is part of our environment. We want you to progress, so come and work for the world’s most Customer-centric Company.\nYou will work on installing and troubleshooting the infrastructure that supports the AWS cloud. You will also be responsible to work with logistics and other teams to maintain daily operations. There is never a dull moment as each day presents itself with different challenges.\nData Center Operations designs, installs & maintains the world’s largest Computing Infrastructure. This role is a unique opportunity to work in some of the most advanced data centers in the world. Amazon data centers are large-scale high-density centers where you will be working on changing the face of cloud technology in the region.\nKey job responsibilities\n- Escalation point and technical troubleshooter for all Systems and problems.\n- Deep diving into Linux server issues.\n- Remediation of physical layer outages, both Systems & Network.\n- Remediation or recovery of physical power issues on racks and participate in Data Center power & cooling events.\n- Shift work (4 days on and 4 days off including night shifts on a rotational basis).\n- Install & configure racks of hosts in line with internal SLAs.\n- Triage & resolve trouble tickets for all devices in your region.\n- Physical replacement of server and network device parts.\n- Ensure correct rotation of parts & spares.\n- Enforcing Amazons Security Best Practices.\n- Interact with third party vendors & contractors.\n- Engage with Remote Hands & Eyes in EU Regional Cloudfront POPs.\n- This position also has a physical component requiring the ability to lift & rack equipment using our lifting equipment.\n- It may require working in cramped spaces or in elevated locations while adhering to health & safety guidelines.\n- Candidates must possess a valid driver’s license and their own vehicle to travel between sites.\n - 2+ years of computer hardware troubleshooting and repair experience\n- 1+ years of computer networking experience\n- High school or equivalent diploma - Experience dealing effectively with customers during problem resolution and operating efficiently under pressure\nAcknowledgement of country:\nIn the spirit of reconciliation Amazon acknowledges the Traditional Custodians of country throughout Australia and their connections to land, sea and community. We pay our respect to their elders past and present and extend that respect to all Aboriginal and Torres Strait Islander peoples today.\nIDE statement:\nAmazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.\nOur inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.",
+   "posted_at": "2026-12-17T00:00:00+00:00",
+   "text": "Amazon Web Services (AWS) is the market leader and technology forerunner in the Cloud business. As a member of the AWS Support team you will be at the forefront of this transformational technology, assisting a global list of companies and developers that are taking advantage of a growing set of services and features to run their mission-critical applications. As a Cloud Support Engineer, you will act as the ‘Cloud Ambassador’ across all the cloud products, arming our customers with required tools & tactics to get the most out of their Product and Support investment. \nWould you like to use the latest cloud computing technologies? Do you have an interest in helping customers understand application architectures and integration approaches? Are you familiar with best practices for applications, servers and networks? Do you want to be part of a customer facing technology team helping to ensure the success of AWS as a leading technology organization? \nIf you fit the description, you might be the person we are looking for! We are a group of smart people, passionate about cloud computing, and believe that world class support is critical to customer success.\nKey job responsibilities\nEvery day will bring new and exciting challenges on the job while you: \n- Learn and use groundbreaking technologies. \n- Apply advanced troubleshooting techniques to provide unique solutions to our customers' individual needs. \n- Interact with leading engineers around the world. \n- Partner with AWS teams to help reproduce and resolve customer issues. \n- Leverage your extensive customer support experience to provide feedback to internal AWS teams on how to improve our services. \n- Drive customer communication during critical events. \n- Drive projects that improve support-related processes and our customers’ technical support experience. \n- Write tutorials, how-to videos, and other technical articles for the developer community. \n- Work on critical, highly complex customer problems that may span multiple AWS services. \nA day in the life\n- First and foremost this is a customer support role – in The Cloud. \n- On a typical day, a Support Engineer will be primarily responsible for solving customer’s cases through a variety of customer contact channels which include telephone, email, and web/live chat. You will apply advanced troubleshooting techniques to provide tailored solutions for our customers and drive customer interactions by thoughtfully working with customers to dive deep into the root cause of an issue. \n- Apart from working on a broad spectrum of technical issues, an AWS Support Engineer may also coach/mentor new hires, develop & present training, partner with development teams on complex issues or contact deflection initiatives, participate in new hiring, write tools/script to help the team, or work with leadership on process improvement and strategic initiatives. \n- Career development: We promote advancement opportunities across the organization to help you meet your career goals. \n- Training: We have training programs to help you develop the skills required to be successful in your role. \n- We hire smart people who are keen to build a career with AWS, so we are more interested in the areas that you do know instead of those you haven’t been exposed to yet. \n- Support engineers interested in travel have presented training or participated in focused summits across our sites or at specific AWS events. \n- As we operate on a follow-the-sun model, with Premium Support sites located globally, working hours and days are based on customer demand and may include weekends (on a rotational basis).\n- Hear from our people: https://youtu.be/GC3bWcFFZTo\nAbout the team\nSales, Marketing and Global Services (SMGS)\nAWS Sales, Marketing, and Global Services (SMGS) is responsible for driving revenue, adoption, and growth from the largest and fastest growing small- and mid-market accounts to enterprise-level customers including public sector.\nHybrid Work\nWe value innovation",
    "origin": "Amazon / AWS",
    "where": "melbourne",
    "work_mode": "onsite",
    "role_type": "entry",
-   "first_seen": "2026-12-16T09:51:51+00:00",
-   "is_new": false,
+   "first_seen": "2026-12-18T01:30:11+00:00",
+   "is_new": true,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -718,20 +743,20 @@
    "score": 49
   },
   {
-   "id": "workday:motorolasolutions:R71232",
-   "title": "Pre-Sales Engineer Intern",
-   "company": "Motorola Solutions",
-   "location": "Jakarta, Indonesia",
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Jakarta-Indonesia/Pre-Sales-Engineer-Intern_R71232",
+   "id": "workday:pwc:767821WD",
+   "title": "FY27 - Associate 1 - Risk Assurance - IT Governance",
+   "company": "PwC (experienced)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Jakarta/FY27---Associate-1---Risk-Assurance---IT-Governance_767821WD",
    "source": "workday",
-   "posted_at": "2026-12-01T02:30:17+00:00",
+   "posted_at": "2026-11-17T01:30:52+00:00",
    "text": "",
-   "origin": "Motorola Solutions",
+   "origin": "PwC (experienced)",
    "where": "jakarta",
    "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-12-01T10:57:34+00:00",
-   "is_new": true,
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -810,7 +835,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 48 days ago"
+    "Posted 49 days ago"
    ],
    "category": "tech",
    "timing": "good",
@@ -835,7 +860,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 57 days ago"
+    "Posted 58 days ago"
    ],
    "category": "tech",
    "timing": "good",
@@ -872,31 +897,6 @@
    "score": 40
   },
   {
-   "id": "workday:mastercard:R-296510",
-   "title": "Associate Managing Consultant – Deploy",
-   "company": "Mastercard",
-   "location": "Jakarta, Indonesia (6th Floor)",
-   "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Jakarta-Indonesia-6th-Floor/Associate-Managing-Consultant---Deploy_R-296510",
-   "source": "workday",
-   "posted_at": "2026-12-11T02:29:48+00:00",
-   "text": "",
-   "origin": "Mastercard",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-12-14T09:59:54+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [],
-   "score": 29
-  },
-  {
    "id": "workable:ajaib:1A67D61CEA",
    "title": "Multimedia Designer Intern",
    "company": "Ajaib",
@@ -922,31 +922,6 @@
     "Mentions final-year students or graduates; check eligibility"
    ],
    "score": 27
-  },
-  {
-   "id": "smartrecruiters:grab:744000166578119",
-   "title": "Intern [GIP]- Marketing & Partnership Execution",
-   "company": "Grab",
-   "location": "Manado, Indonesia",
-   "url": "https://jobs.smartrecruiters.com/Grab/744000166578119-intern-gip-marketing-partnership-execution",
-   "source": "smartrecruiters",
-   "posted_at": "2026-12-11T03:50:13+00:00",
-   "text": "Uraian Pekerjaan\nGet to Know the Role \n The role is needed to support increasing execution demands across campus events, office roadshows, community activations, and partnership related socialization activities.\n This intern will help streamline event preparation, on-ground operations, vendor coordination, and lead collection—allowing the core team to focus on strategy and performance optimization.\n Job Description:\n Support offline events & activations\n Coordinate with partners, communities, and campus PICs\n Assist in lead demand generation activities\n Manage booth operations and on-site flow\n Prepare event reports, social media content , and insights.\nKualifikasi\nWhat Essential Skills You Will Need \n Creative on Social Media and Updated what happening in Manado\nInformasi Tambahan\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer our Interns:\n Comprehensive training and personal development programs: You will develop your soft skills and hard skills curated for you\n Mentoring by the Grab Leaders: You will be accompanied by a team of experienced leaders during the internship program\n Government Medical benefit: We have you covered with 3 BPJAMSOSTEK programs\n Engagement and networking activities: You will participate in fun & interactive engagements that not only entertain but also provide valuable networking opportunities\n Balancing personal commitments and life's demands are made easier with our Flex Work arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
-   "origin": "Grab",
-   "where": "indonesia",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-12-11T11:35:53+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [],
-   "score": 24
   },
   {
    "id": "teamtailor:bobobox:6f0e787f-e0c1-4139-ad80-592adad525a4",
@@ -1078,19 +1053,19 @@
    "score": 19
   },
   {
-   "id": "workday:pg:R000162231",
-   "title": "P&G Indonesia Management Internship - PRODUCT SUPPLY",
-   "company": "P&G",
-   "location": "JAKARTA PLANT",
-   "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-PLANT/P-G-Indonesia-Management-Internship---PRODUCT-SUPPLY_R000162231",
+   "id": "workday:pwc:776561WD",
+   "title": "Associate - Advisory Deals - Corporate Valuation Advisory",
+   "company": "PwC (experienced)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Jakarta/Associate---Advisory-Deals---Corporate-Valuation-Advisory_776561WD",
    "source": "workday",
-   "posted_at": "2026-11-16T02:29:47+00:00",
+   "posted_at": "2026-11-27T01:30:42+00:00",
    "text": "",
-   "origin": "P&G",
+   "origin": "PwC (experienced)",
    "where": "jakarta",
    "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T14:04:15+00:00",
+   "role_type": "entry",
+   "first_seen": "2026-11-26T04:10:44+00:00",
    "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
@@ -1103,44 +1078,19 @@
    "score": 19
   },
   {
-   "id": "workday:pg:R000160622",
-   "title": "PRIMA Internship Program",
-   "company": "P&G",
-   "location": "JAKARTA PLANT",
-   "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-PLANT/PRIMA-Internship-Program_R000160622",
+   "id": "workday:pwc:762256WD-1",
+   "title": "Associate - Deals Advisory - Transaction Services",
+   "company": "PwC (experienced)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Jakarta/Associate---Deals-Advisory---Transaction-Services_762256WD-1",
    "source": "workday",
-   "posted_at": "2026-11-20T02:29:57+00:00",
+   "posted_at": "2026-11-17T01:31:14+00:00",
    "text": "",
-   "origin": "P&G",
+   "origin": "PwC (experienced)",
    "where": "jakarta",
    "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T14:04:15+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [],
-   "score": 19
-  },
-  {
-   "id": "workday:pg:R000162972",
-   "title": "PEAKathon 2026 – Business Case Competition & Management Internship Pathway",
-   "company": "P&G",
-   "location": "JAKARTA GENERAL OFFICE",
-   "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-GENERAL-OFFICE/PEAKathon-2026---Business-Case-Competition---Management-Internship-Pathway_R000162972",
-   "source": "workday",
-   "posted_at": "2026-11-19T02:30:06+00:00",
-   "text": "",
-   "origin": "P&G",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T14:04:15+00:00",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
    "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
@@ -1336,31 +1286,6 @@
    "score": 14
   },
   {
-   "id": "workday:pg:R000162235",
-   "title": "P&G Indonesia Management Internship - SALES",
-   "company": "P&G",
-   "location": "JAKARTA GENERAL OFFICE",
-   "url": "https://pg.wd5.myworkdayjobs.com/1000/job/JAKARTA-GENERAL-OFFICE/P-G-Indonesia-Management-Internship---SALES_R000162235",
-   "source": "workday",
-   "posted_at": "2026-11-04T00:00:00+00:00",
-   "text": "Job Location \nJAKARTA GENERAL OFFICE \n Job Description \n Do you want to be in the driver's seat, selling our global leading brands? Are you intrigued by the idea of building long-term business relationships with our customers? Would you like to develop and negotiate plans which provide mutual benefit for our shoppers, our customers, and our Company? We want people who can bring their best selves to work every single day as a part of our best-in-class sales organization.\n What we offer: \nAs a Sales Intern, you'll need to be highly motivated, results-oriented, and comfortable in drawing insights from data. For all the work we put into creating the world's leading consumer products, it means nothing if we can't sell them to our customers. You can help us there!\n During three months of internship, you will be externally focused, emphasizing efforts on national key customers and retailers. You'll get an understanding of the customers and shoppers needs. Your contributions to negotiations on prices, assortment, merchandising and promotions will be essential to our success. You'll have to collaborate with the whole customer team to prepare business plans and external negotiations.\n Internship Information \n Our interns are considered the best pipeline of talent for our permanent positions. Based on your performance, you may get full-time job offer from P&G.\n Job Qualifications \n You are 3rd or last-year student. \n You are still an active university student (haven't attended graduation ceremony yet) as of 18th January 2027 \n Committed to do a full-time internship for 3-month/12-week (18th January - 30 April 2027). This duration is extended by 1-week to accommodate the Lebaran holiday.\n Have base analytical thinking for insights-based decision making.\n Born leaders and are passionate to make things happen.\n Have an external focus and a real passion for sales.\n Like to bring creativity & innovation to their work.\n Have strong analytical thinking and skills.\n Collaborate well with diverse groups of people.\n Willing to be relocated.\n About us \n We produce globally recognized brands and we grow the best business leaders in the industry. With a portfolio of trusted brands as diverse as ours, it is paramount our leaders are able to lead with courage the vast array of brands, categories and functions. We serve consumers around the world with one of the strongest portfolios of trusted, quality, leadership brands, including Always®, Ariel®, Gillette®, Head & Shoulders®, Herbal Essences®, Oral-B®, Pampers®, Pantene®, Tampax® and more. Our community includes operations in approximately 70 countries worldwide.\n Visit http://www.pg.com to know more.\n We are an equal opportunity employer and value diversity at our company. We do not discriminate against individuals on the basis of race, color, gender, age, national origin, religion, sexual orientation, gender identity or expression, marital status, citizenship, disability, HIV/AIDS status, or any other legally protected factor.\n Job Schedule \nFull time \n Job Number \nR000162235 \n Job Segmentation \nInternships",
-   "origin": "P&G",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T14:04:15+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "medium",
-   "ghost_reasons": [
-    "Posted 43 days ago"
-   ],
-   "category": "other",
-   "timing": "good",
-   "flags": [],
-   "score": 14
-  },
-  {
    "id": "smartrecruiters:grab:744000167383609",
    "title": "KAM GrabFood, Associate",
    "company": "Grab",
@@ -1523,31 +1448,6 @@
    "score": 9
   },
   {
-   "id": "smartrecruiters:grab:744000156278269",
-   "title": "Financial, Planning and Analysis Associate",
-   "company": "Grab",
-   "location": "Jakarta, Indonesia",
-   "url": "https://jobs.smartrecruiters.com/Grab/744000156278269-financial-planning-and-analysis-associate",
-   "source": "smartrecruiters",
-   "posted_at": "2026-10-19T10:02:43+00:00",
-   "text": "Job Description\nGet to know the Team \n The FP&A and forecasting team is responsible for the Business Vertical's forecast and budget, including identifying for implementing scenarios, risk and opportunities.\n Get to know the Role \n Oversee the forecasting process, including coordinating input from multiple divisions and departments, and building financial models and templates. You will ensure the delivery of the final budget and forecast, confirmed with all relevant partners. Additionally, it involves managing reporting and performing follow-up analysis to track budget and forecast performance. An important aspect of you will drive company profitability and growth by analyzing revenues, costs, and evaluating new programs and business cases. You will be reporting to Manager and Onsite in Jakarta office.\n The Critical Task you will Perform \n Monitor actual financial results against budgets and forecasts. Analyse the variances, investigate reasons for deviations, and collaborate with relevant partners to make necessary adjustments to forecasts, highlighting potential risks and opportunities. Provide insights to management and partners.\n Be a finance partner to business teams. Work and collaborate with other departments to support the business activities/plans.\n Knowledgeable to communicate financial and operational impact of any changes in Business logic and vice versa.\n Contribute to the month-end closing process by doing desktop review to identify the oddity and help improve the quality of financial data.\n Build financial models to evaluate different scenarios and assess potential impacts on the financial performance.\n Present comprehensive financial reports and presentations.\n Follow up of indicators linked to budget and forecast with relevant departments\n Use budgeting systems, management reporting systems and other financial reporting interfaces towards business\nQualifications\nWhat Essential Skill you will Need \n A bachelor's degree in Accounting, Finance, Economics, Statistics, Industrial Engineering, or a related field.\n Experience minimal 3+ for Financial, Planning & Analysis\n Analytical skills with the ability to find relevant insights from complex data.\n Proficiency in MicrosoftExcel and google sheets. Knowledge on Oracle, EPM, SQL, or Power BI.\n Passionate about learning and exploring new trends in business and finance.\n Present insights to relevant team members.\n Experience in multinational companies, tech consulting, or startups preferred\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For at Grab \n We are committed to building an inclusive and equitable workplace that enables diverse Grabbers to grow and perform at their best. As an equal opportunity employer, we consider all candidates fairly and equally regardless of nationality, ethnicity, religion, age, gender identity, sexual orientation, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
-   "origin": "Grab",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "medium",
-   "ghost_reasons": [
-    "Posted 58 days ago"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [],
-   "score": 6
-  },
-  {
    "id": "lever:kogan:73459c41-5840-4df6-a7d8-816f37d26145",
    "title": "Customer Service Representative - Part Time",
    "company": "Kogan",
@@ -1565,7 +1465,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 75 days ago"
+    "Posted 76 days ago"
    ],
    "category": "other",
    "timing": "good",
@@ -1619,7 +1519,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 41 days ago"
+    "Posted 42 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1646,7 +1546,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 55 days ago"
+    "Posted 56 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1673,7 +1573,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 222 days ago"
+    "Posted 223 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1700,7 +1600,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 41 days ago"
+    "Posted 42 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1727,7 +1627,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 2067 days ago"
+    "Posted 2068 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1754,7 +1654,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 49 days ago"
+    "Posted 50 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1809,12 +1709,39 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 65 days ago"
+    "Posted 66 days ago"
    ],
    "category": "other",
    "timing": "unknown",
    "flags": [
     "Mentions final-year students or graduates; check eligibility"
+   ],
+   "score": 0
+  },
+  {
+   "id": "teamtailor:bobobox:397192c3-74ee-4cd3-b310-e42c89dfdd1e",
+   "title": "Sales Offline Associate",
+   "company": "Bobobox",
+   "location": "Kecamatan Cicendo, Indonesia, Hybrid",
+   "url": "https://bobobox.teamtailor.com/jobs/8127582-sales-offline-associate",
+   "source": "teamtailor",
+   "posted_at": "2026-07-27T11:07:52+07:00",
+   "text": "What you will do: \n As a Sales Offline Associate in Bobobox, you'll be responsible for scouting potential customers to stay in Bobopods in Jakarta and visiting our restaurant in Puncak, Bogor . Not only staying, but also holding an event in Bobocabin, such as a family gathering, a company gathering, a wedding, etc.\n What you will do: \n Ability to collect the leads and offer deals to offline sales segmentation.\n Ensuring every market segmentation under their portfolios is performing to its maximum potential, in accordance with Bobobox target.\n Maintain and manage the offline sales performance.\n Analyze, forecast, and report the performance of their portfolio according to the company's target.\n Maintaining relationships with offline sales partners.\n Coordinate all details for social events (Contract, GEOs, Invoice).\n Communicate event details and requirements with the necessary departments.\n You will fit in this job if you: \n Hold at least a Diploma degree in any major\n Have at least 2 years of working experience in Sales, preferably in the hospitality or event industry\n Have experience in handling and coordinating events (preferred)\n Have an established network of corporate clients and travel agents\n Possess strong interpersonal, communication, and negotiation skills\n Have experience in conducting sales canvassing, particularly in the Jakarta or Bogor area (preferred)\n Are willing to be based in Bandung and travel frequently to Jakarta and Puncak, Bogor (business travel expenses will be covered by the company)",
+   "origin": "Bobobox",
+   "where": "indonesia",
+   "work_mode": "hybrid",
+   "role_type": "entry",
+   "first_seen": "2026-12-18T01:30:11+00:00",
+   "is_new": true,
+   "reposts": 0,
+   "ghost_risk": "high",
+   "ghost_reasons": [
+    "Posted 143 days ago"
+   ],
+   "category": "other",
+   "timing": "good",
+   "flags": [
+    "Asks for 2+ years of experience"
    ],
    "score": 0
   },
@@ -1836,13 +1763,38 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 430 days ago"
+    "Posted 431 days ago"
    ],
    "category": "other",
    "timing": "unknown",
    "flags": [
     "Mentions final-year students or graduates; check eligibility"
    ],
+   "score": 0
+  },
+  {
+   "id": "workday:pwc:65578WD-1",
+   "title": "Associate - IFS - Secretary and Admin (Talent pool)",
+   "company": "PwC (experienced)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Jakarta/Associate---IFS---Secretary-and-Admin_65578WD-1",
+   "source": "workday",
+   "posted_at": "2026-11-17T01:31:03+00:00",
+   "text": "",
+   "origin": "PwC (experienced)",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "high",
+   "ghost_reasons": [
+    "Title says talent pool / future openings: likely collecting CVs"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
    "score": 0
   },
   {
@@ -1863,7 +1815,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 57 days ago"
+    "Posted 58 days ago"
    ],
    "category": "other",
    "timing": "long",
@@ -1919,6 +1871,15 @@
    "title": "Logistics Associate Trainee, MEL Logistics (12-months)",
    "closed_at": "2026-12-15T16:02:44+00:00",
    "url": "https://www.amazon.jobs/en/jobs/10627551/logistics-associate-trainee-mel-logistics-12-months"
+  },
+  {
+   "ids": [
+    "amazon:10630482"
+   ],
+   "company": "Amazon Web Services Australia Pty Ltd",
+   "title": "Data Center IT Support Engineer, Data Centre Operations",
+   "closed_at": "2026-12-18T01:30:11+00:00",
+   "url": "https://www.amazon.jobs/en/jobs/10630482/data-center-it-support-engineer-data-centre-operations"
   },
   {
    "ids": [
@@ -2021,6 +1982,15 @@
   },
   {
    "ids": [
+    "smartrecruiters:grab:744000156278269"
+   ],
+   "company": "Grab",
+   "title": "Financial, Planning and Analysis Associate",
+   "closed_at": "2026-12-18T01:30:11+00:00",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000156278269-financial-planning-and-analysis-associate"
+  },
+  {
+   "ids": [
     "smartrecruiters:grab:744000163097839"
    ],
    "company": "Grab",
@@ -2045,6 +2015,15 @@
    "title": "Intern [GIP] - Creative Marketing, Campaign, & Communications",
    "closed_at": "2026-12-09T06:47:13+00:00",
    "url": "https://jobs.smartrecruiters.com/Grab/744000163097879-intern-gip-creative-marketing-campaign-communications"
+  },
+  {
+   "ids": [
+    "smartrecruiters:grab:744000166578119"
+   ],
+   "company": "Grab",
+   "title": "Intern [GIP]- Marketing & Partnership Execution",
+   "closed_at": "2026-12-18T01:30:11+00:00",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000166578119-intern-gip-marketing-partnership-execution"
   },
   {
    "ids": [
@@ -2156,12 +2135,48 @@
   },
   {
    "ids": [
-    "workday:pg:R000162236"
+    "workday:motorolasolutions:R71232"
    ],
-   "company": "P&G",
-   "title": "P&G Indonesia Management Internship - BRAND",
-   "closed_at": "2026-12-03T21:34:59+00:00",
-   "url": "https://pg.wd5.myworkdayjobs.com/1000/job/JAKARTA-GENERAL-OFFICE/P-G-Indonesia-Management-Internship---BRAND_R000162236"
+   "company": "Motorola Solutions",
+   "title": "Pre-Sales Engineer Intern",
+   "closed_at": "2026-12-18T01:30:11+00:00",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Jakarta-Indonesia/Pre-Sales-Engineer-Intern_R71232"
+  },
+  {
+   "ids": [
+    "workday:pwc:597136WD"
+   ],
+   "company": "PwC (experienced)",
+   "title": "Associate  - Advisory Deals - Business Recovery Services",
+   "closed_at": "2026-12-16T09:51:51+00:00",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Jakarta/Senior-Associate----Advisory-Deals---Business-Recovery-Services_597136WD"
+  },
+  {
+   "ids": [
+    "workday:pwc:638171WD"
+   ],
+   "company": "PwC (experienced)",
+   "title": "Associate - Consulting - SAP (Talent Pool) - Placement Yogyakarta",
+   "closed_at": "2026-12-16T09:51:51+00:00",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Jakarta/Associate---Consulting---SAP--Talent-Pool----Placement-Yogyakarta_638171WD"
+  },
+  {
+   "ids": [
+    "workday:pwc:456532WD"
+   ],
+   "company": "PwC (experienced)",
+   "title": "Consulting - Associate - Strategy & Operations (Talent Pool)",
+   "closed_at": "2026-12-16T09:51:51+00:00",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Jakarta/ID-FY24---Associate---Strategy---Operations---Talent-Pool_456532WD"
+  },
+  {
+   "ids": [
+    "workday:pwc:512981WD-1"
+   ],
+   "company": "PwC (experienced)",
+   "title": "FY25 - Talent Pool - Consulting - Associate",
+   "closed_at": "2026-12-16T09:51:51+00:00",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Jakarta/FY25---Talent-Pool---Consulting---Associate_512981WD-1"
   },
   {
    "ids": [
