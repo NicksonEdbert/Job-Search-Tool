@@ -1,5 +1,5 @@
 # 1 new opportunity (Jakarta + Melbourne + remote)
 
-- [Cloud Support Engineer (Analytics) — Amazon Web Services Australia Pty Ltd](https://www.amazon.jobs/en/jobs/10632666/cloud-support-engineer-analytics) · 💻 Tech
+- [Intern [GIP] - Offensive Security Engineer — Grab](https://jobs.smartrecruiters.com/Grab/744000167800229-intern-gip-offensive-security-engineer) · 🔐 Cyber
 
 Tracker: https://nicksonedbert.github.io/Job-Search-Tool/
