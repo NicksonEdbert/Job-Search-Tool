@@ -1,6 +1,5 @@
-# 2 new opportunities (Jakarta + Melbourne + remote)
+# 1 new opportunity (Jakarta + Melbourne + remote)
 
-- [Junior Technical Writer — Kogan](https://jobs.lever.co/kogan/b954279c-05c8-45ef-ac8e-d92dbe39f8ba) · 💻 Tech
-- [Intern [GIP] - Software Engineer, Android — Grab](https://jobs.smartrecruiters.com/Grab/744000168291669-intern-gip-software-engineer-android) · 💻 Tech · Asks for 6 months; he's free about 3
+- [Pre-Sales Engineer Intern — Motorola Solutions](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Jakarta-Indonesia/Pre-Sales-Engineer-Intern_R71232) · 💻 Tech
 
 Tracker: https://nicksonedbert.github.io/Job-Search-Tool/

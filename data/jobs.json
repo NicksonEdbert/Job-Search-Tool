@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-22T03:21:03+00:00",
+ "generated_at": "2026-12-23T02:25:55+00:00",
  "counts": {
-  "postings_scanned": 6866,
-  "internships": 56,
+  "postings_scanned": 6876,
+  "internships": 54,
   "cyber": 2,
-  "tech": 10,
-  "jakarta": 49,
-  "melbourne": 6,
+  "tech": 11,
+  "jakarta": 46,
+  "melbourne": 7,
   "remote": 1,
   "by_type": {
-   "internship": 24,
-   "entry": 32,
+   "internship": 20,
+   "entry": 34,
    "student": 0,
    "volunteer": 0
   },
-  "new": 5
+  "new": 2
  },
  "sources": [
   {
@@ -46,23 +46,23 @@
    "ats": "greenhouse",
    "slug": "agoda",
    "ok": true,
-   "postings": 296,
+   "postings": 298,
    "error": null
   },
   {
    "company": "AIA",
    "ats": "workday",
    "slug": "aia|wd3|External",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://aia.wd3.myworkdayjobs.com/wday/cxs/aia/External/jobs) (https://aia.wd3.myworkdayjobs.com/wday/cxs/aia/External/jobs)"
   },
   {
    "company": "Airwallex",
    "ats": "ashby",
    "slug": "airwallex",
    "ok": true,
-   "postings": 521,
+   "postings": 522,
    "error": null
   },
   {
@@ -70,7 +70,7 @@
    "ats": "workable",
    "slug": "ajaib",
    "ok": true,
-   "postings": 107,
+   "postings": 100,
    "error": null
   },
   {
@@ -86,7 +86,7 @@
    "ats": "amazon",
    "slug": "amazon",
    "ok": true,
-   "postings": 102,
+   "postings": 100,
    "error": null
   },
   {
@@ -94,7 +94,7 @@
    "ats": "remoteboard",
    "slug": "arbeitnow",
    "ok": true,
-   "postings": 110,
+   "postings": 132,
    "error": null
   },
   {
@@ -118,7 +118,7 @@
    "ats": "greenhouse",
    "slug": "binance",
    "ok": true,
-   "postings": 232,
+   "postings": 234,
    "error": null
   },
   {
@@ -142,7 +142,7 @@
    "ats": "greenhouse",
    "slug": "block",
    "ok": true,
-   "postings": 174,
+   "postings": 176,
    "error": null
   },
   {
@@ -166,7 +166,7 @@
    "ats": "smartrecruiters",
    "slug": "canva",
    "ok": true,
-   "postings": 39,
+   "postings": 36,
    "error": null
   },
   {
@@ -182,7 +182,7 @@
    "ats": "greenhouse",
    "slug": "cultureamp",
    "ok": true,
-   "postings": 21,
+   "postings": 22,
    "error": null
   },
   {
@@ -190,7 +190,7 @@
    "ats": "greenhouse",
    "slug": "datadog",
    "ok": true,
-   "postings": 395,
+   "postings": 392,
    "error": null
   },
   {
@@ -214,7 +214,7 @@
    "ats": "teamtailor",
    "slug": "fuse",
    "ok": true,
-   "postings": 29,
+   "postings": 30,
    "error": null
   },
   {
@@ -230,7 +230,7 @@
    "ats": "smartrecruiters",
    "slug": "grab",
    "ok": true,
-   "postings": 410,
+   "postings": 413,
    "error": null
   },
   {
@@ -246,7 +246,7 @@
    "ats": "workday",
    "slug": "gsk|wd5|GSKCareers",
    "ok": true,
-   "postings": 1,
+   "postings": 0,
    "error": null
   },
   {
@@ -301,16 +301,16 @@
    "company": "Kyndryl",
    "ats": "workday",
    "slug": "kyndryl|wd5|KyndrylProfessionalCareers",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://kyndryl.wd5.myworkdayjobs.com/wday/cxs/kyndryl/KyndrylProfessionalCareers/jobs) (https://kyndryl.wd5.myworkdayjobs.com/wday/cxs/kyndryl/KyndrylProfessionalCareers/jobs)"
+   "error": null
   },
   {
    "company": "Lalamove",
    "ats": "lever",
    "slug": "lalamove",
    "ok": true,
-   "postings": 137,
+   "postings": 142,
    "error": null
   },
   {
@@ -325,33 +325,33 @@
    "company": "Manulife",
    "ats": "workday",
    "slug": "manulife|wd3|MFCJH_Jobs",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://manulife.wd3.myworkdayjobs.com/wday/cxs/manulife/MFCJH_Jobs/jobs) (https://manulife.wd3.myworkdayjobs.com/wday/cxs/manulife/MFCJH_Jobs/jobs)"
+   "error": null
   },
   {
    "company": "Mastercard",
    "ats": "workday",
    "slug": "mastercard|wd1|CorporateCareers",
-   "ok": false,
-   "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs) (https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs)"
+   "ok": true,
+   "postings": 1,
+   "error": null
   },
   {
    "company": "MongoDB",
    "ats": "greenhouse",
    "slug": "mongodb",
    "ok": true,
-   "postings": 448,
+   "postings": 444,
    "error": null
   },
   {
    "company": "Motorola Solutions",
    "ats": "workday",
    "slug": "motorolasolutions|wd5|Careers",
-   "ok": false,
-   "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/Careers/jobs) (https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/Careers/jobs)"
+   "ok": true,
+   "postings": 1,
+   "error": null
   },
   {
    "company": "Ninja Van",
@@ -381,9 +381,9 @@
    "company": "P&G",
    "ats": "workday",
    "slug": "pg|wd5|1000",
-   "ok": true,
-   "postings": 4,
-   "error": null
+   "ok": false,
+   "postings": 0,
+   "error": "failed after 3 tries: HTTP 429 (https://pg.wd5.myworkdayjobs.com/wday/cxs/pg/1000/jobs) (https://pg.wd5.myworkdayjobs.com/wday/cxs/pg/1000/jobs)"
   },
   {
    "company": "Pahamify",
@@ -413,9 +413,9 @@
    "company": "Pfizer",
    "ats": "workday",
    "slug": "pfizer|wd1|PfizerCareers",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs) (https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs)"
   },
   {
    "company": "PwC (campus)",
@@ -454,7 +454,7 @@
    "ats": "remoteboard",
    "slug": "remoteok",
    "ok": true,
-   "postings": 2,
+   "postings": 1,
    "error": null
   },
   {
@@ -494,7 +494,7 @@
    "ats": "smartrecruiters",
    "slug": "seek",
    "ok": true,
-   "postings": 55,
+   "postings": 54,
    "error": null
   },
   {
@@ -502,7 +502,7 @@
    "ats": "ashby",
    "slug": "sophos",
    "ok": true,
-   "postings": 108,
+   "postings": 109,
    "error": null
   },
   {
@@ -518,16 +518,16 @@
    "ats": "greenhouse",
    "slug": "stripe",
    "ok": true,
-   "postings": 732,
+   "postings": 726,
    "error": null
   },
   {
    "company": "Unilever",
    "ats": "workday",
    "slug": "unilever|wd3|Unilever_Experienced_Professionals",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs) (https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs)"
   },
   {
    "company": "Versent",
@@ -602,7 +602,7 @@
    "work_mode": "onsite",
    "role_type": "entry",
    "first_seen": "2026-12-22T03:21:03+00:00",
-   "is_new": true,
+   "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -641,6 +641,31 @@
    "score": 64
   },
   {
+   "id": "workday:mastercard:R-296510",
+   "title": "Associate Managing Consultant – Deploy",
+   "company": "Mastercard",
+   "location": "Jakarta, Indonesia (6th Floor)",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Jakarta-Indonesia-6th-Floor/Associate-Managing-Consultant---Deploy_R-296510",
+   "source": "workday",
+   "posted_at": "2026-12-10T00:00:00+00:00",
+   "text": "About Mastercard \n Mastercard is a trusted partner for the world’s economies. Across payments, we build, power and secure solutions that move value—from money and data to insights and digital assets, at scale.\n Through our global network, technology and standards, and together with our partners, we connect and empower people, businesses and governments across 200+ countries and territories to participate with confidence, unlock opportunity, and realize their potential. Because realizing potential is priceless.\n Title and Summary \nAssociate Managing Consultant – Deploy \nOverview\nMake an Impact as an Associate Managing Consultant, Deploy is an execution-oriented client facing competency that applies proven, accredited change skills and domain experience to partner with clients and help them drive measurable value by:\n• Delivering new products and strategies to market smoothly and efficiently\n• Successfully implementing complex technology assets and delivering the most challenging transformation programs to create the new business as usual\n• Strengthening client’s internal skills, knowledge and experience in critical areas\n• Transforming client processes and optimizing their management practices\nAll About the Role\nDeploy is a new suite of consulting solutions designed to respond to fast evolving customer needs for execution support, with a dual mission: deployment and value realization over the entire lifetime of major assets. Value realization is a complex task, we can de-risk the entire client/asset journey, from implementation to adoption, usage, and product evolution. This is done through a set of new capabilities focused on expert execution support, that we are bringing in to complement the traditional Advisors areas of strength.\nAs an Associate Managing Consultant, you will manage multiple projects within a portfolio providing efficient and effective coordination of a complex range of activities by clearly defining project team and stakeholder roles and responsibilities that are aligned with the delivery of the expected benefits. You will also ensure effective identification of risks and pro-active solutioning to mitigate risks and impact on timelines.\nAll About You\n• Experience delivering large, complex projects and programs of varying scale in cross-functional, multicultural environments\n• Formally trained in a range of project management and change management methodologies and techniques; accreditation in one or more recognized PM/PMO/Change/Service management methodologies is an advantage\n• Proven ability to plan and manage multi-workstream programs from inception through delivery, providing support, direction, and/or technical expertise to project teams across multiple disciplines and geographies\n• Strong banking domain knowledge or prior experience working within the banking or financial services industry is required, with a solid understanding of banking operations, products, and regulatory considerations\n• Demonstrated ability to build a strong presence within the client organization, extending beyond the immediate boundaries of the program\n• Ability to bring relevant and insightful industry perspectives, ideas, and best practices to key stakeholders within the client organization\n• Strong interpersonal, communication, and presentation skills; able to clearly define scope, timelines, and budgets both verbally and in writing, and to accurately report on issues, risks, progress, and milestones, summarizing insights with sound analysis, options, and credible solutions\n• Ability to handle multiple priorities, work independently, think laterally, and manage competing demands under pressure and resource constraints; capable of performing and articulating cost, benefit, and risk analysis\n• Proven capability to lead, motivate, and develop a team of professionals\nAll About Your Education & Skills\n• Bachelor’s degree or equivalent qualification. Advanced degree or MBA preferred\n• Professional accreditation such as Project Man",
+   "origin": "Mastercard",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-12-14T09:59:54+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "tech",
+   "timing": "good",
+   "flags": [],
+   "score": 62
+  },
+  {
    "id": "smartrecruiters:grab:744000167077429",
    "title": "Associate Data Analyst",
    "company": "Grab",
@@ -663,7 +688,7 @@
    "category": "tech",
    "timing": "unknown",
    "flags": [],
-   "score": 59
+   "score": 54
   },
   {
    "id": "smartrecruiters:BoschGroup:744000166550129",
@@ -689,6 +714,31 @@
    "timing": "unknown",
    "flags": [],
    "score": 54
+  },
+  {
+   "id": "workday:motorolasolutions:R71232",
+   "title": "Pre-Sales Engineer Intern",
+   "company": "Motorola Solutions",
+   "location": "Jakarta, Indonesia",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Jakarta-Indonesia/Pre-Sales-Engineer-Intern_R71232",
+   "source": "workday",
+   "posted_at": "2026-11-30T00:00:00+00:00",
+   "text": "Company Overview \n At Motorola Solutions, we believe that everything starts with our people. We’re a global close-knit community, united by the relentless pursuit to help keep people safer everywhere. We build and connect technologies to help protect people, property and places. Our solutions foster the collaboration that’s critical for safer communities, safer schools, safer hospitals, safer businesses, and ultimately, safer nations. Connect with a career that matters, and help us build a safer future.\n Department Overview \nThis position will be based in Jakarta, Indonesia.\nYou will be an integral part of the pre-sales engineering team providing technical and engineering support to the sales team and Motorola appointed distributors across Indonesia. You will develop, design, evaluate, and/or modify systems consistent with customer and regulatory requirements. You will develop system architecture, and ensure the integrity of the architecture / design. \nJob Description\n You will work closely with the sales organizations and provide engineering support including:\n Providing technical advice on communications systems and products;\n Providing technical consultative advice to customers and distributor;\n Developing professional quality engineering responses for proposals and tenders;\n Conducting technical presentations and training​\n Be responsible for the design, planning and engineering Two-way Radio communications system infrastructure solutions for state wide, local, commercial and public safety markets. These solutions include the VHF, UHF and 800MHz based advanced two-way radio systems, trunking radio systems, digital radio systems (APCO, TETRA & MotoTRBO), Communications Control Centers, Signaling & Remote Control Systems, Wireless Mobile Data Systems, Customized Computer Aided Dispatching Systems and Solutions.\n Identify and work with potential local vendors to develop unique software application related solutions such as Computer Aided Dispatching (CAD), Automatic Vehicle Location System AVLS, Voice and Data Recording, Messaging System, Network Management System, etc. \n Develop strong in-depth vertical market knowledge (transportation, public safety, utility, etc) so that unique solutions can be developed from our standard core platform offering for each of the market.\n Provide technical advice for existing systems and/or product updates and expansion\nBasic Requirements\n Bachelor's Degree or Professional Degree in Engineering (Electrical / Electronic) or equivalent course.  \n Have good spoken and written communications skills in English and Bahasa Indonesia.  Good interpersonal skills.  \n Must be team-focused and highly self-motivated with a desire to explore new approaches and technology \n Possess good project management skill set and be able to work independently on assigned projects.  \n Be willing to travel within Indonesia occasionally. Business related travel expenses will be reimbursed.\n An undergraduate who are seeking for internship \n Preference will be given to those with project implementation and RF engineering experience in the areas of design and planning radio communications.  \nTravel Requirements\nNone \nRelocation Provided\nNone \nPosition Type\nIntern \n Referral Payment Plan\nNo \n EEO Statement \n Motorola Solutions is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion or belief, sex, sexual orientation, gender identity, national origin, disability, veteran status or any other legally-protected characteristic.  \n We are proud of our people-first and community-focused culture, empowering every Motorolan to be their most authentic self and to do their best work to deliver on the promise of a safer world. If you’d like to join our team but feel that you don’t quite meet all of the preferred skills, we’d still love to hear why you think you’d be a great addition to our team.",
+   "origin": "Motorola Solutions",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-12-01T10:57:34+00:00",
+   "is_new": true,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "tech",
+   "timing": "unknown",
+   "flags": [],
+   "score": 49
   },
   {
    "id": "successfactors:careers.ey.com:1073580001",
@@ -758,7 +808,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 53 days ago"
+    "Posted 54 days ago"
    ],
    "category": "tech",
    "timing": "good",
@@ -779,7 +829,7 @@
    "work_mode": "onsite",
    "role_type": "internship",
    "first_seen": "2026-12-22T03:21:03+00:00",
-   "is_new": true,
+   "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -820,33 +870,6 @@
    "score": 40
   },
   {
-   "id": "workday:pg:R000160622",
-   "title": "PRIMA Internship Program",
-   "company": "P&G",
-   "location": "JAKARTA PLANT",
-   "url": "https://pg.wd5.myworkdayjobs.com/1000/job/JAKARTA-PLANT/PRIMA-Internship-Program_R000160622",
-   "source": "workday",
-   "posted_at": "2026-11-19T00:00:00+00:00",
-   "text": "Job Location \nJAKARTA PLANT \n Job Description \n Are you ready to develop new skills by mastering the latest production technology for the world’s biggest brands? We invite you to join PRIMA (Plant Technician Ready Makers Academy) Internship Program at PT Procter & Gamble Operations Indonesia.\n This program is designed to equip aspiring plant technicians like you with the essential skills, knowledge, and hands-on experience required for success career in the industry. At P&G, we are committed to investing in and nurturing talented individuals, providing invaluable theoretical and practical experiences right within our plant.\n As a participant in the PRIMA program, you will gain extensive work competencies through a balanced approach: 70% hands-on experience in production operations, 20% guided mentorship from the experts, and 10% engaging classroom training and workshop. You will immerse yourself in P&G’s high standards and methods, enhancing your capabilities and preparing you for future challenges. Plus, you will have the opportunity to lead impactful projects that directly contribute to our business objectives.\n Are you ready to take on this challenge? \n You may be placed in one of the packing or making operations. Your mission will include:\n Supporting the operation as an area operator while following high standards of P&G Jakarta Plant's Foundation (safety, quality, stewardship, and citizenship) to deliver the perfect quality product to our consumers and maintain high performance of production lines\n Contributing to the daily management system\n Leading one or more key projects aimed at eliminating losses in operations\n Job Qualifications \n We are seeking candidates who possess the following qualification and we will prioritize the candidate from Karawang City. \n Willingness to complete a 1-year PRIMA program\n Willingness to follow rotating shift schedule at Jakarta Plant\n Currently enrolled in the penultimate year of a diploma program or a recent graduate in Electrical Engineering, Mechanical Engineering, or Mechatronic Engineering\n Strong academic performance (minimum GPA of 3.2 out of 4.0)\n Active participation in campus activities or external organization\n Proficient in English (writing, reading, and speaking)\n Computer literacy\n Willingness to be based at PT P&G Operations Indonesia in the Karawang Industrial Area, West Java\n ABOUT US \n We produce globally recognized brands and we grow the best business leaders in the industry. With a portfolio of trusted brands as diverse as ours, it is paramount our leaders are able to lead with courage the vast array of brands, categories and functions. We serve consumers around the world with one of the strongest portfolios of trusted, quality, leadership brands, including Always®, Ariel®, Gillette®, Head & Shoulders®, Herbal Essences®, Oral-B®, Pampers®, Pantene®, Tampax® and more. Our community includes operations in approximately 70 countries worldwide.\n Visit http://www.pg.com to know more.\n Our consumers are diverse and our talents - internally - mirror this diversity to best serve it. That is why we’re committed to building a winning culture based on Inclusion and our ideal candidate is passionate about the same principle: you will join our daily effort of being “in touch” so we craft brands and products to improve the lives of the world’s consumers now and in the future. We want you to inspire us with your unrivaled ideas.\n We are committed to providing equal opportunities in employment. We do not discriminate against individuals on the basis of race, color, gender, age, national origin, religion, sexual orientation, gender identity or expression, marital status, citizenship, disability, veteran status, HIV/AIDS status, or any other legally protected factor.\n Job Schedule \nFull time \n Job Number \nR000160622 \n Job Segmentation \nPlant Technicians",
-   "origin": "P&G",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T14:04:15+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "medium",
-   "ghost_reasons": [
-    "Posted 33 days ago"
-   ],
-   "category": "tech",
-   "timing": "unknown",
-   "flags": [
-    "Mentions final-year students or graduates; check eligibility"
-   ],
-   "score": 36
-  },
-  {
    "id": "lever:kogan:ef7bc25b-2238-468b-a48a-d335bbe9b1d2",
    "title": "Graduate Product Tester",
    "company": "Kogan",
@@ -864,7 +887,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 62 days ago"
+    "Posted 63 days ago"
    ],
    "category": "tech",
    "timing": "good",
@@ -899,19 +922,19 @@
    "score": 29
   },
   {
-   "id": "workday:gsk:453123",
-   "title": "Site Intern - Quality",
-   "company": "GSK",
-   "location": "Indonesia - DKI Jakarta - Jakarta Timur",
-   "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Indonesia---DKI-Jakarta---Jakarta-Timur/Site-Intern---Quality_453123",
-   "source": "workday",
-   "posted_at": "2026-12-19T03:21:27+00:00",
-   "text": "",
-   "origin": "GSK",
-   "where": "jakarta",
+   "id": "amazon:10636261",
+   "title": "Logistics Associate, AWS Logistics Services",
+   "company": "Amazon Corporate Services Pty Ltd",
+   "location": "Melbourne, Victoria, AUS; AU, VIC, Melbourne",
+   "url": "https://www.amazon.jobs/en/jobs/10636261/logistics-associate-aws-logistics-services",
+   "source": "amazon",
+   "posted_at": "2026-12-23T00:00:00+00:00",
+   "text": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we’re the people who keep the cloud running. We support all AWS data centers and all of the servers, storage, networking, power, and cooling equipment that ensure our customers have continual access to the innovation they rely on. We work on the most challenging problems, with thousands of variables impacting the supply chain — and we’re looking for talented people who want to help.\nYou’ll join a diverse team of software, hardware, and network engineers, supply chain specialists, security experts, operations managers, and other vital roles. You’ll collaborate with people across AWS to help us deliver the highest standards for safety and security while providing seemingly infinite capacity at the lowest possible cost for our customers. And you’ll experience an inclusive culture that welcomes bold ideas and empowers you to own them to completion.\nLogistics Specialists play a vital role in the success of Amazon Web Services by providing the right part, in the right place at the right time. Your contribution to this success would be maintaining the onsite parts room in AWS Data Centers, by managing the custody of computer hardware through their entire lifecycle. This involves receiving parts, safely storing parts, picking and delivering parts to hardware technicians, cycle counts, and shipping faulty hardware back to the vendor.\nYou will work closely with Data Centre Operations and Engineering teams to ensure reliable functioning and repair activities to support our customers, while adhering to our operational tenants of safety, security and availability.\nKey job responsibilities\n- Maintaining inventory to ensure that proper stock levels are managed to support build and repair activities.\n- Physically receiving and issuing out of parts as needed for internal customers.\n- Loading, unloading and transporting parts between different sites.\n- Keeping accurate stock records for all items within our care through physical cycle counts.\n- Maintaining the safety, organization, and cleanliness of all workspaces using Amazon 7S principles\nTravel:\n- The role may require the successful candidate to travel to other sites in the in the Melbourne metro area to assist in conducting cycle counts, receiving stock into the inventory control system, replenishing stock and returning defective stock. Travel between sites will require own transport, all travel related costs will be reimbursed.\nPhysical / Environmental Demands:\n- Amazon Operates with a principle of safety first. With this principle, we take significant care to ensure all employees operate in a safe manner and have appropriate tools to support them in undertaking their roles safely. The activities below are required with the safety principle applied.\n- Loading and unloading shipments.\n- Standing, sitting, and walking (including stairs) for prolonged periods of time.\n- Willing and able to frequently push, pull, squat, bend and kneel.\n- Reach and stretch to position equipment and fixtures while maintaining balance.\n- Push or pull heavy objects of up to 16kg into position and participate in group lifts of 20kg or more.\n- Coordinate body movements when using tools or equipment.\n- Work with and/or around moving mechanical parts.\n- Work in an office and warehouse environment where the noise level is low to moderate.\nA day in the life\nThe MEL Data Center Logistics team, supports infrastructure deployment across Melbourne's data center cluster. We manage the end-to-end logistics lifecycle — receiving, ingesting, inventory management, and cycle count accuracy — ensuring critical components are available to keep builds on track. Our culture is built on ownership, continuous learning, and bias for action. We've developed a structured training program that accelerates on boarding and equips new members to contribute quickly. Operating across multiple MEL sites, we embrace st",
+   "origin": "Amazon / AWS",
+   "where": "melbourne",
    "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-12-22T03:21:03+00:00",
+   "role_type": "entry",
+   "first_seen": "2026-12-23T02:25:55+00:00",
    "is_new": true,
    "reposts": 0,
    "ghost_risk": "low",
@@ -921,33 +944,6 @@
    "category": "other",
    "timing": "unknown",
    "flags": [],
-   "score": 29
-  },
-  {
-   "id": "successfactors:jobs.sea.deloitte.com:1371627266",
-   "title": "SR&T Intern, M&A Transaction Diligence, Execution & Rpt - ID",
-   "company": "Deloitte (SEA)",
-   "location": "Jakarta, ID",
-   "url": "https://jobs.sea.deloitte.com/job/Jakarta-SR&T-Intern%2C-M&A-Transaction-Diligence%2C-Execution-&-Rpt-ID/1371627266/",
-   "source": "successfactors",
-   "posted_at": null,
-   "text": "Title: SR&T Intern, M&A Transaction Diligence, Execution & Rpt\n Are you ready to unleash your potential? \n At Deloitte, our purpose is to make an impact that matters for our clients, our people, and the communities we serve.\n We believe we have a responsibility to be a force for good, and WorldImpact is our portfolio of initiatives focused on making a tangible impact on society’s biggest challenges and creating a better future. We strive to advise clients on how to deliver purpose-led growth and embed more equitable, inclusive as well as sustainable business practices.\n Hence, we seek talented individuals driven to excel and innovate, working together to achieve our shared goals.\n We are committed to creating positive work experiences that foster a culture of respect and inclusion, where diverse perspectives are celebrated, and everyone is recognised for their contributions.\n Ready to unleash your potential with us? Join the winning team now!\n Work you will do \n Deloitte is growing its Strategy, Risk, and Transaction (SR&T) – Mergers & Acquisitions (M&A) practice in Southeast Asia. We work with senior executives of our clients on shareholder value, inorganic growth, and portfolio rationalization by offering financial, M&A, and debt & equity advice. Use deep analytics and AI to align deal strategy with corporate goals, maximize benefits, and support integrations, separations, and transformation.\n The Transaction Diligence, Execution & Reporting team offers buy-side and sell-side diligence to help corporate, private equity, and government clients assess targets, identify risks, and inform price negotiations to maximize value during integrations or separations. For acquisitions, it identifies cost and growth synergy opportunities to support post-deal synergy goals. For divestitures, it helps sellers understand risks, preserve transaction value, and explore value-creation and non-complementary synergies with the remaining organization.\n You will work alongside our clients to bring a rigorous, evidence based analytical capability to help them solve pressing and complex issues. This includes revealing insight and delivering value through pragmatic and actionable recommendations. You will have the opportunity to work collaboratively with our clients to understand the forces that are driving change, identifying opportunities and develop solutions across the whole organization.\n The nature of the work we do includes:\n Actively participate and work with the team in client engagements.\n Review financial documents and analyze financial data.\n Prepare presentations and reports.\n Contribute to the development of client proposals and business development activities.\n Perform administrative tasks as needed to support project teams.\n Your role as a team member: \n At Deloitte, we believe in the importance of empowering our people to be leaders at all levels. We expect our people to embrace and live our purpose and shared values, challenging themselves everyday to identify issues that are most important to our clients, our people and the communities, and to make an impact that matters. In addition to living our purpose, Interns across our Firm are expected to:\n Understand objectives for stakeholders, clients and Deloitte whilst aligning own performance to objectives and sets personal priorities.\n Develop themselves by actively seeking opportunities for growth, shares knowledge and experiences with others, and acts as a strong brand ambassador.\n Seek opportunities to challenge themselves, collaborate with others to deliver and takes accountability for results.\n Build relationships and communicates effectively in order to positively influence peers and stakeholders.\n Work effectively in diverse teams within a highly inclusive team culture where everyone is supported, respected and recognized for their contribution.\n Requirements \n Current students who will have graduated or completed an accredited university degree.\n Graduates who have completed a",
-   "origin": "Deloitte (SEA)",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-12-14T09:59:54+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [
-    "Mentions final-year students or graduates; check eligibility"
-   ],
    "score": 29
   },
   {
@@ -964,7 +960,7 @@
    "work_mode": "onsite",
    "role_type": "internship",
    "first_seen": "2026-12-22T03:21:03+00:00",
-   "is_new": true,
+   "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -991,7 +987,7 @@
    "work_mode": "onsite",
    "role_type": "internship",
    "first_seen": "2026-12-22T03:21:03+00:00",
-   "is_new": true,
+   "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -1000,6 +996,33 @@
    "category": "other",
    "timing": "unknown",
    "flags": [],
+   "score": 24
+  },
+  {
+   "id": "successfactors:jobs.sea.deloitte.com:1371627266",
+   "title": "SR&T Intern, M&A Transaction Diligence, Execution & Rpt - ID",
+   "company": "Deloitte (SEA)",
+   "location": "Jakarta, ID",
+   "url": "https://jobs.sea.deloitte.com/job/Jakarta-SR&T-Intern%2C-M&A-Transaction-Diligence%2C-Execution-&-Rpt-ID/1371627266/",
+   "source": "successfactors",
+   "posted_at": null,
+   "text": "Title: SR&T Intern, M&A Transaction Diligence, Execution & Rpt\n Are you ready to unleash your potential? \n At Deloitte, our purpose is to make an impact that matters for our clients, our people, and the communities we serve.\n We believe we have a responsibility to be a force for good, and WorldImpact is our portfolio of initiatives focused on making a tangible impact on society’s biggest challenges and creating a better future. We strive to advise clients on how to deliver purpose-led growth and embed more equitable, inclusive as well as sustainable business practices.\n Hence, we seek talented individuals driven to excel and innovate, working together to achieve our shared goals.\n We are committed to creating positive work experiences that foster a culture of respect and inclusion, where diverse perspectives are celebrated, and everyone is recognised for their contributions.\n Ready to unleash your potential with us? Join the winning team now!\n Work you will do \n Deloitte is growing its Strategy, Risk, and Transaction (SR&T) – Mergers & Acquisitions (M&A) practice in Southeast Asia. We work with senior executives of our clients on shareholder value, inorganic growth, and portfolio rationalization by offering financial, M&A, and debt & equity advice. Use deep analytics and AI to align deal strategy with corporate goals, maximize benefits, and support integrations, separations, and transformation.\n The Transaction Diligence, Execution & Reporting team offers buy-side and sell-side diligence to help corporate, private equity, and government clients assess targets, identify risks, and inform price negotiations to maximize value during integrations or separations. For acquisitions, it identifies cost and growth synergy opportunities to support post-deal synergy goals. For divestitures, it helps sellers understand risks, preserve transaction value, and explore value-creation and non-complementary synergies with the remaining organization.\n You will work alongside our clients to bring a rigorous, evidence based analytical capability to help them solve pressing and complex issues. This includes revealing insight and delivering value through pragmatic and actionable recommendations. You will have the opportunity to work collaboratively with our clients to understand the forces that are driving change, identifying opportunities and develop solutions across the whole organization.\n The nature of the work we do includes:\n Actively participate and work with the team in client engagements.\n Review financial documents and analyze financial data.\n Prepare presentations and reports.\n Contribute to the development of client proposals and business development activities.\n Perform administrative tasks as needed to support project teams.\n Your role as a team member: \n At Deloitte, we believe in the importance of empowering our people to be leaders at all levels. We expect our people to embrace and live our purpose and shared values, challenging themselves everyday to identify issues that are most important to our clients, our people and the communities, and to make an impact that matters. In addition to living our purpose, Interns across our Firm are expected to:\n Understand objectives for stakeholders, clients and Deloitte whilst aligning own performance to objectives and sets personal priorities.\n Develop themselves by actively seeking opportunities for growth, shares knowledge and experiences with others, and acts as a strong brand ambassador.\n Seek opportunities to challenge themselves, collaborate with others to deliver and takes accountability for results.\n Build relationships and communicates effectively in order to positively influence peers and stakeholders.\n Work effectively in diverse teams within a highly inclusive team culture where everyone is supported, respected and recognized for their contribution.\n Requirements \n Current students who will have graduated or completed an accredited university degree.\n Graduates who have completed a",
+   "origin": "Deloitte (SEA)",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-12-14T09:59:54+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [
+    "Mentions final-year students or graduates; check eligibility"
+   ],
    "score": 24
   },
   {
@@ -1133,58 +1156,6 @@
    "flags": [
     "Mentions final-year students or graduates; check eligibility"
    ],
-   "score": 19
-  },
-  {
-   "id": "teamtailor:fuse:3283f2b7-414d-4bd6-8a65-534eb649546d",
-   "title": "Health Insurance Claims Intern",
-   "company": "Fuse",
-   "location": "Jakarta Selatan, Indonesia",
-   "url": "https://careers.fuse.co.id/jobs/8878654-health-insurance-claims-intern",
-   "source": "teamtailor",
-   "posted_at": "2026-12-14T12:56:44+07:00",
-   "text": "About the Role\n We are looking for a detail-oriented and proactive Health Insurance Claims Intern to join our Corporate & Retail team at FUSE.\n In this role, you will support daily claims administration, manage claim documentation, and coordinate with healthcare providers, insurance partners, and internal teams to ensure timely and accurate claims processing.\n This is a great opportunity to gain hands-on experience in health insurance operations and develop a deeper understanding of the insurance claims process.\n What You’ll Do\n Support the Claims Team in daily administrative and operational activities.\n Assist in collecting, reviewing, and organizing claim documents to ensure completeness and accuracy.\n Coordinate with hospitals, clinics, insurance partners, clients, and internal teams regarding claim-related matters.\n Monitor claim progress and follow up on pending claims and outstanding documents.\n Maintain and update claim records, databases, and tracking reports accurately and regularly.\n Assist in preparing claim reports, correspondence, and other supporting documentation.\n Support the team in responding to client inquiries and providing timely claim status updates.\n Ensure proper documentation and confidentiality of client and medical information.\n What We’re Looking For\n Minimum Diploma (D3) in any major, preferably in Insurance, Nursing, Public Health, Health Administration, or other medical-related fields.\n 1–3 years of relevant experience in insurance claims, healthcare, or administration.\n Previous internship experience in insurance companies, insurance brokers, Third-Party Administrators (TPAs), hospitals, or other healthcare institutions is a plus.\n Basic understanding of health insurance, claims processes, or medical terminology is highly preferred.\n Proficient in Microsoft Office, particularly Excel, Word, and PowerPoint.\n Strong communication and interpersonal skills.\n Detail-oriented, organized, and able to manage multiple tasks effectively.\n Able to work independently and collaboratively within a team.\n Willing to learn and committed to a three-month assignment in Jakarta.",
-   "origin": "Fuse",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-12-14T09:59:54+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [
-    "Asks for 3+ years of experience"
-   ],
-   "score": 19
-  },
-  {
-   "id": "workday:pg:R000162972",
-   "title": "PEAKathon 2026 – Business Case Competition & Management Internship Pathway",
-   "company": "P&G",
-   "location": "JAKARTA GENERAL OFFICE",
-   "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-GENERAL-OFFICE/PEAKathon-2026---Business-Case-Competition---Management-Internship-Pathway_R000162972",
-   "source": "workday",
-   "posted_at": "2026-11-21T03:21:08+00:00",
-   "text": "",
-   "origin": "P&G",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T14:04:15+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [],
    "score": 19
   },
   {
@@ -1367,33 +1338,6 @@
    "score": 15
   },
   {
-   "id": "smartrecruiters:grab:744000165695350",
-   "title": "Associate, GrabMart Merchant Marketing",
-   "company": "Grab",
-   "location": "Jakarta, Indonesia",
-   "url": "https://jobs.smartrecruiters.com/Grab/744000165695350-associate-grabmart-merchant-marketing",
-   "source": "smartrecruiters",
-   "posted_at": "2026-12-07T08:51:04+00:00",
-   "text": "Job Description\nGet to Know the Team \n The GrabMart Marketing team is responsible for all marketing activities related to GrabMart and Special Projects. We drive growth for the business and we are looking for someone who wants to make a meaningful impact.\n Get to Know the Role \n We are looking for a Marketing Associate to translate strategy into execution planning. You will be responsible for designing Mart marketing brand campaigns, marketing offline activity, branding and sponsorship then monitoring its efficiency. You will work with multiple partners to ensure good Grab presence in nationwide-level and competitor analysis. Reporting to the Manager, you will be based onsite in our Jakarta Head Office\n The Critical Tasks You Will Perform \n Develop merchant marketing plans to achieve GrabMart merchant acquisition target and manage FMCG portfolios, identifying priority merchant segments and tailoring value propositions to attract them to the platform.\n Create long-tail merchant participation in campaigns by developing clear campaign propositions, coordinating communications, and working with other teams to improve enrollment and execution.\n Manage FMCG marketing packages that help brands and merchants participate in relevant campaigns, coordinating package design, timelines, placements, and supporting materials with teams.\n Shape GrabMall GTM plans, including double-date tentpole events and category campaigns, to strengthen merchant participation and deliver compelling customer propositions.\n Partner with Operations, Partnership and Commercial team to build an acquisition pipeline and deliver a smooth merchant onboarding and marketing activation experience.\n Manage campaign calendars and launch readiness across Marketing, Sales, Creative, Media, and Operations to ensure campaigns are coordinated and delivered.\n Track merchant participation and campaign performance; provide regular reporting and recommendations to improve future acquisition, packages, and campaign execution.\nQualifications\nWhat Essential Skills You Will Need \n Bachelor's Degree in Communications, PR, Marketing, or another related field\n 2+ years of working experience in a related field such as Marketing/Communications\n Capable to work with people at all levels, to motivate and empower whenever necessary\n Proficient in Google Sheets, Google Slides, and other system/tools to help implementation and tracking\n Experience in coordination of projects\n Capability to converse in English for daily conversation\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
-   "origin": "Grab",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-12-08T07:44:22+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [
-    "Asks for 2+ years of experience"
-   ],
-   "score": 14
-  },
-  {
    "id": "workable:ajaib:1A67D61CEA",
    "title": "Multimedia Designer Intern",
    "company": "Ajaib",
@@ -1411,7 +1355,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 32 days ago"
+    "Posted 33 days ago"
    ],
    "category": "other",
    "timing": "good",
@@ -1421,54 +1365,29 @@
    "score": 14
   },
   {
-   "id": "workday:pg:R000162235",
-   "title": "P&G Indonesia Management Internship - SALES",
-   "company": "P&G",
-   "location": "JAKARTA GENERAL OFFICE",
-   "url": "https://pg.wd5.myworkdayjobs.com/1000/job/JAKARTA-GENERAL-OFFICE/P-G-Indonesia-Management-Internship---SALES_R000162235",
-   "source": "workday",
-   "posted_at": "2026-11-04T00:00:00+00:00",
-   "text": "Job Location \nJAKARTA GENERAL OFFICE \n Job Description \n Do you want to be in the driver's seat, selling our global leading brands? Are you intrigued by the idea of building long-term business relationships with our customers? Would you like to develop and negotiate plans which provide mutual benefit for our shoppers, our customers, and our Company? We want people who can bring their best selves to work every single day as a part of our best-in-class sales organization.\n What we offer: \nAs a Sales Intern, you'll need to be highly motivated, results-oriented, and comfortable in drawing insights from data. For all the work we put into creating the world's leading consumer products, it means nothing if we can't sell them to our customers. You can help us there!\n During three months of internship, you will be externally focused, emphasizing efforts on national key customers and retailers. You'll get an understanding of the customers and shoppers needs. Your contributions to negotiations on prices, assortment, merchandising and promotions will be essential to our success. You'll have to collaborate with the whole customer team to prepare business plans and external negotiations.\n Internship Information \n Our interns are considered the best pipeline of talent for our permanent positions. Based on your performance, you may get full-time job offer from P&G.\n Job Qualifications \n You are 3rd or last-year student. \n You are still an active university student (haven't attended graduation ceremony yet) as of 18th January 2027 \n Committed to do a full-time internship for 3-month/12-week (18th January - 30 April 2027). This duration is extended by 1-week to accommodate the Lebaran holiday.\n Have base analytical thinking for insights-based decision making.\n Born leaders and are passionate to make things happen.\n Have an external focus and a real passion for sales.\n Like to bring creativity & innovation to their work.\n Have strong analytical thinking and skills.\n Collaborate well with diverse groups of people.\n Willing to be relocated.\n About us \n We produce globally recognized brands and we grow the best business leaders in the industry. With a portfolio of trusted brands as diverse as ours, it is paramount our leaders are able to lead with courage the vast array of brands, categories and functions. We serve consumers around the world with one of the strongest portfolios of trusted, quality, leadership brands, including Always®, Ariel®, Gillette®, Head & Shoulders®, Herbal Essences®, Oral-B®, Pampers®, Pantene®, Tampax® and more. Our community includes operations in approximately 70 countries worldwide.\n Visit http://www.pg.com to know more.\n We are an equal opportunity employer and value diversity at our company. We do not discriminate against individuals on the basis of race, color, gender, age, national origin, religion, sexual orientation, gender identity or expression, marital status, citizenship, disability, HIV/AIDS status, or any other legally protected factor.\n Job Schedule \nFull time \n Job Number \nR000162235 \n Job Segmentation \nInternships",
-   "origin": "P&G",
+   "id": "teamtailor:fuse:3283f2b7-414d-4bd6-8a65-534eb649546d",
+   "title": "Health Insurance Claims Intern",
+   "company": "Fuse",
+   "location": "Jakarta Selatan, Indonesia",
+   "url": "https://careers.fuse.co.id/jobs/8878654-health-insurance-claims-intern",
+   "source": "teamtailor",
+   "posted_at": "2026-12-14T12:56:44+07:00",
+   "text": "About the Role\n We are looking for a detail-oriented and proactive Health Insurance Claims Intern to join our Corporate & Retail team at FUSE.\n In this role, you will support daily claims administration, manage claim documentation, and coordinate with healthcare providers, insurance partners, and internal teams to ensure timely and accurate claims processing.\n This is a great opportunity to gain hands-on experience in health insurance operations and develop a deeper understanding of the insurance claims process.\n What You’ll Do\n Support the Claims Team in daily administrative and operational activities.\n Assist in collecting, reviewing, and organizing claim documents to ensure completeness and accuracy.\n Coordinate with hospitals, clinics, insurance partners, clients, and internal teams regarding claim-related matters.\n Monitor claim progress and follow up on pending claims and outstanding documents.\n Maintain and update claim records, databases, and tracking reports accurately and regularly.\n Assist in preparing claim reports, correspondence, and other supporting documentation.\n Support the team in responding to client inquiries and providing timely claim status updates.\n Ensure proper documentation and confidentiality of client and medical information.\n What We’re Looking For\n Minimum Diploma (D3) in any major, preferably in Insurance, Nursing, Public Health, Health Administration, or other medical-related fields.\n 1–3 years of relevant experience in insurance claims, healthcare, or administration.\n Previous internship experience in insurance companies, insurance brokers, Third-Party Administrators (TPAs), hospitals, or other healthcare institutions is a plus.\n Basic understanding of health insurance, claims processes, or medical terminology is highly preferred.\n Proficient in Microsoft Office, particularly Excel, Word, and PowerPoint.\n Strong communication and interpersonal skills.\n Detail-oriented, organized, and able to manage multiple tasks effectively.\n Able to work independently and collaboratively within a team.\n Willing to learn and committed to a three-month assignment in Jakarta.",
+   "origin": "Fuse",
    "where": "jakarta",
    "work_mode": "onsite",
    "role_type": "internship",
-   "first_seen": "2026-11-23T14:04:15+00:00",
+   "first_seen": "2026-12-14T09:59:54+00:00",
    "is_new": false,
    "reposts": 0,
-   "ghost_risk": "medium",
+   "ghost_risk": "low",
    "ghost_reasons": [
-    "Posted 48 days ago"
+    "Fresh posting on the company's own hiring page"
    ],
    "category": "other",
-   "timing": "good",
-   "flags": [],
-   "score": 14
-  },
-  {
-   "id": "workday:pg:R000162231",
-   "title": "P&G Indonesia Management Internship - PRODUCT SUPPLY",
-   "company": "P&G",
-   "location": "JAKARTA PLANT",
-   "url": "https://pg.wd5.myworkdayjobs.com/1000/job/JAKARTA-PLANT/P-G-Indonesia-Management-Internship---PRODUCT-SUPPLY_R000162231",
-   "source": "workday",
-   "posted_at": "2026-11-04T00:00:00+00:00",
-   "text": "Job Location \nJAKARTA PLANT \n Job Description \n Job Description \nDid you know that at P&G we consider Product Supply (PS) as the engine that accelerates value creation? Getting thousands of different products onto the shelves in our customer's stores in the right quantities with precise quality in a timely manner really does present meaningful work every single day.\n Description of the Role \nYou will be working with line engineers and multi-functional teams within the department to drive operation results and loss elimination for the site. You will discover our leading technologies which are world renowned. All these missions require strong multi-functional work, which means that you'll work with other functions both internally and externally and you will be responsible for ensuring we have the right product at the right place at the right cost.\n What We Offer \n You will have business responsibilities from Day 1 – You will work on at least one or two big projects.\n You will receive continuous coaching & mentorship– We are passionate about our work. We will make sure you receive both formal training and regular mentorship from your manager and others.\n You will join our dynamic and respectful Sales teams and work closely with colleagues from other functions – We live our Purpose, Values, and Principles daily. We value every individual and encourage initiatives promoting agility and work/life balance.\n You will focus in outcome-based project.\n Internship Information \nOur interns are considered the best pipeline of talent for our Permanent positions. Based on your performance, you may get full-time job offer from P&G.\n Job Qualifications \n You are 3rd year or last year students in all engineering majors and/or science-related fields of study.\n You are still university students (haven't graduated yet) as of 18 January 2027 \n Committed to do a full-time internship for 3-month/12-week (18 January 2027 - 30 April 2027). \n Have basic analytical thinking for insights-based decision-making and learning to use various data-centric and digital technologies.\n Born leaders who are passionate about making things happen.\n Have an external focus and a real passion for product supply.\n Like to bring creativity & innovation to their work.\n Have strong analytical thinking and skills.\n Collaborate well with diverse groups of people.\n Willing to be relocated.\n About Us \nWe produce globally recognized brands and we grow the best business leaders in the industry. With a portfolio of trusted brands as diverse as ours, it is paramount our leaders are able to lead with courage the vast array of brands, categories and functions. We serve consumers around the world with one of the strongest portfolios of trusted, quality, leadership brands, including Always®, Ariel®, Gillette®, Head & Shoulders®, Herbal Essences®, Oral-B®, Pampers®, Pantene®, Tampax® and more. Our community includes operations in approximately 70 countries worldwide.\nVisit http://www.pg.com to know more.\nOur consumers are diverse and our talents - internally - mirror this diversity to best serve it. That is why we’re committed to building a winning culture based on Inclusion and our ideal candidate is passionate about the same principle: you will join our daily effort of being “in touch” so we craft brands and products to improve the lives of the world’s consumers now and in the future. We want you to inspire us with your unrivaled ideas.\nWe are committed to providing equal opportunities in employment. We do not discriminate against individuals on the basis of race, color, gender, age, national origin, religion, sexual orientation, gender identity or expression, marital status, citizenship, disability, veteran status, HIV/AIDS status, or any other legally protected factor.\nP&G is improving everyday life as a Force for Growth and a Force for Good — for you, for the world, and for generations to come.\n Job Schedule \nFull time \n Job Number \nR000162231 \n Job Segmentation \nInternships",
-   "origin": "P&G",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T14:04:15+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "medium",
-   "ghost_reasons": [
-    "Posted 48 days ago"
-   ],
-   "category": "other",
-   "timing": "good",
+   "timing": "unknown",
    "flags": [
-    "Mentions final-year students or graduates; check eligibility"
+    "Asks for 3+ years of experience"
    ],
    "score": 14
   },
@@ -1554,16 +1473,16 @@
    "score": 9
   },
   {
-   "id": "smartrecruiters:grab:744000165686740",
-   "title": "City Associate Mataram",
+   "id": "smartrecruiters:grab:744000165695350",
+   "title": "Associate, GrabMart Merchant Marketing",
    "company": "Grab",
-   "location": "Mataram, Indonesia",
-   "url": "https://jobs.smartrecruiters.com/Grab/744000165686740-city-associate-mataram",
+   "location": "Jakarta, Indonesia",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000165695350-associate-grabmart-merchant-marketing",
    "source": "smartrecruiters",
-   "posted_at": "2026-12-07T07:58:41+00:00",
-   "text": "Job Description\nGet to Know the Team \n We're the creative powerhouses behind Grab's presence in Southern Sumatra. Our secret sauce? We blend hard data insights with real on-the-ground knowledge and local market intelligence to fuel bold, creative initiatives that actually move the needle. If you're excited about turning numbers into stories and stories into action, this is it!\n Get to Know the Role \n As a City Associate, you will help support the daily operations, contributing to the development and improvement of our vibrant city of Lampung. You will be directly report to the Manager. The role will be onsite and you will be based in Mataram\n The Critical Tasks You Will Perform \n Assist in coordinating and managing multiple city projects.\n Implement and oversee the operational strategy at the city level, focusing on enhancing both mobility and delivery services to meet local demands.\n Oversee the entire lifecycle management of Grab Driver Partners, from the initial recruitment and onboarding process to ongoing engagement and support activities.\n Lead project management efforts by breaking down complex problems, formulating hypotheses, conducting tests, and guiding projects through to successful implementation while ensuring that outcomes are sustainable.\n Collaborate with specialized teams to launch and promote new products and services that meet customer needs and enhance user experience.\nQualifications\nWhat Essential Skills You Will Need \n A minimum of Bachelors/Master's degree, preferably in management, analytics, business or engineering, or any relevant experiences.\n 2+ years of experience in city management or in the field of sales/revenue generator.\n Experienced in leading teams and the ability to connect with people across teams/functions\n Experience and exposure to business process management, identifying, assessing, and controlling risk, and successful initiatives execution\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
+   "posted_at": "2026-12-07T08:51:04+00:00",
+   "text": "Job Description\nGet to Know the Team \n The GrabMart Marketing team is responsible for all marketing activities related to GrabMart and Special Projects. We drive growth for the business and we are looking for someone who wants to make a meaningful impact.\n Get to Know the Role \n We are looking for a Marketing Associate to translate strategy into execution planning. You will be responsible for designing Mart marketing brand campaigns, marketing offline activity, branding and sponsorship then monitoring its efficiency. You will work with multiple partners to ensure good Grab presence in nationwide-level and competitor analysis. Reporting to the Manager, you will be based onsite in our Jakarta Head Office\n The Critical Tasks You Will Perform \n Develop merchant marketing plans to achieve GrabMart merchant acquisition target and manage FMCG portfolios, identifying priority merchant segments and tailoring value propositions to attract them to the platform.\n Create long-tail merchant participation in campaigns by developing clear campaign propositions, coordinating communications, and working with other teams to improve enrollment and execution.\n Manage FMCG marketing packages that help brands and merchants participate in relevant campaigns, coordinating package design, timelines, placements, and supporting materials with teams.\n Shape GrabMall GTM plans, including double-date tentpole events and category campaigns, to strengthen merchant participation and deliver compelling customer propositions.\n Partner with Operations, Partnership and Commercial team to build an acquisition pipeline and deliver a smooth merchant onboarding and marketing activation experience.\n Manage campaign calendars and launch readiness across Marketing, Sales, Creative, Media, and Operations to ensure campaigns are coordinated and delivered.\n Track merchant participation and campaign performance; provide regular reporting and recommendations to improve future acquisition, packages, and campaign execution.\nQualifications\nWhat Essential Skills You Will Need \n Bachelor's Degree in Communications, PR, Marketing, or another related field\n 2+ years of working experience in a related field such as Marketing/Communications\n Capable to work with people at all levels, to motivate and empower whenever necessary\n Proficient in Google Sheets, Google Slides, and other system/tools to help implementation and tracking\n Experience in coordination of projects\n Capability to converse in English for daily conversation\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
    "origin": "Grab",
-   "where": "indonesia",
+   "where": "jakarta",
    "work_mode": "onsite",
    "role_type": "entry",
    "first_seen": "2026-12-08T07:44:22+00:00",
@@ -1706,12 +1625,39 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 33 days ago"
+    "Posted 34 days ago"
    ],
    "category": "other",
    "timing": "unknown",
    "flags": [],
    "score": 6
+  },
+  {
+   "id": "smartrecruiters:grab:744000165686740",
+   "title": "City Associate Mataram",
+   "company": "Grab",
+   "location": "Mataram, Indonesia",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000165686740-city-associate-mataram",
+   "source": "smartrecruiters",
+   "posted_at": "2026-12-07T07:58:41+00:00",
+   "text": "Job Description\nGet to Know the Team \n We're the creative powerhouses behind Grab's presence in Southern Sumatra. Our secret sauce? We blend hard data insights with real on-the-ground knowledge and local market intelligence to fuel bold, creative initiatives that actually move the needle. If you're excited about turning numbers into stories and stories into action, this is it!\n Get to Know the Role \n As a City Associate, you will help support the daily operations, contributing to the development and improvement of our vibrant city of Lampung. You will be directly report to the Manager. The role will be onsite and you will be based in Mataram\n The Critical Tasks You Will Perform \n Assist in coordinating and managing multiple city projects.\n Implement and oversee the operational strategy at the city level, focusing on enhancing both mobility and delivery services to meet local demands.\n Oversee the entire lifecycle management of Grab Driver Partners, from the initial recruitment and onboarding process to ongoing engagement and support activities.\n Lead project management efforts by breaking down complex problems, formulating hypotheses, conducting tests, and guiding projects through to successful implementation while ensuring that outcomes are sustainable.\n Collaborate with specialized teams to launch and promote new products and services that meet customer needs and enhance user experience.\nQualifications\nWhat Essential Skills You Will Need \n A minimum of Bachelors/Master's degree, preferably in management, analytics, business or engineering, or any relevant experiences.\n 2+ years of experience in city management or in the field of sales/revenue generator.\n Experienced in leading teams and the ability to connect with people across teams/functions\n Experience and exposure to business process management, identifying, assessing, and controlling risk, and successful initiatives execution\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
+   "origin": "Grab",
+   "where": "indonesia",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-12-08T07:44:22+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [
+    "Asks for 2+ years of experience"
+   ],
+   "score": 4
   },
   {
    "id": "lever:kogan:73459c41-5840-4df6-a7d8-816f37d26145",
@@ -1731,7 +1677,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 80 days ago"
+    "Posted 81 days ago"
    ],
    "category": "other",
    "timing": "good",
@@ -1758,7 +1704,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 56 days ago"
+    "Posted 57 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1785,7 +1731,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 46 days ago"
+    "Posted 47 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1810,9 +1756,9 @@
    "first_seen": "2026-11-23T16:46:43+00:00",
    "is_new": false,
    "reposts": 0,
-   "ghost_risk": "medium",
+   "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 60 days ago"
+    "Posted 61 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1839,7 +1785,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 227 days ago"
+    "Posted 228 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1866,7 +1812,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 46 days ago"
+    "Posted 47 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1893,7 +1839,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 2072 days ago"
+    "Posted 2073 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1920,7 +1866,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 54 days ago"
+    "Posted 55 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1947,7 +1893,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 32 days ago"
+    "Posted 33 days ago"
    ],
    "category": "other",
    "timing": "long",
@@ -1975,7 +1921,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 70 days ago"
+    "Posted 71 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -2002,7 +1948,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 435 days ago"
+    "Posted 436 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -2029,7 +1975,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 62 days ago"
+    "Posted 63 days ago"
    ],
    "category": "other",
    "timing": "long",
@@ -2359,6 +2305,15 @@
   },
   {
    "ids": [
+    "workday:gsk:453123"
+   ],
+   "company": "GSK",
+   "title": "Site Intern - Quality",
+   "closed_at": "2026-12-23T02:25:55+00:00",
+   "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Indonesia---DKI-Jakarta---Jakarta-Timur/Site-Intern---Quality_453123"
+  },
+  {
+   "ids": [
     "remoteok:1138770"
    ],
    "company": "HILLSIDE ASSETS LIMITED",
@@ -2377,12 +2332,12 @@
   },
   {
    "ids": [
-    "workday:pg:R000162236"
+    "workday:motorolasolutions:R68934"
    ],
-   "company": "P&G",
-   "title": "P&G Indonesia Management Internship - BRAND",
-   "closed_at": "2026-12-03T21:34:59+00:00",
-   "url": "https://pg.wd5.myworkdayjobs.com/1000/job/JAKARTA-GENERAL-OFFICE/P-G-Indonesia-Management-Internship---BRAND_R000162236"
+   "company": "Motorola Solutions",
+   "title": "Graduate Engineer",
+   "closed_at": "2026-12-06T03:17:05+00:00",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Melbourne-Australia/Graduate-Engineer_R68934"
   },
   {
    "ids": [
