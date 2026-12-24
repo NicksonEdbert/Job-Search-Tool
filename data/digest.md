@@ -1,5 +1,5 @@
 # 1 new opportunity (Jakarta + Melbourne + remote)
 
-- [Pre-Sales Engineer Intern — Motorola Solutions](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Jakarta-Indonesia/Pre-Sales-Engineer-Intern_R71232) · 💻 Tech
+- [SR&T Intern, Forensic & Financial Crime - ID — Deloitte (SEA)](https://jobs.sea.deloitte.com/job/Jakarta-SR&T-Intern%2C-Forensic-&-Financial-Crime-ID/1372047866/) · 🔐 Cyber · Asks for 3+ years of experience
 
 Tracker: https://nicksonedbert.github.io/Job-Search-Tool/

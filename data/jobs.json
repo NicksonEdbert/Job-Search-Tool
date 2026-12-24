@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-23T02:25:55+00:00",
+ "generated_at": "2026-12-24T02:41:19+00:00",
  "counts": {
-  "postings_scanned": 6876,
-  "internships": 54,
-  "cyber": 2,
-  "tech": 11,
-  "jakarta": 46,
-  "melbourne": 7,
+  "postings_scanned": 6890,
+  "internships": 57,
+  "cyber": 3,
+  "tech": 10,
+  "jakarta": 50,
+  "melbourne": 6,
   "remote": 1,
   "by_type": {
-   "internship": 20,
-   "entry": 34,
+   "internship": 24,
+   "entry": 33,
    "student": 0,
    "volunteer": 0
   },
-  "new": 2
+  "new": 1
  },
  "sources": [
   {
@@ -46,7 +46,7 @@
    "ats": "greenhouse",
    "slug": "agoda",
    "ok": true,
-   "postings": 298,
+   "postings": 301,
    "error": null
   },
   {
@@ -62,7 +62,7 @@
    "ats": "ashby",
    "slug": "airwallex",
    "ok": true,
-   "postings": 522,
+   "postings": 523,
    "error": null
   },
   {
@@ -70,7 +70,7 @@
    "ats": "workable",
    "slug": "ajaib",
    "ok": true,
-   "postings": 100,
+   "postings": 104,
    "error": null
   },
   {
@@ -94,7 +94,7 @@
    "ats": "remoteboard",
    "slug": "arbeitnow",
    "ok": true,
-   "postings": 132,
+   "postings": 150,
    "error": null
   },
   {
@@ -118,7 +118,7 @@
    "ats": "greenhouse",
    "slug": "binance",
    "ok": true,
-   "postings": 234,
+   "postings": 233,
    "error": null
   },
   {
@@ -142,7 +142,7 @@
    "ats": "greenhouse",
    "slug": "block",
    "ok": true,
-   "postings": 176,
+   "postings": 174,
    "error": null
   },
   {
@@ -182,7 +182,7 @@
    "ats": "greenhouse",
    "slug": "cultureamp",
    "ok": true,
-   "postings": 22,
+   "postings": 18,
    "error": null
   },
   {
@@ -190,7 +190,7 @@
    "ats": "greenhouse",
    "slug": "datadog",
    "ok": true,
-   "postings": 392,
+   "postings": 379,
    "error": null
   },
   {
@@ -198,7 +198,7 @@
    "ats": "successfactors",
    "slug": "jobs.sea.deloitte.com",
    "ok": true,
-   "postings": 5,
+   "postings": 6,
    "error": null
   },
   {
@@ -230,7 +230,7 @@
    "ats": "smartrecruiters",
    "slug": "grab",
    "ok": true,
-   "postings": 413,
+   "postings": 417,
    "error": null
   },
   {
@@ -238,16 +238,16 @@
    "ats": "greenhouse",
    "slug": "groupib",
    "ok": true,
-   "postings": 29,
+   "postings": 26,
    "error": null
   },
   {
    "company": "GSK",
    "ats": "workday",
    "slug": "gsk|wd5|GSKCareers",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs) (https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs)"
   },
   {
    "company": "HM Sampoerna",
@@ -301,16 +301,16 @@
    "company": "Kyndryl",
    "ats": "workday",
    "slug": "kyndryl|wd5|KyndrylProfessionalCareers",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://kyndryl.wd5.myworkdayjobs.com/wday/cxs/kyndryl/KyndrylProfessionalCareers/jobs) (https://kyndryl.wd5.myworkdayjobs.com/wday/cxs/kyndryl/KyndrylProfessionalCareers/jobs)"
   },
   {
    "company": "Lalamove",
    "ats": "lever",
    "slug": "lalamove",
    "ok": true,
-   "postings": 142,
+   "postings": 140,
    "error": null
   },
   {
@@ -325,9 +325,9 @@
    "company": "Manulife",
    "ats": "workday",
    "slug": "manulife|wd3|MFCJH_Jobs",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://manulife.wd3.myworkdayjobs.com/wday/cxs/manulife/MFCJH_Jobs/jobs) (https://manulife.wd3.myworkdayjobs.com/wday/cxs/manulife/MFCJH_Jobs/jobs)"
   },
   {
    "company": "Mastercard",
@@ -342,7 +342,7 @@
    "ats": "greenhouse",
    "slug": "mongodb",
    "ok": true,
-   "postings": 444,
+   "postings": 445,
    "error": null
   },
   {
@@ -350,7 +350,7 @@
    "ats": "workday",
    "slug": "motorolasolutions|wd5|Careers",
    "ok": true,
-   "postings": 1,
+   "postings": 0,
    "error": null
   },
   {
@@ -374,16 +374,16 @@
    "ats": "greenhouse",
    "slug": "okx",
    "ok": true,
-   "postings": 419,
+   "postings": 422,
    "error": null
   },
   {
    "company": "P&G",
    "ats": "workday",
    "slug": "pg|wd5|1000",
-   "ok": false,
-   "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://pg.wd5.myworkdayjobs.com/wday/cxs/pg/1000/jobs) (https://pg.wd5.myworkdayjobs.com/wday/cxs/pg/1000/jobs)"
+   "ok": true,
+   "postings": 4,
+   "error": null
   },
   {
    "company": "Pahamify",
@@ -413,9 +413,9 @@
    "company": "Pfizer",
    "ats": "workday",
    "slug": "pfizer|wd1|PfizerCareers",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs) (https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs)"
+   "error": null
   },
   {
    "company": "PwC (campus)",
@@ -502,7 +502,7 @@
    "ats": "ashby",
    "slug": "sophos",
    "ok": true,
-   "postings": 109,
+   "postings": 108,
    "error": null
   },
   {
@@ -550,7 +550,7 @@
    "ats": "greenhouse",
    "slug": "xendit",
    "ok": true,
-   "postings": 16,
+   "postings": 17,
    "error": null
   },
   {
@@ -558,11 +558,38 @@
    "ats": "ashby",
    "slug": "xero",
    "ok": true,
-   "postings": 116,
+   "postings": 117,
    "error": null
   }
  ],
  "jobs": [
+  {
+   "id": "successfactors:jobs.sea.deloitte.com:1372047866",
+   "title": "SR&T Intern, Forensic & Financial Crime - ID",
+   "company": "Deloitte (SEA)",
+   "location": "Jakarta, ID",
+   "url": "https://jobs.sea.deloitte.com/job/Jakarta-SR&T-Intern%2C-Forensic-&-Financial-Crime-ID/1372047866/",
+   "source": "successfactors",
+   "posted_at": null,
+   "text": "Date: 23 December 2026 \n Service Line / Portfolios: SR&T / Forensice & Financial Crime \n Location: Jakarta, Indonesia \n Title: SR&T Interm, Forensic & Financial Crime  \n Seize the opportunity to go further! \n Your first role is more than just a starting point. It’s the foundation for what comes next. \n At Deloitte, you’ll take on meaningful work early, contributing to engagements that span industries and capabilities. You’ll build your skills through hands-on experience, structured learning, and exposure to real client challenges. \n As you grow, you’ll work with teams across different disciplines, gaining perspectives that go beyond any single role. The opportunities available to you will evolve as you do – shaped by what you take on and the people you work with. \n Here, progress is not defined for you. It’s built through experience, collaboration, and the opportunities you choose to pursue. \n Join Deloitte and shape your future. \n Work you’ll do: \n Actively participate and work with the team in client engagements. \n Review financial documents and analyze financial data. \n Prepare presentations and reports. \n Contribute to the development of client proposals and business development activities. \n Perform administrative tasks as needed to support project teams. \n Your role as a leader:  \n At Deloitte, we believe in the importance of empowering our people to be leaders at all levels. We expect our people to embrace and live our purpose and shared values, challenging themselves everyday to identify issues that are most important to our clients, our people and the communities, and to make an impact that matters. In addition to living our purpose, Interns across our Firm are expected to:  \n Understand objectives for stakeholders, clients and Deloitte whilst aligning own performance to objectives and sets personal priorities. \n Develop themselves by actively seeking opportunities for growth, shares knowledge and experiences with others, and acts as a strong brand ambassador. \n Seek opportunities to challenge themselves, collaborate with others to deliver and takes accountability for results. \n Build relationships and communicates effectively in order to positively influence peers and stakeholders. \n Work effectively in diverse teams within a highly inclusive team culture where everyone is supported, respected and recognized for their contribution. \n Requirements: \n Graduates with less than 3 years of working experience who would like to explore a career business advisory are preferrably.  \n Graduates who have completed an accredited university degree or student in Accounting, Finance, Business, Economics, Computer Science, Engineering , Mathematics, Statistics are encourage to apply. \n Consistently excellent academic track record. \n Strong analytical, problem-solving, and data interpretation skills. \n Excellent communication, collaboration, and adaptability abilities. \n High attention to detail and is meticulous. \n Work against demanding timelines. \n Always coachable for continuous development. \n Due to volume of applications, we regret that only shortlisted candidates will be notified. Candidates will only be contacted by authorized Deloitte Recruiters via firm’s business contact number or business email address.",
+   "origin": "Deloitte (SEA)",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-12-24T02:41:19+00:00",
+   "is_new": true,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "cyber",
+   "timing": "good",
+   "flags": [
+    "Asks for 3+ years of experience"
+   ],
+   "score": 77
+  },
   {
    "id": "successfactors:careers.ey.com:1427345133",
    "title": "Technology Risk - Associate",
@@ -641,31 +668,6 @@
    "score": 64
   },
   {
-   "id": "workday:mastercard:R-296510",
-   "title": "Associate Managing Consultant – Deploy",
-   "company": "Mastercard",
-   "location": "Jakarta, Indonesia (6th Floor)",
-   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Jakarta-Indonesia-6th-Floor/Associate-Managing-Consultant---Deploy_R-296510",
-   "source": "workday",
-   "posted_at": "2026-12-10T00:00:00+00:00",
-   "text": "About Mastercard \n Mastercard is a trusted partner for the world’s economies. Across payments, we build, power and secure solutions that move value—from money and data to insights and digital assets, at scale.\n Through our global network, technology and standards, and together with our partners, we connect and empower people, businesses and governments across 200+ countries and territories to participate with confidence, unlock opportunity, and realize their potential. Because realizing potential is priceless.\n Title and Summary \nAssociate Managing Consultant – Deploy \nOverview\nMake an Impact as an Associate Managing Consultant, Deploy is an execution-oriented client facing competency that applies proven, accredited change skills and domain experience to partner with clients and help them drive measurable value by:\n• Delivering new products and strategies to market smoothly and efficiently\n• Successfully implementing complex technology assets and delivering the most challenging transformation programs to create the new business as usual\n• Strengthening client’s internal skills, knowledge and experience in critical areas\n• Transforming client processes and optimizing their management practices\nAll About the Role\nDeploy is a new suite of consulting solutions designed to respond to fast evolving customer needs for execution support, with a dual mission: deployment and value realization over the entire lifetime of major assets. Value realization is a complex task, we can de-risk the entire client/asset journey, from implementation to adoption, usage, and product evolution. This is done through a set of new capabilities focused on expert execution support, that we are bringing in to complement the traditional Advisors areas of strength.\nAs an Associate Managing Consultant, you will manage multiple projects within a portfolio providing efficient and effective coordination of a complex range of activities by clearly defining project team and stakeholder roles and responsibilities that are aligned with the delivery of the expected benefits. You will also ensure effective identification of risks and pro-active solutioning to mitigate risks and impact on timelines.\nAll About You\n• Experience delivering large, complex projects and programs of varying scale in cross-functional, multicultural environments\n• Formally trained in a range of project management and change management methodologies and techniques; accreditation in one or more recognized PM/PMO/Change/Service management methodologies is an advantage\n• Proven ability to plan and manage multi-workstream programs from inception through delivery, providing support, direction, and/or technical expertise to project teams across multiple disciplines and geographies\n• Strong banking domain knowledge or prior experience working within the banking or financial services industry is required, with a solid understanding of banking operations, products, and regulatory considerations\n• Demonstrated ability to build a strong presence within the client organization, extending beyond the immediate boundaries of the program\n• Ability to bring relevant and insightful industry perspectives, ideas, and best practices to key stakeholders within the client organization\n• Strong interpersonal, communication, and presentation skills; able to clearly define scope, timelines, and budgets both verbally and in writing, and to accurately report on issues, risks, progress, and milestones, summarizing insights with sound analysis, options, and credible solutions\n• Ability to handle multiple priorities, work independently, think laterally, and manage competing demands under pressure and resource constraints; capable of performing and articulating cost, benefit, and risk analysis\n• Proven capability to lead, motivate, and develop a team of professionals\nAll About Your Education & Skills\n• Bachelor’s degree or equivalent qualification. Advanced degree or MBA preferred\n• Professional accreditation such as Project Man",
-   "origin": "Mastercard",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-12-14T09:59:54+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "tech",
-   "timing": "good",
-   "flags": [],
-   "score": 62
-  },
-  {
    "id": "smartrecruiters:grab:744000167077429",
    "title": "Associate Data Analyst",
    "company": "Grab",
@@ -714,31 +716,6 @@
    "timing": "unknown",
    "flags": [],
    "score": 54
-  },
-  {
-   "id": "workday:motorolasolutions:R71232",
-   "title": "Pre-Sales Engineer Intern",
-   "company": "Motorola Solutions",
-   "location": "Jakarta, Indonesia",
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Jakarta-Indonesia/Pre-Sales-Engineer-Intern_R71232",
-   "source": "workday",
-   "posted_at": "2026-11-30T00:00:00+00:00",
-   "text": "Company Overview \n At Motorola Solutions, we believe that everything starts with our people. We’re a global close-knit community, united by the relentless pursuit to help keep people safer everywhere. We build and connect technologies to help protect people, property and places. Our solutions foster the collaboration that’s critical for safer communities, safer schools, safer hospitals, safer businesses, and ultimately, safer nations. Connect with a career that matters, and help us build a safer future.\n Department Overview \nThis position will be based in Jakarta, Indonesia.\nYou will be an integral part of the pre-sales engineering team providing technical and engineering support to the sales team and Motorola appointed distributors across Indonesia. You will develop, design, evaluate, and/or modify systems consistent with customer and regulatory requirements. You will develop system architecture, and ensure the integrity of the architecture / design. \nJob Description\n You will work closely with the sales organizations and provide engineering support including:\n Providing technical advice on communications systems and products;\n Providing technical consultative advice to customers and distributor;\n Developing professional quality engineering responses for proposals and tenders;\n Conducting technical presentations and training​\n Be responsible for the design, planning and engineering Two-way Radio communications system infrastructure solutions for state wide, local, commercial and public safety markets. These solutions include the VHF, UHF and 800MHz based advanced two-way radio systems, trunking radio systems, digital radio systems (APCO, TETRA & MotoTRBO), Communications Control Centers, Signaling & Remote Control Systems, Wireless Mobile Data Systems, Customized Computer Aided Dispatching Systems and Solutions.\n Identify and work with potential local vendors to develop unique software application related solutions such as Computer Aided Dispatching (CAD), Automatic Vehicle Location System AVLS, Voice and Data Recording, Messaging System, Network Management System, etc. \n Develop strong in-depth vertical market knowledge (transportation, public safety, utility, etc) so that unique solutions can be developed from our standard core platform offering for each of the market.\n Provide technical advice for existing systems and/or product updates and expansion\nBasic Requirements\n Bachelor's Degree or Professional Degree in Engineering (Electrical / Electronic) or equivalent course.  \n Have good spoken and written communications skills in English and Bahasa Indonesia.  Good interpersonal skills.  \n Must be team-focused and highly self-motivated with a desire to explore new approaches and technology \n Possess good project management skill set and be able to work independently on assigned projects.  \n Be willing to travel within Indonesia occasionally. Business related travel expenses will be reimbursed.\n An undergraduate who are seeking for internship \n Preference will be given to those with project implementation and RF engineering experience in the areas of design and planning radio communications.  \nTravel Requirements\nNone \nRelocation Provided\nNone \nPosition Type\nIntern \n Referral Payment Plan\nNo \n EEO Statement \n Motorola Solutions is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion or belief, sex, sexual orientation, gender identity, national origin, disability, veteran status or any other legally-protected characteristic.  \n We are proud of our people-first and community-focused culture, empowering every Motorolan to be their most authentic self and to do their best work to deliver on the promise of a safer world. If you’d like to join our team but feel that you don’t quite meet all of the preferred skills, we’d still love to hear why you think you’d be a great addition to our team.",
-   "origin": "Motorola Solutions",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-12-01T10:57:34+00:00",
-   "is_new": true,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "tech",
-   "timing": "unknown",
-   "flags": [],
-   "score": 49
   },
   {
    "id": "successfactors:careers.ey.com:1073580001",
@@ -808,7 +785,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 54 days ago"
+    "Posted 55 days ago"
    ],
    "category": "tech",
    "timing": "good",
@@ -870,6 +847,33 @@
    "score": 40
   },
   {
+   "id": "workday:pg:R000160622",
+   "title": "PRIMA Internship Program",
+   "company": "P&G",
+   "location": "JAKARTA PLANT",
+   "url": "https://pg.wd5.myworkdayjobs.com/1000/job/JAKARTA-PLANT/PRIMA-Internship-Program_R000160622",
+   "source": "workday",
+   "posted_at": "2026-11-19T00:00:00+00:00",
+   "text": "Job Location \nJAKARTA PLANT \n Job Description \n Are you ready to develop new skills by mastering the latest production technology for the world’s biggest brands? We invite you to join PRIMA (Plant Technician Ready Makers Academy) Internship Program at PT Procter & Gamble Operations Indonesia.\n This program is designed to equip aspiring plant technicians like you with the essential skills, knowledge, and hands-on experience required for success career in the industry. At P&G, we are committed to investing in and nurturing talented individuals, providing invaluable theoretical and practical experiences right within our plant.\n As a participant in the PRIMA program, you will gain extensive work competencies through a balanced approach: 70% hands-on experience in production operations, 20% guided mentorship from the experts, and 10% engaging classroom training and workshop. You will immerse yourself in P&G’s high standards and methods, enhancing your capabilities and preparing you for future challenges. Plus, you will have the opportunity to lead impactful projects that directly contribute to our business objectives.\n Are you ready to take on this challenge? \n You may be placed in one of the packing or making operations. Your mission will include:\n Supporting the operation as an area operator while following high standards of P&G Jakarta Plant's Foundation (safety, quality, stewardship, and citizenship) to deliver the perfect quality product to our consumers and maintain high performance of production lines\n Contributing to the daily management system\n Leading one or more key projects aimed at eliminating losses in operations\n Job Qualifications \n We are seeking candidates who possess the following qualification and we will prioritize the candidate from Karawang City. \n Willingness to complete a 1-year PRIMA program\n Willingness to follow rotating shift schedule at Jakarta Plant\n Currently enrolled in the penultimate year of a diploma program or a recent graduate in Electrical Engineering, Mechanical Engineering, or Mechatronic Engineering\n Strong academic performance (minimum GPA of 3.2 out of 4.0)\n Active participation in campus activities or external organization\n Proficient in English (writing, reading, and speaking)\n Computer literacy\n Willingness to be based at PT P&G Operations Indonesia in the Karawang Industrial Area, West Java\n ABOUT US \n We produce globally recognized brands and we grow the best business leaders in the industry. With a portfolio of trusted brands as diverse as ours, it is paramount our leaders are able to lead with courage the vast array of brands, categories and functions. We serve consumers around the world with one of the strongest portfolios of trusted, quality, leadership brands, including Always®, Ariel®, Gillette®, Head & Shoulders®, Herbal Essences®, Oral-B®, Pampers®, Pantene®, Tampax® and more. Our community includes operations in approximately 70 countries worldwide.\n Visit http://www.pg.com to know more.\n Our consumers are diverse and our talents - internally - mirror this diversity to best serve it. That is why we’re committed to building a winning culture based on Inclusion and our ideal candidate is passionate about the same principle: you will join our daily effort of being “in touch” so we craft brands and products to improve the lives of the world’s consumers now and in the future. We want you to inspire us with your unrivaled ideas.\n We are committed to providing equal opportunities in employment. We do not discriminate against individuals on the basis of race, color, gender, age, national origin, religion, sexual orientation, gender identity or expression, marital status, citizenship, disability, veteran status, HIV/AIDS status, or any other legally protected factor.\n Job Schedule \nFull time \n Job Number \nR000160622 \n Job Segmentation \nPlant Technicians",
+   "origin": "P&G",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-11-23T14:04:15+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "medium",
+   "ghost_reasons": [
+    "Posted 35 days ago"
+   ],
+   "category": "tech",
+   "timing": "unknown",
+   "flags": [
+    "Mentions final-year students or graduates; check eligibility"
+   ],
+   "score": 36
+  },
+  {
    "id": "lever:kogan:ef7bc25b-2238-468b-a48a-d335bbe9b1d2",
    "title": "Graduate Product Tester",
    "company": "Kogan",
@@ -887,7 +891,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 63 days ago"
+    "Posted 64 days ago"
    ],
    "category": "tech",
    "timing": "good",
@@ -911,31 +915,6 @@
    "role_type": "entry",
    "first_seen": "2026-12-19T01:21:05+00:00",
    "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [],
-   "score": 29
-  },
-  {
-   "id": "amazon:10636261",
-   "title": "Logistics Associate, AWS Logistics Services",
-   "company": "Amazon Corporate Services Pty Ltd",
-   "location": "Melbourne, Victoria, AUS; AU, VIC, Melbourne",
-   "url": "https://www.amazon.jobs/en/jobs/10636261/logistics-associate-aws-logistics-services",
-   "source": "amazon",
-   "posted_at": "2026-12-23T00:00:00+00:00",
-   "text": "AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we’re the people who keep the cloud running. We support all AWS data centers and all of the servers, storage, networking, power, and cooling equipment that ensure our customers have continual access to the innovation they rely on. We work on the most challenging problems, with thousands of variables impacting the supply chain — and we’re looking for talented people who want to help.\nYou’ll join a diverse team of software, hardware, and network engineers, supply chain specialists, security experts, operations managers, and other vital roles. You’ll collaborate with people across AWS to help us deliver the highest standards for safety and security while providing seemingly infinite capacity at the lowest possible cost for our customers. And you’ll experience an inclusive culture that welcomes bold ideas and empowers you to own them to completion.\nLogistics Specialists play a vital role in the success of Amazon Web Services by providing the right part, in the right place at the right time. Your contribution to this success would be maintaining the onsite parts room in AWS Data Centers, by managing the custody of computer hardware through their entire lifecycle. This involves receiving parts, safely storing parts, picking and delivering parts to hardware technicians, cycle counts, and shipping faulty hardware back to the vendor.\nYou will work closely with Data Centre Operations and Engineering teams to ensure reliable functioning and repair activities to support our customers, while adhering to our operational tenants of safety, security and availability.\nKey job responsibilities\n- Maintaining inventory to ensure that proper stock levels are managed to support build and repair activities.\n- Physically receiving and issuing out of parts as needed for internal customers.\n- Loading, unloading and transporting parts between different sites.\n- Keeping accurate stock records for all items within our care through physical cycle counts.\n- Maintaining the safety, organization, and cleanliness of all workspaces using Amazon 7S principles\nTravel:\n- The role may require the successful candidate to travel to other sites in the in the Melbourne metro area to assist in conducting cycle counts, receiving stock into the inventory control system, replenishing stock and returning defective stock. Travel between sites will require own transport, all travel related costs will be reimbursed.\nPhysical / Environmental Demands:\n- Amazon Operates with a principle of safety first. With this principle, we take significant care to ensure all employees operate in a safe manner and have appropriate tools to support them in undertaking their roles safely. The activities below are required with the safety principle applied.\n- Loading and unloading shipments.\n- Standing, sitting, and walking (including stairs) for prolonged periods of time.\n- Willing and able to frequently push, pull, squat, bend and kneel.\n- Reach and stretch to position equipment and fixtures while maintaining balance.\n- Push or pull heavy objects of up to 16kg into position and participate in group lifts of 20kg or more.\n- Coordinate body movements when using tools or equipment.\n- Work with and/or around moving mechanical parts.\n- Work in an office and warehouse environment where the noise level is low to moderate.\nA day in the life\nThe MEL Data Center Logistics team, supports infrastructure deployment across Melbourne's data center cluster. We manage the end-to-end logistics lifecycle — receiving, ingesting, inventory management, and cycle count accuracy — ensuring critical components are available to keep builds on track. Our culture is built on ownership, continuous learning, and bias for action. We've developed a structured training program that accelerates on boarding and equips new members to contribute quickly. Operating across multiple MEL sites, we embrace st",
-   "origin": "Amazon / AWS",
-   "where": "melbourne",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-12-23T02:25:55+00:00",
-   "is_new": true,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -987,6 +966,31 @@
    "work_mode": "onsite",
    "role_type": "internship",
    "first_seen": "2026-12-22T03:21:03+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 24
+  },
+  {
+   "id": "workday:mastercard:R-296510",
+   "title": "Associate Managing Consultant – Deploy",
+   "company": "Mastercard",
+   "location": "Jakarta, Indonesia (6th Floor)",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Jakarta-Indonesia-6th-Floor/Associate-Managing-Consultant---Deploy_R-296510",
+   "source": "workday",
+   "posted_at": "2026-12-11T02:41:33+00:00",
+   "text": "",
+   "origin": "Mastercard",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-12-14T09:59:54+00:00",
    "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
@@ -1156,6 +1160,31 @@
    "flags": [
     "Mentions final-year students or graduates; check eligibility"
    ],
+   "score": 19
+  },
+  {
+   "id": "workday:pg:R000162235",
+   "title": "P&G Indonesia Management Internship - SALES",
+   "company": "P&G",
+   "location": "JAKARTA GENERAL OFFICE",
+   "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-GENERAL-OFFICE/P-G-Indonesia-Management-Internship---SALES_R000162235",
+   "source": "workday",
+   "posted_at": "2026-11-23T02:41:31+00:00",
+   "text": "",
+   "origin": "P&G",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-11-23T14:04:15+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
    "score": 19
   },
   {
@@ -1355,7 +1384,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 33 days ago"
+    "Posted 34 days ago"
    ],
    "category": "other",
    "timing": "good",
@@ -1388,6 +1417,60 @@
    "timing": "unknown",
    "flags": [
     "Asks for 3+ years of experience"
+   ],
+   "score": 14
+  },
+  {
+   "id": "workday:pg:R000162231",
+   "title": "P&G Indonesia Management Internship - PRODUCT SUPPLY",
+   "company": "P&G",
+   "location": "JAKARTA PLANT",
+   "url": "https://pg.wd5.myworkdayjobs.com/1000/job/JAKARTA-PLANT/P-G-Indonesia-Management-Internship---PRODUCT-SUPPLY_R000162231",
+   "source": "workday",
+   "posted_at": "2026-11-04T00:00:00+00:00",
+   "text": "Job Location \nJAKARTA PLANT \n Job Description \n Job Description \nDid you know that at P&G we consider Product Supply (PS) as the engine that accelerates value creation? Getting thousands of different products onto the shelves in our customer's stores in the right quantities with precise quality in a timely manner really does present meaningful work every single day.\n Description of the Role \nYou will be working with line engineers and multi-functional teams within the department to drive operation results and loss elimination for the site. You will discover our leading technologies which are world renowned. All these missions require strong multi-functional work, which means that you'll work with other functions both internally and externally and you will be responsible for ensuring we have the right product at the right place at the right cost.\n What We Offer \n You will have business responsibilities from Day 1 – You will work on at least one or two big projects.\n You will receive continuous coaching & mentorship– We are passionate about our work. We will make sure you receive both formal training and regular mentorship from your manager and others.\n You will join our dynamic and respectful Sales teams and work closely with colleagues from other functions – We live our Purpose, Values, and Principles daily. We value every individual and encourage initiatives promoting agility and work/life balance.\n You will focus in outcome-based project.\n Internship Information \nOur interns are considered the best pipeline of talent for our Permanent positions. Based on your performance, you may get full-time job offer from P&G.\n Job Qualifications \n You are 3rd year or last year students in all engineering majors and/or science-related fields of study.\n You are still university students (haven't graduated yet) as of 18 January 2027 \n Committed to do a full-time internship for 3-month/12-week (18 January 2027 - 30 April 2027). \n Have basic analytical thinking for insights-based decision-making and learning to use various data-centric and digital technologies.\n Born leaders who are passionate about making things happen.\n Have an external focus and a real passion for product supply.\n Like to bring creativity & innovation to their work.\n Have strong analytical thinking and skills.\n Collaborate well with diverse groups of people.\n Willing to be relocated.\n About Us \nWe produce globally recognized brands and we grow the best business leaders in the industry. With a portfolio of trusted brands as diverse as ours, it is paramount our leaders are able to lead with courage the vast array of brands, categories and functions. We serve consumers around the world with one of the strongest portfolios of trusted, quality, leadership brands, including Always®, Ariel®, Gillette®, Head & Shoulders®, Herbal Essences®, Oral-B®, Pampers®, Pantene®, Tampax® and more. Our community includes operations in approximately 70 countries worldwide.\nVisit http://www.pg.com to know more.\nOur consumers are diverse and our talents - internally - mirror this diversity to best serve it. That is why we’re committed to building a winning culture based on Inclusion and our ideal candidate is passionate about the same principle: you will join our daily effort of being “in touch” so we craft brands and products to improve the lives of the world’s consumers now and in the future. We want you to inspire us with your unrivaled ideas.\nWe are committed to providing equal opportunities in employment. We do not discriminate against individuals on the basis of race, color, gender, age, national origin, religion, sexual orientation, gender identity or expression, marital status, citizenship, disability, veteran status, HIV/AIDS status, or any other legally protected factor.\nP&G is improving everyday life as a Force for Growth and a Force for Good — for you, for the world, and for generations to come.\n Job Schedule \nFull time \n Job Number \nR000162231 \n Job Segmentation \nInternships",
+   "origin": "P&G",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-11-23T14:04:15+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "medium",
+   "ghost_reasons": [
+    "Posted 50 days ago"
+   ],
+   "category": "other",
+   "timing": "good",
+   "flags": [
+    "Mentions final-year students or graduates; check eligibility"
+   ],
+   "score": 14
+  },
+  {
+   "id": "workday:pg:R000162972",
+   "title": "PEAKathon 2026 – Business Case Competition & Management Internship Pathway",
+   "company": "P&G",
+   "location": "JAKARTA GENERAL OFFICE",
+   "url": "https://pg.wd5.myworkdayjobs.com/1000/job/JAKARTA-GENERAL-OFFICE/PEAKathon-2026---Business-Case-Competition---Management-Internship-Pathway_R000162972",
+   "source": "workday",
+   "posted_at": "2026-11-18T00:00:00+00:00",
+   "text": "Job Location \nJAKARTA GENERAL OFFICE \n Job Description \n PEAKathon 2026 – Business Case Competition & Management Internship Pathway \n Location: Jakarta (Local Round); \n Regional Stage in Singapore for selected winners \n Open to: 3rd-year or final-year university students \n Apply by: 1 December 2026 at PGCAREERS.COM \n About the Opportunity \n PEAKathon is a business case competition where you team up to tackle a real business challenge, develop your skills, and get a taste of life at P&G. It is a fast-track route into the P&G Management Internship. The Top 3 Local Winners go directly to the final panel interview for internship path. \n What You Will Do \n Work on a real business challenge in a team. \n Bring your point of view, challenge assumptions, and show your thinking. \n Apply individually and get teamed up with new people, so you learn from different perspectives. \n Develop your skills through coaching and mentorship from P&G professionals. \n Pitch your ideas at the Local Round. Local winners may be selected to compete on the regional stage in Singapore. \n The Journey \n Individual Registration \n Online Assessment \n Team Formation \n Team Video Submission \n Local Round \n Regional Selection, Singapore \n Job Qualifications \n Who You Are (Eligibility) \n You are a 3rd-year or final-year university student. \n You are still enrolled at university when you apply. \n You are happy to apply individually. You don't need a pre-formed team. \n You are willing to bring your own point of view, challenge assumptions, and show your thinking. \n What's in It for You \n Fast-track your career: the Top 3 Local Winners go directly to the final panel interview for the P&G Management Internship path. \n Regional exposure: local winners may pitch on the Regional Stage in Singapore for the selected team. \n Learning: coaching and mentorship from P&G professionals. \n Network: you sign up on your own and meet new teammates. \n How to Apply \n Register individually at PGCAREERS.COM before 1 December 2026 . \n Job Schedule \nFull time \n Job Number \nR000162972 \n Job Segmentation \nInternships",
+   "origin": "P&G",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-11-23T14:04:15+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "medium",
+   "ghost_reasons": [
+    "Posted 36 days ago"
+   ],
+   "category": "other",
+   "timing": "good",
+   "flags": [
+    "Mentions final-year students or graduates; check eligibility"
    ],
    "score": 14
   },
@@ -1625,7 +1708,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 34 days ago"
+    "Posted 35 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1677,7 +1760,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 81 days ago"
+    "Posted 82 days ago"
    ],
    "category": "other",
    "timing": "good",
@@ -1704,7 +1787,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 57 days ago"
+    "Posted 58 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1731,7 +1814,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 47 days ago"
+    "Posted 48 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1758,7 +1841,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 61 days ago"
+    "Posted 62 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1785,7 +1868,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 228 days ago"
+    "Posted 229 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1812,7 +1895,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 47 days ago"
+    "Posted 48 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1839,7 +1922,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 2073 days ago"
+    "Posted 2074 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1866,7 +1949,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 55 days ago"
+    "Posted 56 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1893,7 +1976,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 33 days ago"
+    "Posted 34 days ago"
    ],
    "category": "other",
    "timing": "long",
@@ -1921,7 +2004,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 71 days ago"
+    "Posted 72 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1948,7 +2031,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 436 days ago"
+    "Posted 437 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1975,7 +2058,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 63 days ago"
+    "Posted 64 days ago"
    ],
    "category": "other",
    "timing": "long",
@@ -2022,6 +2105,15 @@
    "title": "Datacenter IT Technician Trainee (12 months), Data Centre Operations, Melbourne",
    "closed_at": "2026-12-15T16:02:44+00:00",
    "url": "https://www.amazon.jobs/en/jobs/10627577/datacenter-it-technician-trainee-12-months-data-centre-operations-melbourne"
+  },
+  {
+   "ids": [
+    "amazon:10636261"
+   ],
+   "company": "Amazon Corporate Services Pty Ltd",
+   "title": "Logistics Associate, AWS Logistics Services",
+   "closed_at": "2026-12-24T02:41:19+00:00",
+   "url": "https://www.amazon.jobs/en/jobs/10636261/logistics-associate-aws-logistics-services"
   },
   {
    "ids": [
@@ -2287,33 +2379,6 @@
   },
   {
    "ids": [
-    "workday:gsk:452660"
-   ],
-   "company": "GSK",
-   "title": "Site Intern - Logistics",
-   "closed_at": "2026-12-17T02:29:43+00:00",
-   "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Indonesia---DKI-Jakarta---Jakarta-Timur/Site-Intern---Logistics_452660"
-  },
-  {
-   "ids": [
-    "workday:gsk:452661"
-   ],
-   "company": "GSK",
-   "title": "Site Intern - Production",
-   "closed_at": "2026-12-17T02:29:43+00:00",
-   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Indonesia---DKI-Jakarta---Jakarta-Timur/Site-Intern---Production_452661"
-  },
-  {
-   "ids": [
-    "workday:gsk:453123"
-   ],
-   "company": "GSK",
-   "title": "Site Intern - Quality",
-   "closed_at": "2026-12-23T02:25:55+00:00",
-   "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Indonesia---DKI-Jakarta---Jakarta-Timur/Site-Intern---Quality_453123"
-  },
-  {
-   "ids": [
     "remoteok:1138770"
    ],
    "company": "HILLSIDE ASSETS LIMITED",
@@ -2338,6 +2403,24 @@
    "title": "Graduate Engineer",
    "closed_at": "2026-12-06T03:17:05+00:00",
    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Melbourne-Australia/Graduate-Engineer_R68934"
+  },
+  {
+   "ids": [
+    "workday:motorolasolutions:R71232"
+   ],
+   "company": "Motorola Solutions",
+   "title": "Pre-Sales Engineer Intern",
+   "closed_at": "2026-12-24T02:41:19+00:00",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Jakarta-Indonesia/Pre-Sales-Engineer-Intern_R71232"
+  },
+  {
+   "ids": [
+    "workday:pg:R000162236"
+   ],
+   "company": "P&G",
+   "title": "P&G Indonesia Management Internship - BRAND",
+   "closed_at": "2026-12-03T21:34:59+00:00",
+   "url": "https://pg.wd5.myworkdayjobs.com/1000/job/JAKARTA-GENERAL-OFFICE/P-G-Indonesia-Management-Internship---BRAND_R000162236"
   },
   {
    "ids": [
