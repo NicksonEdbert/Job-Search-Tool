@@ -1,29 +1,29 @@
 {
- "generated_at": "2026-12-24T02:41:19+00:00",
+ "generated_at": "2026-12-25T02:36:35+00:00",
  "counts": {
-  "postings_scanned": 6890,
-  "internships": 57,
-  "cyber": 3,
-  "tech": 10,
-  "jakarta": 50,
-  "melbourne": 6,
-  "remote": 1,
+  "postings_scanned": 6910,
+  "internships": 72,
+  "cyber": 4,
+  "tech": 11,
+  "jakarta": 65,
+  "melbourne": 5,
+  "remote": 2,
   "by_type": {
-   "internship": 24,
-   "entry": 33,
+   "internship": 27,
+   "entry": 45,
    "student": 0,
    "volunteer": 0
   },
-  "new": 1
+  "new": 10
  },
  "sources": [
   {
    "company": "3M",
    "ats": "workday",
    "slug": "3m|wd1|Search",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://3m.wd1.myworkdayjobs.com/wday/cxs/3m/Search/jobs) (https://3m.wd1.myworkdayjobs.com/wday/cxs/3m/Search/jobs)"
   },
   {
    "company": "99 Group (Rumah123)",
@@ -46,23 +46,23 @@
    "ats": "greenhouse",
    "slug": "agoda",
    "ok": true,
-   "postings": 301,
+   "postings": 297,
    "error": null
   },
   {
    "company": "AIA",
    "ats": "workday",
    "slug": "aia|wd3|External",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://aia.wd3.myworkdayjobs.com/wday/cxs/aia/External/jobs) (https://aia.wd3.myworkdayjobs.com/wday/cxs/aia/External/jobs)"
+   "error": null
   },
   {
    "company": "Airwallex",
    "ats": "ashby",
    "slug": "airwallex",
    "ok": true,
-   "postings": 523,
+   "postings": 526,
    "error": null
   },
   {
@@ -70,7 +70,7 @@
    "ats": "workable",
    "slug": "ajaib",
    "ok": true,
-   "postings": 104,
+   "postings": 106,
    "error": null
   },
   {
@@ -86,7 +86,7 @@
    "ats": "amazon",
    "slug": "amazon",
    "ok": true,
-   "postings": 100,
+   "postings": 102,
    "error": null
   },
   {
@@ -94,7 +94,7 @@
    "ats": "remoteboard",
    "slug": "arbeitnow",
    "ok": true,
-   "postings": 150,
+   "postings": 151,
    "error": null
   },
   {
@@ -118,7 +118,7 @@
    "ats": "greenhouse",
    "slug": "binance",
    "ok": true,
-   "postings": 233,
+   "postings": 235,
    "error": null
   },
   {
@@ -166,7 +166,7 @@
    "ats": "smartrecruiters",
    "slug": "canva",
    "ok": true,
-   "postings": 36,
+   "postings": 30,
    "error": null
   },
   {
@@ -182,7 +182,7 @@
    "ats": "greenhouse",
    "slug": "cultureamp",
    "ok": true,
-   "postings": 18,
+   "postings": 24,
    "error": null
   },
   {
@@ -190,7 +190,7 @@
    "ats": "greenhouse",
    "slug": "datadog",
    "ok": true,
-   "postings": 379,
+   "postings": 375,
    "error": null
   },
   {
@@ -230,7 +230,7 @@
    "ats": "smartrecruiters",
    "slug": "grab",
    "ok": true,
-   "postings": 417,
+   "postings": 416,
    "error": null
   },
   {
@@ -245,9 +245,9 @@
    "company": "GSK",
    "ats": "workday",
    "slug": "gsk|wd5|GSKCareers",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs) (https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs)"
+   "error": null
   },
   {
    "company": "HM Sampoerna",
@@ -310,7 +310,7 @@
    "ats": "lever",
    "slug": "lalamove",
    "ok": true,
-   "postings": 140,
+   "postings": 142,
    "error": null
   },
   {
@@ -333,25 +333,25 @@
    "company": "Mastercard",
    "ats": "workday",
    "slug": "mastercard|wd1|CorporateCareers",
-   "ok": true,
-   "postings": 1,
-   "error": null
+   "ok": false,
+   "postings": 0,
+   "error": "failed after 3 tries: HTTP 429 (https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs) (https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs)"
   },
   {
    "company": "MongoDB",
    "ats": "greenhouse",
    "slug": "mongodb",
    "ok": true,
-   "postings": 445,
+   "postings": 441,
    "error": null
   },
   {
    "company": "Motorola Solutions",
    "ats": "workday",
    "slug": "motorolasolutions|wd5|Careers",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/Careers/jobs) (https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/Careers/jobs)"
   },
   {
    "company": "Ninja Van",
@@ -366,7 +366,7 @@
    "ats": "lever",
    "slug": "nium",
    "ok": true,
-   "postings": 39,
+   "postings": 40,
    "error": null
   },
   {
@@ -374,16 +374,16 @@
    "ats": "greenhouse",
    "slug": "okx",
    "ok": true,
-   "postings": 422,
+   "postings": 424,
    "error": null
   },
   {
    "company": "P&G",
    "ats": "workday",
    "slug": "pg|wd5|1000",
-   "ok": true,
-   "postings": 4,
-   "error": null
+   "ok": false,
+   "postings": 0,
+   "error": "failed after 3 tries: HTTP 429 (https://pg.wd5.myworkdayjobs.com/wday/cxs/pg/1000/jobs) (https://pg.wd5.myworkdayjobs.com/wday/cxs/pg/1000/jobs)"
   },
   {
    "company": "Pahamify",
@@ -413,17 +413,17 @@
    "company": "Pfizer",
    "ats": "workday",
    "slug": "pfizer|wd1|PfizerCareers",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs) (https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs)"
   },
   {
    "company": "PwC (campus)",
    "ats": "workday",
    "slug": "pwc|wd3|Global_Campus_Careers",
-   "ok": false,
-   "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Campus_Careers/jobs) (https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Campus_Careers/jobs)"
+   "ok": true,
+   "postings": 29,
+   "error": null
   },
   {
    "company": "PwC (experienced)",
@@ -454,7 +454,7 @@
    "ats": "remoteboard",
    "slug": "remoteok",
    "ok": true,
-   "postings": 1,
+   "postings": 3,
    "error": null
   },
   {
@@ -494,7 +494,7 @@
    "ats": "smartrecruiters",
    "slug": "seek",
    "ok": true,
-   "postings": 54,
+   "postings": 53,
    "error": null
   },
   {
@@ -502,7 +502,7 @@
    "ats": "ashby",
    "slug": "sophos",
    "ok": true,
-   "postings": 108,
+   "postings": 105,
    "error": null
   },
   {
@@ -518,16 +518,16 @@
    "ats": "greenhouse",
    "slug": "stripe",
    "ok": true,
-   "postings": 726,
+   "postings": 722,
    "error": null
   },
   {
    "company": "Unilever",
    "ats": "workday",
    "slug": "unilever|wd3|Unilever_Experienced_Professionals",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs) (https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs)"
+   "error": null
   },
   {
    "company": "Versent",
@@ -541,9 +541,9 @@
    "company": "Visa",
    "ats": "workday",
    "slug": "visa|wd5|Visa",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs) (https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs)"
   },
   {
    "company": "Xendit",
@@ -577,7 +577,7 @@
    "work_mode": "onsite",
    "role_type": "internship",
    "first_seen": "2026-12-24T02:41:19+00:00",
-   "is_new": true,
+   "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -591,20 +591,20 @@
    "score": 77
   },
   {
-   "id": "successfactors:careers.ey.com:1427345133",
-   "title": "Technology Risk - Associate",
-   "company": "EY",
-   "location": "Jakarta, ID, 12190",
-   "url": "https://careers.ey.com/ey/job/Jakarta-Technology-Risk-Associate-12190/1427345133/",
-   "source": "successfactors",
-   "posted_at": null,
-   "text": "At EY, you’ll have the chance to build a career as unique as you are, with the global scale, support, inclusive culture and technology to become the best version of you. And we’re counting on your unique voice and perspective to help EY become even better, too. Join us and build an exceptional experience for yourself, and a better working world for all.",
-   "origin": "EY",
+   "id": "workday:pwc:710876WD",
+   "title": "Associate 2 - Risk Assurance - Governance, Risk, Compliance (GRC) - FY27",
+   "company": "PwC (campus)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/Associate-2---Risk-Assurance---Governance--Risk--Compliance--GRC----FY26_710876WD",
+   "source": "workday",
+   "posted_at": "2026-11-24T02:38:07+00:00",
+   "text": "",
+   "origin": "PwC (campus)",
    "where": "jakarta",
    "work_mode": "onsite",
    "role_type": "entry",
    "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": false,
+   "is_new": true,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -641,6 +641,31 @@
    "score": 67
   },
   {
+   "id": "successfactors:careers.ey.com:1427345133",
+   "title": "Technology Risk - Associate",
+   "company": "EY",
+   "location": "Jakarta, ID, 12190",
+   "url": "https://careers.ey.com/ey/job/Jakarta-Technology-Risk-Associate-12190/1427345133/",
+   "source": "successfactors",
+   "posted_at": null,
+   "text": "At EY, you’ll have the chance to build a career as unique as you are, with the global scale, support, inclusive culture and technology to become the best version of you. And we’re counting on your unique voice and perspective to help EY become even better, too. Join us and build an exceptional experience for yourself, and a better working world for all.",
+   "origin": "EY",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "cyber",
+   "timing": "unknown",
+   "flags": [],
+   "score": 64
+  },
+  {
    "id": "successfactors:jobs.sea.deloitte.com:1371386966",
    "title": "T&T - Analyst - SOC Analyst (L1) - ID",
    "company": "Deloitte (SEA)",
@@ -666,6 +691,34 @@
     "Asks for 4+ years of experience"
    ],
    "score": 64
+  },
+  {
+   "id": "remoteok:1139465",
+   "title": "Information Technology Services Support Specialist",
+   "company": "PetVet Care Centers",
+   "location": "Remote (Memphis)",
+   "url": "https://remoteOK.com/remote-jobs/remote-information-technology-services-support-specialist-petvet-care-centers-1139465",
+   "source": "remoteok",
+   "posted_at": "2026-12-23T16:00:15+00:00",
+   "text": "At PetVet Care Centers, our mission is to improve the lives of animals and people â providing exceptional and compassionate care at every stage â for all the moments that matter.\n Because life is better with pets. \n We deliver the Ultimate Care Experience â every pet, every client, every time. That starts with a Culture of Care that supports our team members as much as the pets and clients we serve.\n With more than 400 locally led hospitals and over 11,000 team members nationwide , we offer:\n Local autonomy with national support\n Career mobility and development opportunities\n A collaborative, inclusive environment where your wellbeing comes first\n You care for pets. We care for you. \n Position Overview \n The ITS Support Specialist is a primary point of contact for technology support across PetVet Care Centers, delivering responsive, customer-focused assistance to employees in corporate offices, hospitals, and field locations. The role provides first- and second-level technical support, manages incidents and service requests, and helps employees return to work quickly with clear communication and thoughtful follow-through. Working within the internal ITS Service Desk, this position troubleshoots end-user technology, completes approved account and equipment requests, coordinates with specialized ITS teams and service providers, and documents work in the IT service management platform. The Specialist owns the customer experience through resolution or a well-managed escalation.\n Customer Service & Communication \n Deliver respectful, patient, and professional service to every PetVet employee, regardless of role, location, or technical familiarity.\n Listen actively, explain technical information in plain language, set realistic expectations, and provide timely status updates.\n Take ownership of the employee experience; coordinate and follow through on escalated issues rather than simply transferring a ticket.\n Handle high-priority and stressful situations calmly while balancing urgency, impact, and service quality.\n Incident Management & Technical Support \n Monitor assigned phone, email, portal, and ticket queues; accurately log, categorize, prioritize, troubleshoot, and resolve incidents in the ITSM platform.\n Provide remote and, where applicable, on-site support for Windows devices, Microsoft 365, collaboration tools, phones, printing, peripherals, connectivity, and supported business applications.\n Identify business-critical hospital disruptions, follow incident and escalation procedures, and engage appropriate infrastructure, security, application, or vendor teams.\n Track open incidents through resolution, verify outcomes with employees, and maintain complete, actionable ticket notes.\n Service Requests & User Administration \n Fulfill standard approved requests for user access, account changes, software, devices, and onboarding/offboarding in accordance with defined security procedures.\n Perform authorized tasks in Microsoft 365, Active Directory and/or Microsoft Entra ID and related platforms within role-based permissions.\n Coordinate request approvals, dependencies, and handoffs while keeping requesters informed.\n IT Purchasing & Equipment Fulfillment \n Assist with IT equipment and software purchasing requests as assigned, including validating requirements, obtaining necessary approvals, and tracking orders through fulfillment.\n Coordinate with vendors and internal ITS teams on equipment quotations, ordering, inventory, deployment, shipping, returns, and asset management as applicable.\n For designated on-site positions, assist with receiving, staging, configuring, and preparing equipment for deployment.\n Documentation & Continuous Improvement \n Follow and improve knowledge articles, standard operating procedures, escalation guides, and service request workflows.\n Identify recurring issues, recommend practical improvements, and share knowledge with teammates.\n Participate in training, service desk readiness activities, and",
+   "origin": "RemoteOK",
+   "where": "remote",
+   "work_mode": "remote",
+   "role_type": "entry",
+   "first_seen": "2026-12-25T02:36:35+00:00",
+   "is_new": true,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Not from the company's own hiring page",
+    "No warning signs found"
+   ],
+   "category": "tech",
+   "timing": "unknown",
+   "flags": [
+    "Remote: check he can work from Indonesia or Australia"
+   ],
+   "score": 55
   },
   {
    "id": "smartrecruiters:grab:744000167077429",
@@ -718,20 +771,20 @@
    "score": 54
   },
   {
-   "id": "successfactors:careers.ey.com:1073580001",
-   "title": "CBS - Internal Audit (System & Procedure) Associate",
-   "company": "EY",
-   "location": "Jakarta, ID, 12190",
-   "url": "https://careers.ey.com/ey/job/Jakarta-CBS-Internal-Audit-%28System-&-Procedure%29-Associate-12190/1073580001/",
-   "source": "successfactors",
-   "posted_at": null,
-   "text": "Join our Core Business Services (CBS) team and you will help support the important business enablement functions that keep our organization running strong. As a CBS professional, you will work across teams to provide the knowledge, resources and tools that help EY deliver exceptional quality service to our clients, win in the marketplace and support EY’s growth and profitability. Major teams within CBS include Finance, Asset Management, Information Technology, Talent, Legal, Brand Marketing and Communications, Business Development, and Risk Management.",
-   "origin": "EY",
+   "id": "workday:pwc:739552WD",
+   "title": "IT Governance Associate FY27",
+   "company": "PwC (campus)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/IT-Governance-Associate-FY27_739552WD",
+   "source": "workday",
+   "posted_at": "2026-11-24T02:38:27+00:00",
+   "text": "",
+   "origin": "PwC (campus)",
    "where": "jakarta",
    "work_mode": "onsite",
    "role_type": "entry",
    "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": false,
+   "is_new": true,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -785,10 +838,35 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 55 days ago"
+    "Posted 56 days ago"
    ],
    "category": "tech",
    "timing": "good",
+   "flags": [],
+   "score": 44
+  },
+  {
+   "id": "successfactors:careers.ey.com:1073580001",
+   "title": "CBS - Internal Audit (System & Procedure) Associate",
+   "company": "EY",
+   "location": "Jakarta, ID, 12190",
+   "url": "https://careers.ey.com/ey/job/Jakarta-CBS-Internal-Audit-%28System-&-Procedure%29-Associate-12190/1073580001/",
+   "source": "successfactors",
+   "posted_at": null,
+   "text": "Join our Core Business Services (CBS) team and you will help support the important business enablement functions that keep our organization running strong. As a CBS professional, you will work across teams to provide the knowledge, resources and tools that help EY deliver exceptional quality service to our clients, win in the marketplace and support EY’s growth and profitability. Major teams within CBS include Finance, Asset Management, Information Technology, Talent, Legal, Brand Marketing and Communications, Business Development, and Risk Management.",
+   "origin": "EY",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "tech",
+   "timing": "unknown",
    "flags": [],
    "score": 44
   },
@@ -844,34 +922,7 @@
    "flags": [
     "Asks for 6 months; he's free about 3"
    ],
-   "score": 40
-  },
-  {
-   "id": "workday:pg:R000160622",
-   "title": "PRIMA Internship Program",
-   "company": "P&G",
-   "location": "JAKARTA PLANT",
-   "url": "https://pg.wd5.myworkdayjobs.com/1000/job/JAKARTA-PLANT/PRIMA-Internship-Program_R000160622",
-   "source": "workday",
-   "posted_at": "2026-11-19T00:00:00+00:00",
-   "text": "Job Location \nJAKARTA PLANT \n Job Description \n Are you ready to develop new skills by mastering the latest production technology for the world’s biggest brands? We invite you to join PRIMA (Plant Technician Ready Makers Academy) Internship Program at PT Procter & Gamble Operations Indonesia.\n This program is designed to equip aspiring plant technicians like you with the essential skills, knowledge, and hands-on experience required for success career in the industry. At P&G, we are committed to investing in and nurturing talented individuals, providing invaluable theoretical and practical experiences right within our plant.\n As a participant in the PRIMA program, you will gain extensive work competencies through a balanced approach: 70% hands-on experience in production operations, 20% guided mentorship from the experts, and 10% engaging classroom training and workshop. You will immerse yourself in P&G’s high standards and methods, enhancing your capabilities and preparing you for future challenges. Plus, you will have the opportunity to lead impactful projects that directly contribute to our business objectives.\n Are you ready to take on this challenge? \n You may be placed in one of the packing or making operations. Your mission will include:\n Supporting the operation as an area operator while following high standards of P&G Jakarta Plant's Foundation (safety, quality, stewardship, and citizenship) to deliver the perfect quality product to our consumers and maintain high performance of production lines\n Contributing to the daily management system\n Leading one or more key projects aimed at eliminating losses in operations\n Job Qualifications \n We are seeking candidates who possess the following qualification and we will prioritize the candidate from Karawang City. \n Willingness to complete a 1-year PRIMA program\n Willingness to follow rotating shift schedule at Jakarta Plant\n Currently enrolled in the penultimate year of a diploma program or a recent graduate in Electrical Engineering, Mechanical Engineering, or Mechatronic Engineering\n Strong academic performance (minimum GPA of 3.2 out of 4.0)\n Active participation in campus activities or external organization\n Proficient in English (writing, reading, and speaking)\n Computer literacy\n Willingness to be based at PT P&G Operations Indonesia in the Karawang Industrial Area, West Java\n ABOUT US \n We produce globally recognized brands and we grow the best business leaders in the industry. With a portfolio of trusted brands as diverse as ours, it is paramount our leaders are able to lead with courage the vast array of brands, categories and functions. We serve consumers around the world with one of the strongest portfolios of trusted, quality, leadership brands, including Always®, Ariel®, Gillette®, Head & Shoulders®, Herbal Essences®, Oral-B®, Pampers®, Pantene®, Tampax® and more. Our community includes operations in approximately 70 countries worldwide.\n Visit http://www.pg.com to know more.\n Our consumers are diverse and our talents - internally - mirror this diversity to best serve it. That is why we’re committed to building a winning culture based on Inclusion and our ideal candidate is passionate about the same principle: you will join our daily effort of being “in touch” so we craft brands and products to improve the lives of the world’s consumers now and in the future. We want you to inspire us with your unrivaled ideas.\n We are committed to providing equal opportunities in employment. We do not discriminate against individuals on the basis of race, color, gender, age, national origin, religion, sexual orientation, gender identity or expression, marital status, citizenship, disability, veteran status, HIV/AIDS status, or any other legally protected factor.\n Job Schedule \nFull time \n Job Number \nR000160622 \n Job Segmentation \nPlant Technicians",
-   "origin": "P&G",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T14:04:15+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "medium",
-   "ghost_reasons": [
-    "Posted 35 days ago"
-   ],
-   "category": "tech",
-   "timing": "unknown",
-   "flags": [
-    "Mentions final-year students or graduates; check eligibility"
-   ],
-   "score": 36
+   "score": 35
   },
   {
    "id": "lever:kogan:ef7bc25b-2238-468b-a48a-d335bbe9b1d2",
@@ -891,7 +942,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 64 days ago"
+    "Posted 65 days ago"
    ],
    "category": "tech",
    "timing": "good",
@@ -901,19 +952,46 @@
    "score": 32
   },
   {
-   "id": "smartrecruiters:seek:744000167801541",
-   "title": "Marketing Associate, Customer Engagement",
-   "company": "SEEK / JobStreet",
-   "location": "Cremorne, Victoria, Australia, Hybrid",
-   "url": "https://jobs.smartrecruiters.com/SEEK/744000167801541-marketing-associate-customer-engagement-",
-   "source": "smartrecruiters",
-   "posted_at": "2026-12-18T03:47:37+00:00",
-   "text": "Job Description\nDesign and manage automated, multi-step customer journeys across relevant lifecycle stages\n Own day-to-day journey health monitoring — tracking volumes, engagement and conversions to surface issues and opportunities\n Use performance and customer insights to recommend and prioritise journey optimisations\n Translate customer insights, business requirements and pain points into journey briefs, audiences, messaging and channel plans\n Build and manage audience segments using customer data and behavioural triggers\n Partner with technical platform teams to resolve data, integration, automation and deployment issues\n Support journey roadmap development across 8 APAC markets in collaboration with the Marketing Manager\n Build and manage automated, multi-step candidate journeys across relevant lifecycle stages.\n Support the day-to-day management of the candidate journey and campaign program, including the always-on email calendar, briefing and coordination with stakeholders and agencies.\n Monitor journey health, volumes and conversions to identify issues and opportunities early, and report on email and channel performance, including send volumes and reach alongside visit and engagement rates.\n Use performance data and customer insights to recommend optimisations that improve relevance and engagement, and share those insights with stakeholders.\n Explore and apply AI tools to improve how we work, such as insight generation, reporting, content variations and testing, checking outputs for accuracy and brand fit and using approved tools only.\n Build and manage audience segments using customer data and behavioural triggers, applying exclusions, consent and contact-frequency rules.\n Build effective working relationships with marketing colleagues and business stakeholders, translating insights, business requirements and pain points into journey briefs, audiences, messaging and channel plans.\n Deliver email and channel activity for SEEK Volunteer as required.\n Work with technical platform teams to resolve data, integration, automation and deployment issues.\n Support the Senior Marketing Manager on journey roadmap development across our 8 APAC markets, and support country teams with local campaigns.\nQualifications\nExperience using enterprise marketing automation software, preferably Salesforce Marketing Cloud.\n Experience building customer journeys or multi-step campaigns, with the ability to grow into more complex, multi-channel journeys.\n Hands-on experience using AI tools in your work, with curiosity about how they can improve customer engagement and a willingness to keep learning as they evolve.\n Experience interpreting campaign and journey performance and using insights to recommend improvements.\n Working knowledge of segmentation, personalisation, customer data and behavioural triggers, including data quality, consent and contact-frequency considerations.\n Working knowledge of marketing automation capabilities such as journey orchestration, audience management, automation workflows and email deployment.\n Experience using reporting and analytics tools to track performance and communicate actionable insights.\n Interest in AI-enabled marketing, such as prompting, reusable workflows, AI-assisted analysis and personalisation, and the judgement to combine AI efficiency with human creativity and critical thinking.\n Exposure to MarTech and analytics tools such as Salesforce, Braze, Google Analytics, Segment CDP, Databricks or Tableau.\n Understanding of AMPscript, SQL, HTML or JavaScript, and Salesforce Marketing Cloud certification, are desirable.\nAdditional Information\nAt SEEK, we are passionate about fostering a culture of inclusion and wellbeing that embraces and values the diversity of our people. We are a purpose driven business that works with heart.\n We know teams with diverse ideas, experiences and perspectives are more creative and are critical to ensuring effective delivery and innovating to enable our future success. As su",
-   "origin": "SEEK / JobStreet",
-   "where": "melbourne",
-   "work_mode": "hybrid",
+   "id": "workday:pwc:650008WD-1",
+   "title": "Internship - Consulting - SAP",
+   "company": "PwC (campus)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Jakarta/Internship---Consulting---SAP_650008WD-1",
+   "source": "workday",
+   "posted_at": "2026-12-22T00:00:00+00:00",
+   "text": "Line of Service \nAdvisory \n Industry/Sector \nNot Applicable \n Specialism \nSAP \n Management Level \nIntern/Trainee \n Job Description & Summary \nAt PwC, our people in business application consulting specialise in consulting services for a variety of business applications, helping clients optimise operational efficiency. These individuals analyse client needs, implement software solutions, and provide training and support for seamless integration and utilisation of business applications, enabling clients to achieve their strategic objectives.\nAs a SAP consulting generalist at PwC, you will focus on providing consulting services across various SAP applications to clients, analysing their needs, implementing software solutions, and offering training and support for effective utilisation of SAP applications. Your versatile knowledge will allow you to assist clients in optimising operational efficiency and achieving their strategic objectives. \n Join PwC Consulting Indonesia as an SAP Consulting Intern and be part of a team that helps leading organizations transform their business through technology. At PwC, we empower our clients to maximize their SAP investments across key functions such as finance, supply chain, sales, engineering, and human capital. Our work spans consulting, system integration, and implementation services, with a strong emphasis on digital transformation through mobile, analytics, and cloud-based solutions. \n Driven by curiosity, you are a reliable, contributing member of a team. In our fast-paced environment, you will have the chance to work on a variety of assignments, each presenting varying challenges and scope. Every experience is an opportunity to learn and grow. You are encouraged to ask questions, take initiative, and produce quality work that adds value for our clients and contributes to our team’s success. During your time at the Firm, you start to establish your personal brand, paving the way to more opportunities.\n Examples of the skills, knowledge, and experiences you need to lead and deliver value at this level include but are not limited to:\n Apply a learning mindset and take ownership for your own development.\n Appreciate diverse perspectives, needs, and feelings of others.\n Adopt habits to sustain high performance and develop your potential.\n Actively listen, ask questions to check understanding, and clearly express ideas.\n Seek, reflect, act on, and give feedback.\n Gather information from a range of sources to analyse facts and discern patterns.\n Commit to understanding how the business works and building commercial awareness.\n Learn and apply professional and technical standards (e.g. refer to specific PwC tax and audit guidance), uphold the Firm's code of conduct and independence requirements.\n As an intern, you’ll gain hands-on experience working alongside experienced consultants on real client projects. Your contributions will include:\n Assisting in the design, configuration, and implementation of SAP solutions tailored to client needs.\n Supporting the analysis of business requirements and helping develop functional specifications.\n Participating in system testing, issue resolution, and performance tuning.\n Providing end-user support and training to ensure successful adoption.\n Contributing to project documentation, reporting, and knowledge sharing.\n Collaborating with PwC teams and clients to deliver high-impact SAP services.\n Staying informed on SAP innovations and industry best practices.\n At PwC, we value individuals who are curious, adaptable, and committed to excellence. You’ll be expected to work in a fast-paced, collaborative environment, engaging with diverse teams and clients. Every experience is an opportunity to learn, grow, and build your personal brand.\n Key attributes and skills we seek include:\n A growth mindset and proactive approach to learning.\n Respect for diverse perspectives and effective collaboration.\n Strong communication skills—listening actively and expressing idea",
+   "origin": "PwC (campus)",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-12-25T02:36:35+00:00",
+   "is_new": true,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [
+    "Mentions final-year students or graduates; check eligibility"
+   ],
+   "score": 29
+  },
+  {
+   "id": "workday:pwc:780359WD",
+   "title": "Assurance Associate FY28 - External Audit",
+   "company": "PwC (campus)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/Assurance-Associate-FY28---External-Audit_780359WD",
+   "source": "workday",
+   "posted_at": "2026-12-17T02:36:53+00:00",
+   "text": "",
+   "origin": "PwC (campus)",
+   "where": "jakarta",
+   "work_mode": "onsite",
    "role_type": "entry",
-   "first_seen": "2026-12-19T01:21:05+00:00",
+   "first_seen": "2026-12-20T01:00:25+00:00",
    "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
@@ -978,19 +1056,19 @@
    "score": 24
   },
   {
-   "id": "workday:mastercard:R-296510",
-   "title": "Associate Managing Consultant – Deploy",
-   "company": "Mastercard",
-   "location": "Jakarta, Indonesia (6th Floor)",
-   "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Jakarta-Indonesia-6th-Floor/Associate-Managing-Consultant---Deploy_R-296510",
+   "id": "workday:pwc:739928WD",
+   "title": "FY 27 - Internship - IFS - External Communication (Electronic Direct Mail)",
+   "company": "PwC (campus)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Jakarta/FY-27---Internship---IFS---External-Communication--Electronic-Direct-Mail-_739928WD",
    "source": "workday",
-   "posted_at": "2026-12-11T02:41:33+00:00",
-   "text": "",
-   "origin": "Mastercard",
+   "posted_at": "2026-12-11T00:00:00+00:00",
+   "text": "Line of Service \nInternal Firm Services \n Industry/Sector \n Specialism \nIFS - Brand & Communications \n Management Level \nIntern/Trainee \n Job Description & Summary \nPwC Indonesia is an inclusive and equal-opportunity employer that does not discriminate based on physical disabilities, gender, race, religion, or age. Your application will be treated fairly and assessed solely based on job requirements and competencies.\nAt PwC, our people in brand management, marketing and sales focus on collaboration to develop and execute strategic sales and marketing initiatives. These individuals focus on driving revenue growth, promoting the Firm's services, enhancing brand visibility, and capturing new business opportunities. They utilise market research, digital marketing, creative campaigns, and effective sales strategies to engage clients, enhance the firm's brand and market presence, and achieve organisational targets.\nIn brand management at PwC, you will focus on developing and implementing strategies to enhance and protect the company's brand image. You will manage brand campaigns, conduct market research, and confirm consistency across all channels. \n As an Electronic Direct Mail Intern at PwC Indonesia, you will play a vital role in designing and delivering impactful email marketing campaigns that effectively communicate our brand message and drive customer engagement. You will gain hands-on experience collaborating with cross-functional teams to optimize email strategies and enhance our customer outreach efforts. Your responsibilities will include:\n Assist with day-to-day SFMC operations (Email Studio, Journey Builder, etc.) \n Help build, test, and schedule email campaigns and journeys. \n Support data-related tasks: imports, segmentation, audience lists, and basic reporting. \n Perform quality checks and help troubleshoot issues in campaigns. \n Document processes and support general marketing operations as needed. \n Requirements: \n Currently studying IS/IT, Computer Science, Data Analytics, Statistics, Business Analytics, Digital Marketing, or other relevant disciplines with a strong interest in marketing technology and data. \n Experience in Salesforce CRM/Marketing cloud  and consent management is an advantage. \n Comfortable working with data (Excel/Google Sheets, CSV files). \n Strong attention to detail and willingness to learn SFMC tools. \n Proficient in English. \n Good communication skills and ability to follow processes and deadlines. \n Education (if blank, degree and/or field of study not specified) \nDegrees/Field of Study required: \nDegrees/Field of Study preferred: \n Certifications (if blank, certifications not specified) \n Required Skills \n Optional Skills \nAccepting Feedback, Accepting Feedback, Active Listening, Advertising, Brand Activation, Brand Activation Planning, Brand Architecture, Brand Management, Brand Marketing, Brand Storytelling, Brand Strategy, Business Communications, Business Writing, Communication, Competitive Analysis, Content Development, Corporate Media, Digital Merchandising, Emotional Regulation, Empathy, External Communications, Inclusion, Intellectual Curiosity, Marketing Operations, Market Research {+ 10 more} \n Desired Languages (If blank, desired languages not specified) \n Travel Requirements \n0% \n Available for Work Visa Sponsorship? \nNo \n Government Clearance Required? \nNo \n Job Posting End Date",
+   "origin": "PwC (campus)",
    "where": "jakarta",
    "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-12-14T09:59:54+00:00",
+   "role_type": "internship",
+   "first_seen": "2026-12-20T01:00:25+00:00",
    "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
@@ -1055,33 +1133,6 @@
     "Asks for 2+ years of experience"
    ],
    "score": 22
-  },
-  {
-   "id": "smartrecruiters:grab:744000167799665",
-   "title": "Intern [GIP] - Strategy & Planning (Solo)",
-   "company": "Grab",
-   "location": "Solo, Indonesia",
-   "url": "https://jobs.smartrecruiters.com/Grab/744000167799665-intern-gip-strategy-planning-solo-",
-   "source": "smartrecruiters",
-   "posted_at": "2026-12-18T03:15:00+00:00",
-   "text": "Uraian Pekerjaan\nThe Critical Tasks You Will Perform \n Researching, analyzing, and developing strategic recommendations for city growth initiatives.\n Support the planning, coordination, and execution of projects from conception through completion.\n Gather and analyze data and on-ground observation to support initial strategic decision-making and project outcomes.\n Prepare reports, presentations, and documentation that communicate project progress and strategic findings.\n You will use approved AI tools to support research, meeting summaries, requirements documentation, or test-scenario drafting, and verify outputs before use.\n This internship will be based Onsite in Solo\nKualifikasi\nWhat Essential Skills You Will Need \n You are pursuing an Bachelor Degree or Undergraduate majoring in Business/Economics/Management\n Available for full-time within 4.5 months\n Capable to dissect complex analyses and translate these into applicable business insights\n You can clarify business needs by asking focused questions and documenting requirements in user stories or acceptance criteria\n You can re-present business processes using clear process flows or other structured documentation\n You have experience engaging with AI tools and emerging technologies to enhance productivity, improve workflows, and contribute new ideas\nInformasi Tambahan\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer our Interns:\n Comprehensive training and personal development programs: You will develop your soft skills and hard skills curated for you\n Mentoring by the Grab Leaders: You will be accompanied by a team of experienced leaders during the internship program\n Government Medical benefit: We have you covered with BPJAMSOSTEK programs\n Engagement and networking activities: You will participate in fun & interactive engagements that not only entertain but also provide valuable networking opportunities\n Balancing personal commitments and life's demands are made easier with our Flex Work arrangements such as differentiated hours",
-   "origin": "Grab",
-   "where": "indonesia",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-12-19T01:21:05+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "check",
-   "flags": [
-    "5-month internship; check if a shorter stint is OK"
-   ],
-   "score": 20
   },
   {
    "id": "smartrecruiters:grab:744000168036539",
@@ -1163,19 +1214,19 @@
    "score": 19
   },
   {
-   "id": "workday:pg:R000162235",
-   "title": "P&G Indonesia Management Internship - SALES",
-   "company": "P&G",
-   "location": "JAKARTA GENERAL OFFICE",
-   "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/JAKARTA-GENERAL-OFFICE/P-G-Indonesia-Management-Internship---SALES_R000162235",
+   "id": "workday:pwc:653547WD",
+   "title": "IFS - Business Development Intern",
+   "company": "PwC (campus)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/IFS---Business-Development-Intern_653547WD",
    "source": "workday",
-   "posted_at": "2026-11-23T02:41:31+00:00",
+   "posted_at": "2026-12-02T02:37:15+00:00",
    "text": "",
-   "origin": "P&G",
+   "origin": "PwC (campus)",
    "where": "jakarta",
    "work_mode": "onsite",
    "role_type": "internship",
-   "first_seen": "2026-11-23T14:04:15+00:00",
+   "first_seen": "2026-12-01T10:57:34+00:00",
    "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
@@ -1188,15 +1239,40 @@
    "score": 19
   },
   {
-   "id": "successfactors:careers.ey.com:1032490801",
-   "title": "Risk Transformation (FSO) - Junior Consultant",
-   "company": "EY",
-   "location": "Jakarta, ID, 12190",
-   "url": "https://careers.ey.com/ey/job/Jakarta-Risk-Transformation-%28FSO%29-Junior-Consultant-12190/1032490801/",
-   "source": "successfactors",
-   "posted_at": null,
-   "text": "Who we are",
-   "origin": "EY",
+   "id": "workday:pwc:776561WD-1",
+   "title": "Associate - Advisory Deals - Corporate Valuation Advisory",
+   "company": "PwC (campus)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/Associate---Advisory-Deals---Corporate-Valuation-Advisory_776561WD-1",
+   "source": "workday",
+   "posted_at": "2026-11-27T02:37:25+00:00",
+   "text": "",
+   "origin": "PwC (campus)",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-26T04:10:44+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 19
+  },
+  {
+   "id": "workday:pwc:762256WD",
+   "title": "Associate - Deals Advisory - Transaction Services",
+   "company": "PwC (campus)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/Associate---Deals-Advisory---Transaction-Services_762256WD",
+   "source": "workday",
+   "posted_at": "2026-11-24T02:37:56+00:00",
+   "text": "",
+   "origin": "PwC (campus)",
    "where": "jakarta",
    "work_mode": "onsite",
    "role_type": "entry",
@@ -1213,47 +1289,20 @@
    "score": 19
   },
   {
-   "id": "successfactors:careers.ey.com:1243950601",
-   "title": "Junior Consultant - Supply Chain & Operations",
-   "company": "EY",
-   "location": "Jakarta, ID, 12190",
-   "url": "https://careers.ey.com/ey/job/Jakarta-Junior-Consultant-Supply-Chain-&-Operations-12190/1243950601/",
-   "source": "successfactors",
-   "posted_at": null,
-   "text": "EY Consulting is global practice with more than 70,000 people around the globe. We are building a better working world by transforming businesses through the power of people, technology and innovation. Our client-centric approach focuses on driving long-term value for our clients by solving their most strategic problems, and our consulting services are recognized by the global analyst community and our 25+ alliance partners. EY Consulting is made up of three sub-service lines: Business Consulting, Technology Consulting and People Advisory Services.\n What you will do \n As a member of the Business Consulting, you will contribute technically to Consulting client engagements and internal projects including business development. An important part of your role will be to actively establish internal and external professional relationships. You will also assist in identifying potential business opportunities for Ernst & Young within existing engagements and escalate these as appropriate.\n Our consultants are creative, analytical, self-driven, effective collaborators and leaders who work seamlessly within integrated teams in different environments. You will have access to world class methods and knowledge, and innovative EY learning program (such as EY Tech MBA) with the opportunity to build a better working world.\n As a Junior Consultant in our Consulting - Supply Chain & Operations team, you will gain the opportunity to work on projects across  Supply Chain , Procurement , Operational Excellence , and Manufacturing Excellence . If you already have experience in these areas, we would love to hear about it. If not, show us your potential to grow into a strong consultant in these fields—and we will provide the support and development to help you get there.\n Responsibilities, Qualifications, Certifications\n Client delivery responsibilities \n Contribute to engagement team to integrate client’s strategy and technology.\n Participate as a fieldwork team member in Consulting engagements for supply chain and operation management.\n Work effectively as a team member, sharing responsibility, providing support, maintaining communication, and updating senior team members on progress.\n Leverage data and technology to assist senior team members in providing innovative solutions to client’s challenges.\n Assist in preparing high quality work products for clients and other related parties in timely manner.\n Anticipate and identify risks within engagements and raise any issues with senior members of the team.\n Develop and maintain productive working relationships with client personnel.\n Qualifications: \n Have a bachelor’s degree in the areas of Industrial Engineering / Business Administration / Operation Management . Master’s degree will be an advantage.\n Fresh graduate with limited working experience.\n Min GPA 3.20 out of 4.00 from reputable universities.\n Understanding on the principles of business management.\n Excellent communication, presentation, and interpersonal skills.\n Fluency in Indonesia and proficiency in English is a mandatory, both verbal and written.\n Fluency in using key Microsoft Office.\n Have high ability to work individually and collaboratively with others.\n Have high ability to work effectively under pressure and meet established goals and objectives within the specified deadline.\n Highly motivated and a strong drive to learn including independent learning.\n Ability to work across different disciplines, move into new challenges and develop a robust understanding of different industries.\n Why work with us \n EY values:\n People who demonstrate integrity, respect, teaming and inclusiveness\n People with energy, enthusiasm and the courage to lead\n People who build relationships based on doing the right thing\n Diversity and inclusiveness are core to who we are and how we work\n EY amplifies social impact through EY Ripples\n EY enables rapid upskills of our people for hot skills required to enable the business and our clients through EY Badges",
-   "origin": "EY",
+   "id": "workday:pwc:744430WD",
+   "title": "Associate - Advisory Deals - Shared Delivery Center (Financial Modelling)",
+   "company": "PwC (campus)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/Associate---Advisory-Deals---Shared-Delivery-Center--Financial-Modelling-_744430WD",
+   "source": "workday",
+   "posted_at": "2026-11-24T02:38:17+00:00",
+   "text": "",
+   "origin": "PwC (campus)",
    "where": "jakarta",
    "work_mode": "onsite",
    "role_type": "entry",
    "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [
-    "Mentions final-year students or graduates; check eligibility"
-   ],
-   "score": 19
-  },
-  {
-   "id": "successfactors:careers.ey.com:1268656101",
-   "title": "Mandarin-Speaking Junior Tax Consultant",
-   "company": "EY",
-   "location": "Jakarta, ID, 12190",
-   "url": "https://careers.ey.com/ey/job/Jakarta-Mandarin-Speaking-Junior-Tax-Consultant-12190/1268656101/",
-   "source": "successfactors",
-   "posted_at": null,
-   "text": "As a member of staff within the Tax practice, you'll join a globally-integrated team that helps leading organizations identify risk areas and sustainable planning opportunities for indirect taxes throughout the tax life cycle. Your work will impact to client needs. You'll assist in devising and providing recommendations to address a wide range of issues and problems. In doing so, you'll help clients meet their compliance obligations and business goals around the world.\n In Tax, we have more than 35,000 people globally who help our clients understand and manage their tax compliance and reporting obligations responsibly and proactively. We help them assess, improve and monitor their tax function’s processes, controls and risk management and maintain effective relationships with the tax authorities.\n Tax has sub-service lines which cover a wide range of issues: Business Tax Services, Global Compliance and Reporting, Human Capital, Indirect Tax, International Tax and Transaction Services.\n Client responsibilities  \n Work effectively as a member of a worldwide network of professional advisors, sharing responsibility, providing support, maintaining communication and updating senior team members on progress\n Collaborate with a team of tax professionals to combine diverse cross-border  experience with local tax knowledge across a broad spectrum of industries  \n Participate and assist in preparing for meetings with management teams\n Assist in preparing reports and schedules that will be delivered to clients and other parties\n Develop and maintain productive working relationships with client personnel\n Build strong internal relationships within Tax and across other service lines \n People responsibilities  \n Contribute to people initiatives, including recruiting and retaining tax professionals\n Maintain an educational program to develop personal skills on an ongoing basis\n Understand and follow workplace policies and procedures\n Requirements \n Bachelor's Degree, preferably in Accounting, Fiscal Administration, Finance, Business, Economics  from reputable overseas or local Universities, with minimum GPA 3.20 out of 4.00 or equivalent.\n Proficient in Mandarin, English, and Indonesian, both verbal and written. \n Brevet certification will be a distinct advantage\n Should be capable of working effectively under pressure and meeting established goals & objectives within the specific deadline, while maintaining high quality at all times.\n Excellent communication, presentation and interpersonal skills in dealing with people at all professional levels will also be highly valued.\n Should be proactive, highly motivated and able to work effectively in a team.\n Familiarity with MS Office application (Excel, Word, PowerPoint) is essential.\n Experience in a similar role in another reputable accounting firm will be a distinct advantage.",
-   "origin": "EY",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": false,
+   "is_new": true,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -1265,45 +1314,20 @@
    "score": 19
   },
   {
-   "id": "successfactors:careers.ey.com:1442246633",
-   "title": "CBS - Finance - Account Receivable (AR) Associate",
-   "company": "EY",
-   "location": "Jakarta, ID, 12190",
-   "url": "https://careers.ey.com/ey/job/Jakarta-CBS-Finance-Account-Receivable-%28AR%29-Associate-12190/1442246633/",
-   "source": "successfactors",
-   "posted_at": null,
-   "text": "Join our Core Business Services (CBS) team and you will help support the important business enablement functions that keep our organization running strong. As a CBS professional, you will work across teams to provide the knowledge, resources and tools that help EY deliver exceptional quality service to our clients, win in the marketplace and support EY’s growth and profitability. Major teams within CBS include Finance, Information Technology, Talent, Legal, Brand Marketing and Communications, Business Development, and Risk Management.\nJoin our Finance team and you will help enable EY client account teams and management to run the business effectively, by participating in one of our services (i.e. Billing, Payroll, Account Payable, etc). You’ll help to improve engagement profitability, manage enterprise wide risk and support market development activities. You will support EY planning, reporting and forecasting and analysis, or help EY people manage day-to-day activities, such as managing engagements, process and auditing time and expense or invoice processing. You’ll also work with other parts of our organisation, sharing your financial experience and insights to achieve specific goals. You’ll get all the support you need to stay on top of regulations — and the advice and help you‘ll need to meet your own professional goals.\nWith so many offerings, you have the opportunity to develop your career through a broad scope of engagements, mentoring and formal learning. That’s how we develop outstanding leaders who team to deliver on our promises to all of our stakeholders, and in so doing, play a critical role in building a better working world for our people, for our clients and for our communities. Sound interesting? Well this is just the beginning. Because whenever you join, however long you stay, the exceptional EY experience lasts a lifetime.\n Job Description :\n Prepare and issue client invoices accurately and in a timely manner.Monitor and maintain accounts receivable records to ensure all payments are properly recorded and reconciled.\n Follow up on outstanding invoices and coordinate with clients to ensure timely collection of payments.Investigate and resolve billing discrepancies, payment issues, and account-related inquiries.\n Prepare aging reports and analyze overdue accounts to support collection efforts and minimize bad debt risks.\n Collaborate with internal teams to ensure accurate billing information and proper revenue recognition.\n Assist in month-end and year-end closing activities, including reconciliations and receivable reporting.\n Maintain compliance with company policies, accounting standards, and internal controls while supporting continuous process improvement initiatives.\n Requirements:\n Candidate must possess at least a Bachelor's Degree in Accounting, Finance, or related field with a minimum GPA of 3.20 out of 4.00 from reputable universities (local or overseas).\n Have strong knowledge of Accounts Receivable processes, invoicing, collections, and reconciliation.Proficient in Microsoft Excel, including financial formulas and data analysis.\n Have good communication and interpersonal skills, with the ability to interact effectively with clients and internal stakeholders.\n Ability to communicate both written and oral in English.\n Have a strong understanding of accounting principles and financial reporting.\n Detail-oriented, organized, and able to work under tight deadlines.",
-   "origin": "EY",
+   "id": "workday:pwc:597136WD",
+   "title": "Associate  - Advisory Deals - Business Recovery Services",
+   "company": "PwC (campus)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/Associate----Advisory-Deals---Business-Recovery-Services_597136WD",
+   "source": "workday",
+   "posted_at": "2026-11-24T02:38:38+00:00",
+   "text": "",
+   "origin": "PwC (campus)",
    "where": "jakarta",
    "work_mode": "onsite",
    "role_type": "entry",
    "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [],
-   "score": 19
-  },
-  {
-   "id": "successfactors:jobs.sea.deloitte.com:1367043266",
-   "title": "A&A - Internal Audit - Intern",
-   "company": "Deloitte (SEA)",
-   "location": "Jakarta, ID",
-   "url": "https://jobs.sea.deloitte.com/job/Jakarta-A&A-Internal-Audit-Intern/1367043266/",
-   "source": "successfactors",
-   "posted_at": null,
-   "text": "Title: Service Line (based in ) – Intern \n Are you ready to unleash your potential? \nAt Deloitte, our purpose is to make an impact that matters for our clients, our people, and the communities we serve. \nWe believe we have a responsibility to be a force for good, and WorldImpact is our portfolio of initiatives focused on making a tangible impact on society’s biggest challenges and creating a better future. We strive to advise clients on how to deliver purpose-led growth and embed more equitable, inclusive as well as sustainable business practices. \nHence, we seek talented individuals driven to excel and innovate, working together to achieve our shared goals. \nWe are committed to creating positive work experiences that foster a culture of respect and inclusion, where diverse perspectives are celebrated, and everyone is recognised for their contributions.\nReady to unleash your potential with us? Join the winning team now!\n Work you’ll do \n Internal Control over Financial Reporting \n Deliver Internal Control over Financial Reporting (ICOFR) engagement to a diverse portfolio of clients.\n  Support client in designing robust internal control, as well ass documenting the required documentation referring to applicable regulation and best practices.\n Identify risk and control of client’s process, as well as providing clear and actionable recommendation for any identified deficiencies.\n Conduct interim and yead-end testing for the ICOFR implementation.\n Support client in providing clear and comprehensive report of ICOFR effectiveness.\n Supporting the implementation financial and management reporting system\n IT General Control \n Perform IT controls assessment based on Risk Control Matrices (RCM) in ITGC area.\n Support team in identifying updates required for the existing RCM.\n Proactively assist the team in various aspects of the project.\n Prepare workpapers and deliverables.\n Contribute to the development of your own and team’s technical skill.\n Keep up to date with local and national technology, business and economic issues.\n Adhere to compliance and IT risk management matters.\n Your role as a leader \nAt Deloitte, we believe in the importance of empowering our people to be leaders at all levels. We connect our purpose and shared values to identify issues as well as to make an impact that matters to our clients, people and the communities. Additionally, Intern  across our Firm are expected to:\n Demonstrate a strong commitment to personal learning and development.\n Understand how our daily work contributes to the priorities of the team and business.\n Understand the set expectations and demonstrate accountability in keeping personal performance on track.\n Actively focus on developing effective communications and relationship-building skills with stakeholders, clients and team.\n Demonstrate an appreciation for working with others.\n Understand what is fundamental to Deloitte’s success as a business.\n Demonstrate integrity and an awareness of strengths, differences, and personal impact.\n Develop their understanding of Deloitte and offer a fresh perspective.\n Requirements \n - Bachelor Degree in Accounting/Computer Science/Information Technology or equivalent (min. GPA 3.00)\n- Strong understanding of COSO Internal Control Framework, PCAOB 2201 ICOFR, and Risk Management\n - Have interest in IT audit/IT assurance/IT assessment and familiar with general IT controls (GITC) \n - Excellent analytical skill\n - Fluent in English\n - Have interest in IT audit/IT assurance/IT assessment and familiar with general IT controls (GITC) \n Due to volume of applications, we regret only shortlisted candidates will be notified. Candidates will only be contacted by authorized Deloitte Recruiters via firm’s business contact number or business email address.",
-   "origin": "Deloitte (SEA)",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T14:04:15+00:00",
-   "is_new": false,
+   "is_new": true,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -1384,7 +1408,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 34 days ago"
+    "Posted 35 days ago"
    ],
    "category": "other",
    "timing": "good",
@@ -1421,100 +1445,19 @@
    "score": 14
   },
   {
-   "id": "workday:pg:R000162231",
-   "title": "P&G Indonesia Management Internship - PRODUCT SUPPLY",
-   "company": "P&G",
-   "location": "JAKARTA PLANT",
-   "url": "https://pg.wd5.myworkdayjobs.com/1000/job/JAKARTA-PLANT/P-G-Indonesia-Management-Internship---PRODUCT-SUPPLY_R000162231",
-   "source": "workday",
-   "posted_at": "2026-11-04T00:00:00+00:00",
-   "text": "Job Location \nJAKARTA PLANT \n Job Description \n Job Description \nDid you know that at P&G we consider Product Supply (PS) as the engine that accelerates value creation? Getting thousands of different products onto the shelves in our customer's stores in the right quantities with precise quality in a timely manner really does present meaningful work every single day.\n Description of the Role \nYou will be working with line engineers and multi-functional teams within the department to drive operation results and loss elimination for the site. You will discover our leading technologies which are world renowned. All these missions require strong multi-functional work, which means that you'll work with other functions both internally and externally and you will be responsible for ensuring we have the right product at the right place at the right cost.\n What We Offer \n You will have business responsibilities from Day 1 – You will work on at least one or two big projects.\n You will receive continuous coaching & mentorship– We are passionate about our work. We will make sure you receive both formal training and regular mentorship from your manager and others.\n You will join our dynamic and respectful Sales teams and work closely with colleagues from other functions – We live our Purpose, Values, and Principles daily. We value every individual and encourage initiatives promoting agility and work/life balance.\n You will focus in outcome-based project.\n Internship Information \nOur interns are considered the best pipeline of talent for our Permanent positions. Based on your performance, you may get full-time job offer from P&G.\n Job Qualifications \n You are 3rd year or last year students in all engineering majors and/or science-related fields of study.\n You are still university students (haven't graduated yet) as of 18 January 2027 \n Committed to do a full-time internship for 3-month/12-week (18 January 2027 - 30 April 2027). \n Have basic analytical thinking for insights-based decision-making and learning to use various data-centric and digital technologies.\n Born leaders who are passionate about making things happen.\n Have an external focus and a real passion for product supply.\n Like to bring creativity & innovation to their work.\n Have strong analytical thinking and skills.\n Collaborate well with diverse groups of people.\n Willing to be relocated.\n About Us \nWe produce globally recognized brands and we grow the best business leaders in the industry. With a portfolio of trusted brands as diverse as ours, it is paramount our leaders are able to lead with courage the vast array of brands, categories and functions. We serve consumers around the world with one of the strongest portfolios of trusted, quality, leadership brands, including Always®, Ariel®, Gillette®, Head & Shoulders®, Herbal Essences®, Oral-B®, Pampers®, Pantene®, Tampax® and more. Our community includes operations in approximately 70 countries worldwide.\nVisit http://www.pg.com to know more.\nOur consumers are diverse and our talents - internally - mirror this diversity to best serve it. That is why we’re committed to building a winning culture based on Inclusion and our ideal candidate is passionate about the same principle: you will join our daily effort of being “in touch” so we craft brands and products to improve the lives of the world’s consumers now and in the future. We want you to inspire us with your unrivaled ideas.\nWe are committed to providing equal opportunities in employment. We do not discriminate against individuals on the basis of race, color, gender, age, national origin, religion, sexual orientation, gender identity or expression, marital status, citizenship, disability, veteran status, HIV/AIDS status, or any other legally protected factor.\nP&G is improving everyday life as a Force for Growth and a Force for Good — for you, for the world, and for generations to come.\n Job Schedule \nFull time \n Job Number \nR000162231 \n Job Segmentation \nInternships",
-   "origin": "P&G",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T14:04:15+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "medium",
-   "ghost_reasons": [
-    "Posted 50 days ago"
-   ],
-   "category": "other",
-   "timing": "good",
-   "flags": [
-    "Mentions final-year students or graduates; check eligibility"
-   ],
-   "score": 14
-  },
-  {
-   "id": "workday:pg:R000162972",
-   "title": "PEAKathon 2026 – Business Case Competition & Management Internship Pathway",
-   "company": "P&G",
-   "location": "JAKARTA GENERAL OFFICE",
-   "url": "https://pg.wd5.myworkdayjobs.com/1000/job/JAKARTA-GENERAL-OFFICE/PEAKathon-2026---Business-Case-Competition---Management-Internship-Pathway_R000162972",
-   "source": "workday",
-   "posted_at": "2026-11-18T00:00:00+00:00",
-   "text": "Job Location \nJAKARTA GENERAL OFFICE \n Job Description \n PEAKathon 2026 – Business Case Competition & Management Internship Pathway \n Location: Jakarta (Local Round); \n Regional Stage in Singapore for selected winners \n Open to: 3rd-year or final-year university students \n Apply by: 1 December 2026 at PGCAREERS.COM \n About the Opportunity \n PEAKathon is a business case competition where you team up to tackle a real business challenge, develop your skills, and get a taste of life at P&G. It is a fast-track route into the P&G Management Internship. The Top 3 Local Winners go directly to the final panel interview for internship path. \n What You Will Do \n Work on a real business challenge in a team. \n Bring your point of view, challenge assumptions, and show your thinking. \n Apply individually and get teamed up with new people, so you learn from different perspectives. \n Develop your skills through coaching and mentorship from P&G professionals. \n Pitch your ideas at the Local Round. Local winners may be selected to compete on the regional stage in Singapore. \n The Journey \n Individual Registration \n Online Assessment \n Team Formation \n Team Video Submission \n Local Round \n Regional Selection, Singapore \n Job Qualifications \n Who You Are (Eligibility) \n You are a 3rd-year or final-year university student. \n You are still enrolled at university when you apply. \n You are happy to apply individually. You don't need a pre-formed team. \n You are willing to bring your own point of view, challenge assumptions, and show your thinking. \n What's in It for You \n Fast-track your career: the Top 3 Local Winners go directly to the final panel interview for the P&G Management Internship path. \n Regional exposure: local winners may pitch on the Regional Stage in Singapore for the selected team. \n Learning: coaching and mentorship from P&G professionals. \n Network: you sign up on your own and meet new teammates. \n How to Apply \n Register individually at PGCAREERS.COM before 1 December 2026 . \n Job Schedule \nFull time \n Job Number \nR000162972 \n Job Segmentation \nInternships",
-   "origin": "P&G",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T14:04:15+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "medium",
-   "ghost_reasons": [
-    "Posted 36 days ago"
-   ],
-   "category": "other",
-   "timing": "good",
-   "flags": [
-    "Mentions final-year students or graduates; check eligibility"
-   ],
-   "score": 14
-  },
-  {
-   "id": "smartrecruiters:grab:744000167383609",
-   "title": "KAM GrabFood, Associate",
-   "company": "Grab",
-   "location": "Jakarta, Indonesia",
-   "url": "https://jobs.smartrecruiters.com/Grab/744000167383609-kam-grabfood-associate",
-   "source": "smartrecruiters",
-   "posted_at": "2026-12-16T09:11:25+00:00",
-   "text": "Job Description\nGet to Know the Team \n GrabFood Commercial is a team responsible for growing existing partners' business. We make critical decisions to serve the lives of merchant partners and provide the best offers for our consumers. If this excites you, you should join our team!\n Get to Know the Role \n GrabFood Commercial is a team responsible for growing existing partners' business. We make critical decisions to serve the lives of merchant partners and provide the best offers for our consumers.\n We're looking for people who love being challenged and are excited by the idea of growing Merchant Organization. You will report to National KAM GrabFood, Manager, and will work fully on-site in Jakarta office.\n The Critical Tasks You Will Perform \n Be the primary contact for merchants, engaging them to understand their needs, gather feedback, and provide solutions that build mutual business growth.\n Design and implement compelling co-marketing campaigns in partnership with merchants to deliver value to customers and enhance partner revenue streams.\n Use a data-driven approach to analyze partner performance, forecast Return on investment, and provide actionable insights on main metrics to increase basket size and customer loyalty.\n Be the internal advocate for merchant success, collaborating with Strategy, Growth, Marketing, and Operations teams to provide a seamless and the best partner experience.\n Deepen strategic partnerships by identifying and capitalizing on synergistic opportunities across the Grab ecosystem, including Grab Dine-Out, GrabAds, GrabExpress, and Grab For Business.\nQualifications\nWhat Essential Skills You Will Need \n 3+ years of experience in a commercial role such as Business Development, Sales, or Account Management within the technology, startup, or financial services sectors.\n Experience managing a client or account portfolio to improved revenue targets.\n Expertise in managing the full sales cycle, including qualifying prospects, assessing product fit, and identifying growth opportunities.\n Experience using data analysis to inform strategy, guide decision-making, and build compelling business cases.\n Experience developing scalable processes to manage partner relationships, ensuring a high-quality experience from initial outreach to ongoing engagement.\n Proficiency in English.\n Direct experience with the on-demand delivery industry—especially food or grocery delivery.\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
-   "origin": "Grab",
+   "id": "successfactors:careers.ey.com:1442246633",
+   "title": "CBS - Finance - Account Receivable (AR) Associate",
+   "company": "EY",
+   "location": "Jakarta, ID, 12190",
+   "url": "https://careers.ey.com/ey/job/Jakarta-CBS-Finance-Account-Receivable-%28AR%29-Associate-12190/1442246633/",
+   "source": "successfactors",
+   "posted_at": null,
+   "text": "Join our Core Business Services (CBS) team and you will help support the important business enablement functions that keep our organization running strong. As a CBS professional, you will work across teams to provide the knowledge, resources and tools that help EY deliver exceptional quality service to our clients, win in the marketplace and support EY’s growth and profitability. Major teams within CBS include Finance, Information Technology, Talent, Legal, Brand Marketing and Communications, Business Development, and Risk Management.\nJoin our Finance team and you will help enable EY client account teams and management to run the business effectively, by participating in one of our services (i.e. Billing, Payroll, Account Payable, etc). You’ll help to improve engagement profitability, manage enterprise wide risk and support market development activities. You will support EY planning, reporting and forecasting and analysis, or help EY people manage day-to-day activities, such as managing engagements, process and auditing time and expense or invoice processing. You’ll also work with other parts of our organisation, sharing your financial experience and insights to achieve specific goals. You’ll get all the support you need to stay on top of regulations — and the advice and help you‘ll need to meet your own professional goals.\nWith so many offerings, you have the opportunity to develop your career through a broad scope of engagements, mentoring and formal learning. That’s how we develop outstanding leaders who team to deliver on our promises to all of our stakeholders, and in so doing, play a critical role in building a better working world for our people, for our clients and for our communities. Sound interesting? Well this is just the beginning. Because whenever you join, however long you stay, the exceptional EY experience lasts a lifetime.\n Job Description :\n Prepare and issue client invoices accurately and in a timely manner.Monitor and maintain accounts receivable records to ensure all payments are properly recorded and reconciled.\n Follow up on outstanding invoices and coordinate with clients to ensure timely collection of payments.Investigate and resolve billing discrepancies, payment issues, and account-related inquiries.\n Prepare aging reports and analyze overdue accounts to support collection efforts and minimize bad debt risks.\n Collaborate with internal teams to ensure accurate billing information and proper revenue recognition.\n Assist in month-end and year-end closing activities, including reconciliations and receivable reporting.\n Maintain compliance with company policies, accounting standards, and internal controls while supporting continuous process improvement initiatives.\n Requirements:\n Candidate must possess at least a Bachelor's Degree in Accounting, Finance, or related field with a minimum GPA of 3.20 out of 4.00 from reputable universities (local or overseas).\n Have strong knowledge of Accounts Receivable processes, invoicing, collections, and reconciliation.Proficient in Microsoft Excel, including financial formulas and data analysis.\n Have good communication and interpersonal skills, with the ability to interact effectively with clients and internal stakeholders.\n Ability to communicate both written and oral in English.\n Have a strong understanding of accounting principles and financial reporting.\n Detail-oriented, organized, and able to work under tight deadlines.",
+   "origin": "EY",
    "where": "jakarta",
    "work_mode": "onsite",
    "role_type": "entry",
    "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": false,
-   "reposts": 1,
-   "ghost_risk": "medium",
-   "ghost_reasons": [
-    "Taken down and reposted"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [
-    "Asks for 3+ years of experience"
-   ],
-   "score": 11
-  },
-  {
-   "id": "smartrecruiters:BoschGroup:744000167369139",
-   "title": "Tax Admin Intern (VAT)",
-   "company": "Bosch",
-   "location": "South Jakarta, DKI Jakarta, Indonesia, Hybrid",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167369139-tax-admin-intern-vat-",
-   "source": "smartrecruiters",
-   "posted_at": "2026-12-16T07:31:32+00:00",
-   "text": "Job Description\nInput VAT local and VAT impor to Coretax\n Input sales export, nota retur, and nota pelabuhan to Coretax\n Upload and approve VAT Out to Coretax\n Check the completeness document from vendor for the VAT local and VAT impor\n Create ID Billing & payment voucher for VAT Payment\n Prepare SPT PPN\nQualifications\nPursuing a bachelor's degree of Accounting/Tax/Fiscal Administration\n Advanced knowledge in taxation\n Advanced knowledge in operating tax software (Coretax & E-Faktur)\n Intermediate to advanced knowledge in Microsoft Excel, Word, and PowerPoint\nAdditional Information\nFull-time paid internship\n For January-June 2027 period\n Open for  COLLEGE STUDENTS ONLY  (will not graduate during the internship program)\n HR Contact Person: Aqila Shekina Putri",
-   "origin": "Bosch",
-   "where": "jakarta",
-   "work_mode": "hybrid",
-   "role_type": "internship",
-   "first_seen": "2026-12-16T09:51:51+00:00",
    "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
@@ -1522,9 +1465,137 @@
     "Fresh posting on the company's own hiring page"
    ],
    "category": "other",
-   "timing": "long",
+   "timing": "unknown",
+   "flags": [],
+   "score": 14
+  },
+  {
+   "id": "successfactors:careers.ey.com:1032490801",
+   "title": "Risk Transformation (FSO) - Junior Consultant",
+   "company": "EY",
+   "location": "Jakarta, ID, 12190",
+   "url": "https://careers.ey.com/ey/job/Jakarta-Risk-Transformation-%28FSO%29-Junior-Consultant-12190/1032490801/",
+   "source": "successfactors",
+   "posted_at": null,
+   "text": "Who we are",
+   "origin": "EY",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 14
+  },
+  {
+   "id": "successfactors:careers.ey.com:1243950601",
+   "title": "Junior Consultant - Supply Chain & Operations",
+   "company": "EY",
+   "location": "Jakarta, ID, 12190",
+   "url": "https://careers.ey.com/ey/job/Jakarta-Junior-Consultant-Supply-Chain-&-Operations-12190/1243950601/",
+   "source": "successfactors",
+   "posted_at": null,
+   "text": "EY Consulting is global practice with more than 70,000 people around the globe. We are building a better working world by transforming businesses through the power of people, technology and innovation. Our client-centric approach focuses on driving long-term value for our clients by solving their most strategic problems, and our consulting services are recognized by the global analyst community and our 25+ alliance partners. EY Consulting is made up of three sub-service lines: Business Consulting, Technology Consulting and People Advisory Services.\n What you will do \n As a member of the Business Consulting, you will contribute technically to Consulting client engagements and internal projects including business development. An important part of your role will be to actively establish internal and external professional relationships. You will also assist in identifying potential business opportunities for Ernst & Young within existing engagements and escalate these as appropriate.\n Our consultants are creative, analytical, self-driven, effective collaborators and leaders who work seamlessly within integrated teams in different environments. You will have access to world class methods and knowledge, and innovative EY learning program (such as EY Tech MBA) with the opportunity to build a better working world.\n As a Junior Consultant in our Consulting - Supply Chain & Operations team, you will gain the opportunity to work on projects across  Supply Chain , Procurement , Operational Excellence , and Manufacturing Excellence . If you already have experience in these areas, we would love to hear about it. If not, show us your potential to grow into a strong consultant in these fields—and we will provide the support and development to help you get there.\n Responsibilities, Qualifications, Certifications\n Client delivery responsibilities \n Contribute to engagement team to integrate client’s strategy and technology.\n Participate as a fieldwork team member in Consulting engagements for supply chain and operation management.\n Work effectively as a team member, sharing responsibility, providing support, maintaining communication, and updating senior team members on progress.\n Leverage data and technology to assist senior team members in providing innovative solutions to client’s challenges.\n Assist in preparing high quality work products for clients and other related parties in timely manner.\n Anticipate and identify risks within engagements and raise any issues with senior members of the team.\n Develop and maintain productive working relationships with client personnel.\n Qualifications: \n Have a bachelor’s degree in the areas of Industrial Engineering / Business Administration / Operation Management . Master’s degree will be an advantage.\n Fresh graduate with limited working experience.\n Min GPA 3.20 out of 4.00 from reputable universities.\n Understanding on the principles of business management.\n Excellent communication, presentation, and interpersonal skills.\n Fluency in Indonesia and proficiency in English is a mandatory, both verbal and written.\n Fluency in using key Microsoft Office.\n Have high ability to work individually and collaboratively with others.\n Have high ability to work effectively under pressure and meet established goals and objectives within the specified deadline.\n Highly motivated and a strong drive to learn including independent learning.\n Ability to work across different disciplines, move into new challenges and develop a robust understanding of different industries.\n Why work with us \n EY values:\n People who demonstrate integrity, respect, teaming and inclusiveness\n People with energy, enthusiasm and the courage to lead\n People who build relationships based on doing the right thing\n Diversity and inclusiveness are core to who we are and how we work\n EY amplifies social impact through EY Ripples\n EY enables rapid upskills of our people for hot skills required to enable the business and our clients through EY Badges",
+   "origin": "EY",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
    "flags": [
-    "Asks for 6 months; he's free about 3"
+    "Mentions final-year students or graduates; check eligibility"
+   ],
+   "score": 14
+  },
+  {
+   "id": "successfactors:careers.ey.com:1268656101",
+   "title": "Mandarin-Speaking Junior Tax Consultant",
+   "company": "EY",
+   "location": "Jakarta, ID, 12190",
+   "url": "https://careers.ey.com/ey/job/Jakarta-Mandarin-Speaking-Junior-Tax-Consultant-12190/1268656101/",
+   "source": "successfactors",
+   "posted_at": null,
+   "text": "As a member of staff within the Tax practice, you'll join a globally-integrated team that helps leading organizations identify risk areas and sustainable planning opportunities for indirect taxes throughout the tax life cycle. Your work will impact to client needs. You'll assist in devising and providing recommendations to address a wide range of issues and problems. In doing so, you'll help clients meet their compliance obligations and business goals around the world.\n In Tax, we have more than 35,000 people globally who help our clients understand and manage their tax compliance and reporting obligations responsibly and proactively. We help them assess, improve and monitor their tax function’s processes, controls and risk management and maintain effective relationships with the tax authorities.\n Tax has sub-service lines which cover a wide range of issues: Business Tax Services, Global Compliance and Reporting, Human Capital, Indirect Tax, International Tax and Transaction Services.\n Client responsibilities  \n Work effectively as a member of a worldwide network of professional advisors, sharing responsibility, providing support, maintaining communication and updating senior team members on progress\n Collaborate with a team of tax professionals to combine diverse cross-border  experience with local tax knowledge across a broad spectrum of industries  \n Participate and assist in preparing for meetings with management teams\n Assist in preparing reports and schedules that will be delivered to clients and other parties\n Develop and maintain productive working relationships with client personnel\n Build strong internal relationships within Tax and across other service lines \n People responsibilities  \n Contribute to people initiatives, including recruiting and retaining tax professionals\n Maintain an educational program to develop personal skills on an ongoing basis\n Understand and follow workplace policies and procedures\n Requirements \n Bachelor's Degree, preferably in Accounting, Fiscal Administration, Finance, Business, Economics  from reputable overseas or local Universities, with minimum GPA 3.20 out of 4.00 or equivalent.\n Proficient in Mandarin, English, and Indonesian, both verbal and written. \n Brevet certification will be a distinct advantage\n Should be capable of working effectively under pressure and meeting established goals & objectives within the specific deadline, while maintaining high quality at all times.\n Excellent communication, presentation and interpersonal skills in dealing with people at all professional levels will also be highly valued.\n Should be proactive, highly motivated and able to work effectively in a team.\n Familiarity with MS Office application (Excel, Word, PowerPoint) is essential.\n Experience in a similar role in another reputable accounting firm will be a distinct advantage.",
+   "origin": "EY",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 14
+  },
+  {
+   "id": "successfactors:jobs.sea.deloitte.com:1367043266",
+   "title": "A&A - Internal Audit - Intern",
+   "company": "Deloitte (SEA)",
+   "location": "Jakarta, ID",
+   "url": "https://jobs.sea.deloitte.com/job/Jakarta-A&A-Internal-Audit-Intern/1367043266/",
+   "source": "successfactors",
+   "posted_at": null,
+   "text": "Title: Service Line (based in ) – Intern \n Are you ready to unleash your potential? \nAt Deloitte, our purpose is to make an impact that matters for our clients, our people, and the communities we serve. \nWe believe we have a responsibility to be a force for good, and WorldImpact is our portfolio of initiatives focused on making a tangible impact on society’s biggest challenges and creating a better future. We strive to advise clients on how to deliver purpose-led growth and embed more equitable, inclusive as well as sustainable business practices. \nHence, we seek talented individuals driven to excel and innovate, working together to achieve our shared goals. \nWe are committed to creating positive work experiences that foster a culture of respect and inclusion, where diverse perspectives are celebrated, and everyone is recognised for their contributions.\nReady to unleash your potential with us? Join the winning team now!\n Work you’ll do \n Internal Control over Financial Reporting \n Deliver Internal Control over Financial Reporting (ICOFR) engagement to a diverse portfolio of clients.\n  Support client in designing robust internal control, as well ass documenting the required documentation referring to applicable regulation and best practices.\n Identify risk and control of client’s process, as well as providing clear and actionable recommendation for any identified deficiencies.\n Conduct interim and yead-end testing for the ICOFR implementation.\n Support client in providing clear and comprehensive report of ICOFR effectiveness.\n Supporting the implementation financial and management reporting system\n IT General Control \n Perform IT controls assessment based on Risk Control Matrices (RCM) in ITGC area.\n Support team in identifying updates required for the existing RCM.\n Proactively assist the team in various aspects of the project.\n Prepare workpapers and deliverables.\n Contribute to the development of your own and team’s technical skill.\n Keep up to date with local and national technology, business and economic issues.\n Adhere to compliance and IT risk management matters.\n Your role as a leader \nAt Deloitte, we believe in the importance of empowering our people to be leaders at all levels. We connect our purpose and shared values to identify issues as well as to make an impact that matters to our clients, people and the communities. Additionally, Intern  across our Firm are expected to:\n Demonstrate a strong commitment to personal learning and development.\n Understand how our daily work contributes to the priorities of the team and business.\n Understand the set expectations and demonstrate accountability in keeping personal performance on track.\n Actively focus on developing effective communications and relationship-building skills with stakeholders, clients and team.\n Demonstrate an appreciation for working with others.\n Understand what is fundamental to Deloitte’s success as a business.\n Demonstrate integrity and an awareness of strengths, differences, and personal impact.\n Develop their understanding of Deloitte and offer a fresh perspective.\n Requirements \n - Bachelor Degree in Accounting/Computer Science/Information Technology or equivalent (min. GPA 3.00)\n- Strong understanding of COSO Internal Control Framework, PCAOB 2201 ICOFR, and Risk Management\n - Have interest in IT audit/IT assurance/IT assessment and familiar with general IT controls (GITC) \n - Excellent analytical skill\n - Fluent in English\n - Have interest in IT audit/IT assurance/IT assessment and familiar with general IT controls (GITC) \n Due to volume of applications, we regret only shortlisted candidates will be notified. Candidates will only be contacted by authorized Deloitte Recruiters via firm’s business contact number or business email address.",
+   "origin": "Deloitte (SEA)",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-11-23T14:04:15+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 14
+  },
+  {
+   "id": "workday:pwc:780360WD",
+   "title": "Digital Audit Associate FY28",
+   "company": "PwC (campus)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Jakarta/Digital-Audit-Associate-FY28_780360WD",
+   "source": "workday",
+   "posted_at": "2026-12-16T00:00:00+00:00",
+   "text": "Line of Service \nAssurance \n Industry/Sector \nNot Applicable \n Specialism \nAssurance \n Management Level \nAssociate \n Job Description & Summary \nPwC Indonesia is an inclusive and equal-opportunity employer that does not discriminate based on physical disabilities, gender, race, religion, or age. Your application will be treated fairly and assessed solely based on job requirements and competencies.\nA career within External Audit services, will provide you with the opportunity to provide a range of Assurance services and business advice to a variety of clients from small, fast growing clients to large entities. Our clients are often well known brands and many have broad international reach. We focus on using the latest technology to reduce the level of manual testing ensuring you’ll focus on the most valuable areas of client service and on enhancing corporate governance and the reliability of our clients’ information. \n Hey there, Recent Graduates ! 🎓 \n Are you ready to kickstart your career? PwC Indonesia is looking for future Auditor Associates to join us in the 2027 batch.\n Why Join Us? \n As a Digital Audit Associate, you'll help us maintain our high standards of quality and regulatory compliance. You’ll get to work with a variety of clients, from small startups to big corporations, offering digital audit services and business advice.\n If you… \n Are an Accounting or Information System major in your 8th semester or have graduated\n Have a minimum GPA of 3.00/4.00\n Are fluent in English (both written and spoken)\n Are expected to graduate in 2027 and able to join PwC between July - September 2027\n … You are welcome to apply! Please note that you are expected to attain a Bachelor degree in Accounting with no more classes to attend and submit the Statement of Graduation (SKL) before the joining date in 2027. \n What's the Selection Process? \n Apply: Click the link and apply.\n Selection: If you're shortlisted, you'll go through our recruitment process, which includes tests and an interview. Make sure you can set aside some time for this.\n Get Hired: If you pass, you'll be hired and enrolled in our training program to get all the skills and info you need before starting the job.\n We can't wait to see your enthusiasm! Sign up now and let’s build trust in society and solve important problems together.\n Education (if blank, degree and/or field of study not specified) \nDegrees/Field of Study required: \nDegrees/Field of Study preferred: Bachelor Degree - Information System \n Certifications (if blank, certifications not specified) \n Required Skills \nAccounting, Auditing Standards, Business Process Auditing, Communication, Teamwork \n Optional Skills \nAccepting Feedback, Accepting Feedback, Accounting and Financial Reporting Standards, Accounting Policies, Active Listening, AI Fluency, AI-Human Collaboration, Artificial Intelligence (AI) Platform, Auditing, Auditing Methodologies, Client Management, Communication, Compliance Auditing, Complying With Regulations, Data Analysis and Interpretation, Data Ingestion, Data Modeling, Data Quality, Data Security, Data Transformation, Data Visualization, Digital Tooling, Emotional Regulation, Empathy, External Audit {+ 22 more} \n Desired Languages (If blank, desired languages not specified) \nEnglish, Indonesian \n Travel Requirements \nUp to 40% \n Available for Work Visa Sponsorship? \nNo \n Government Clearance Required? \nNo \n Job Posting End Date",
+   "origin": "PwC (campus)",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-12-20T01:00:25+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "later",
+   "flags": [
+    "Starts Jul 2027",
+    "Mentions final-year students or graduates; check eligibility"
    ],
    "score": 10
   },
@@ -1637,58 +1708,31 @@
    "score": 9
   },
   {
-   "id": "smartrecruiters:grab:744000163137314",
-   "title": "Fleet Management Associate",
+   "id": "smartrecruiters:grab:744000167383609",
+   "title": "KAM GrabFood, Associate",
    "company": "Grab",
-   "location": "BSD, Tangerang, Indonesia, BSD, Tangerang",
-   "url": "https://jobs.smartrecruiters.com/Grab/744000163137314-fleet-management-associate",
+   "location": "Jakarta, Indonesia",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000167383609-kam-grabfood-associate",
    "source": "smartrecruiters",
-   "posted_at": "2026-11-23T04:08:00+00:00",
-   "text": "Uraian Pekerjaan\nGet to Know the Team \n Join the ID rental fleet team! In fleet team We identify opportunities, fleet supply, maintenance strategies, and secure asset deals with both internal and external partners. As a Fleet team, We manage all vehicle assets spread into different pool location, in Jabo we have 6 different pool locations (BSD, Cimanggis, Cakung, Cinangka, Jurumudi and Hankam). Based in our Cimanggis Pool , you will report to Fleet management lead and ensure daily operation running well.\n Get to Know the Role \n You will support the aftersales operations, especially on vehicle maintenance, body repair, process engineering, and data analysis. This role is crucial for ensuring customer satisfaction and operational efficiency.\n The Critical Tasks You Will Perform \n Manage fleet and pool operations with a focus on continuous improvement.\n Ensure accuracy in technical data and analysis.\n Identify operational efficiencies while standardizing processes and Goals.\n Maintain relationships with partners, including vendors and suppliers.\n Monitor and improve Service level agreement performance to align with needs.\nKualifikasi\nWhat Essential Skills You Will Need \n Bachelor's degree in Business Administration, Engineering, or related field with a technical automotive background (especially 4W vehicles).\n 2 years of experience in aftersales management, car workshops, general and body repair, and vehicle maintenance\n Prior exposure in data analysis, reporting, and process engineering.\n Proficiency in mechanical and technical automotive processes, standards, and tools (e.g., grouping items/parts)\n Willing to work onsite in Cimanggis Pool\nInformasi Tambahan\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
+   "posted_at": "2026-12-16T09:11:25+00:00",
+   "text": "Job Description\nGet to Know the Team \n GrabFood Commercial is a team responsible for growing existing partners' business. We make critical decisions to serve the lives of merchant partners and provide the best offers for our consumers. If this excites you, you should join our team!\n Get to Know the Role \n GrabFood Commercial is a team responsible for growing existing partners' business. We make critical decisions to serve the lives of merchant partners and provide the best offers for our consumers.\n We're looking for people who love being challenged and are excited by the idea of growing Merchant Organization. You will report to National KAM GrabFood, Manager, and will work fully on-site in Jakarta office.\n The Critical Tasks You Will Perform \n Be the primary contact for merchants, engaging them to understand their needs, gather feedback, and provide solutions that build mutual business growth.\n Design and implement compelling co-marketing campaigns in partnership with merchants to deliver value to customers and enhance partner revenue streams.\n Use a data-driven approach to analyze partner performance, forecast Return on investment, and provide actionable insights on main metrics to increase basket size and customer loyalty.\n Be the internal advocate for merchant success, collaborating with Strategy, Growth, Marketing, and Operations teams to provide a seamless and the best partner experience.\n Deepen strategic partnerships by identifying and capitalizing on synergistic opportunities across the Grab ecosystem, including Grab Dine-Out, GrabAds, GrabExpress, and Grab For Business.\nQualifications\nWhat Essential Skills You Will Need \n 3+ years of experience in a commercial role such as Business Development, Sales, or Account Management within the technology, startup, or financial services sectors.\n Experience managing a client or account portfolio to improved revenue targets.\n Expertise in managing the full sales cycle, including qualifying prospects, assessing product fit, and identifying growth opportunities.\n Experience using data analysis to inform strategy, guide decision-making, and build compelling business cases.\n Experience developing scalable processes to manage partner relationships, ensuring a high-quality experience from initial outreach to ongoing engagement.\n Proficiency in English.\n Direct experience with the on-demand delivery industry—especially food or grocery delivery.\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
    "origin": "Grab",
    "where": "jakarta",
    "work_mode": "onsite",
    "role_type": "entry",
    "first_seen": "2026-11-23T16:46:43+00:00",
    "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
+   "reposts": 1,
+   "ghost_risk": "medium",
    "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
+    "Taken down and reposted"
    ],
    "category": "other",
    "timing": "unknown",
    "flags": [
-    "Asks for 2+ years of experience"
+    "Asks for 3+ years of experience"
    ],
-   "score": 9
-  },
-  {
-   "id": "successfactors:careers.ey.com:1030827101",
-   "title": "Business Consulting Finance (FSO) - Junior Consultant",
-   "company": "EY",
-   "location": "Jakarta, ID, 12190",
-   "url": "https://careers.ey.com/ey/job/Jakarta-Business-Consulting-Finance-%28FSO%29-Junior-Consultant-12190/1030827101/",
-   "source": "successfactors",
-   "posted_at": null,
-   "text": "As a Junior member of the Business Consulting - Finance (FSO) team, you'll mainly contribute your skills at finance, accounting, internal control over financial reporting and ERP financial related modules to EY's clients and internal projects. An important part of your role will be to actively establish internal and external relationships while helping to identify potential business opportunities for Ernst & Young within existing engagements and escalate these to Manager or above as appropriate. Similarly, you'll anticipate and identify risks within engagements and raise any issues with superior members of the team. In line with Ernst & Young's commitment to quality, you'll confirm that work is of high quality and is reviewed by the next-level reviewer.\n Why should I work for Ernst & Young's Financial Services (FSO)? \n We are the only professional services organisation who has a separate business dedicated exclusively to the financial services marketplace. Join Financial Services (FSO) and you will work with multi-disciplinary teams from around the world to deliver a global perspective. Aligned to key industry groups including asset management, banking and capital markets, insurance and private equity, we provide integrated advisory, assurance, tax, and transaction services.\n Through diverse experiences, world-class learning and individually tailored coaching you will experience ongoing professional development. That’s how we develop outstanding leaders who team to deliver on our promises to all of our stakeholders, and in so doing, play a critical role in building a better working world for our people, for our clients and for our communities. Sound interesting? Well this is just the beginning. Because whenever you join, however long you stay, the exceptional EY experience lasts a lifetime.\n Job Roles :\n Participate in engagements that involves Finance Transformation mostly on Digital Finance, Performance and Value Management, Regulatory Compliance and Global Business Services.\n Work effectively as a team member, sharing responsibility, providing support, maintaining communication, and coordinate subordinate while provide updates to Manager or above as appropriate\n Participate and assist in preparing for meetings with target client's management teams\n Help prepare reports and schedules that will be delivered to clients and other parties\n Develop and maintain productive working relationships with client personnel\n Build strong internal relationships within Ernst & Young Business Consulting and with other services across the organization\n Job Qualifications :\n A bachelor's degree, a master's degree focusing on Accounting, Finance or Business from a reputable institution with minimum 3.0 GPA (out of 4.0); an advanced degree will be a bonus.\n 1-2 years of experience as a Financial Consultant/Auditor in consulting firms or as a Finance and Accounting staff/ Business Analyst in financial services industry. Fresh graduates with impressive internship experiences are welcomed to apply.\n Interested in business process re-engineering, finance technology implementation for finance process efficiency and digitalization.\n Good understanding of Business Value Chain and ERP finance related module is an advantage.\n Exposure on ESG finance related planning and analysis, risk assessment, financial metrics monitoring and reporting is an advantage.\n Excellent skills in both written and verbal Bahasa Indonesia and English, be able to speak other language would be a great advantage.\n Strong leadership, teamwork, across-disciplines and countries collaboration.\n Strong project management with multiple projects and diverse team members.\n Strong analytical thinking, problem solving skills, presentation and communication skills.",
-   "origin": "EY",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [
-    "Asks for 2+ years of experience"
-   ],
-   "score": 9
+   "score": 6
   },
   {
    "id": "smartrecruiters:grab:744000162427979",
@@ -1708,12 +1752,39 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 35 days ago"
+    "Posted 36 days ago"
    ],
    "category": "other",
    "timing": "unknown",
    "flags": [],
    "score": 6
+  },
+  {
+   "id": "smartrecruiters:BoschGroup:744000167369139",
+   "title": "Tax Admin Intern (VAT)",
+   "company": "Bosch",
+   "location": "South Jakarta, DKI Jakarta, Indonesia, Hybrid",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167369139-tax-admin-intern-vat-",
+   "source": "smartrecruiters",
+   "posted_at": "2026-12-16T07:31:32+00:00",
+   "text": "Job Description\nInput VAT local and VAT impor to Coretax\n Input sales export, nota retur, and nota pelabuhan to Coretax\n Upload and approve VAT Out to Coretax\n Check the completeness document from vendor for the VAT local and VAT impor\n Create ID Billing & payment voucher for VAT Payment\n Prepare SPT PPN\nQualifications\nPursuing a bachelor's degree of Accounting/Tax/Fiscal Administration\n Advanced knowledge in taxation\n Advanced knowledge in operating tax software (Coretax & E-Faktur)\n Intermediate to advanced knowledge in Microsoft Excel, Word, and PowerPoint\nAdditional Information\nFull-time paid internship\n For January-June 2027 period\n Open for  COLLEGE STUDENTS ONLY  (will not graduate during the internship program)\n HR Contact Person: Aqila Shekina Putri",
+   "origin": "Bosch",
+   "where": "jakarta",
+   "work_mode": "hybrid",
+   "role_type": "internship",
+   "first_seen": "2026-12-16T09:51:51+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "long",
+   "flags": [
+    "Asks for 6 months; he's free about 3"
+   ],
+   "score": 5
   },
   {
    "id": "smartrecruiters:grab:744000165686740",
@@ -1729,6 +1800,58 @@
    "work_mode": "onsite",
    "role_type": "entry",
    "first_seen": "2026-12-08T07:44:22+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [
+    "Asks for 2+ years of experience"
+   ],
+   "score": 4
+  },
+  {
+   "id": "workday:pwc:637601WD",
+   "title": "Intern - IFS - Human Capital (Talent Pool)",
+   "company": "PwC (campus)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Jakarta/Intern---IFS---Human-Capital--Talent-Pool-_637601WD",
+   "source": "workday",
+   "posted_at": "2026-12-11T00:00:00+00:00",
+   "text": "Line of Service \nInternal Firm Services \n Industry/Sector \nNot Applicable \n Specialism \nIFS - Human Capital (HC) \n Management Level \nIntern/Trainee \n Job Description & Summary \nAt PwC, our people in talent and development focus on finding, deploying, training and enabling talent through talent identification and enhancing employee skills and knowledge, fostering a culture of continuous learning and professional growth. These individuals collaborate with subject matter specialists and project teams to strategize effective ways to locate, assess, educate and train employees, in line with market developments and firm strategy.\nIn recruitment and talent acquisition at PwC, you will focus on attracting and selecting top talent to join the organisation. You will play a crucial role in identifying and hiring individuals who align with PwC's values and contribute to its success. \n Driven by curiosity, you are a reliable, contributing member of a team. In our fast-paced environment, you will have the chance to work on a variety of assignments, each presenting varying challenges and scope. Every experience is an opportunity to learn and grow. You are encouraged to ask questions, take initiative, and produce quality work that adds value for our clients and contributes to our team’s success. During your time at the Firm, you start to establish your personal brand, paving the way to more opportunities.\n Examples of the skills, knowledge, and experiences you need to lead and deliver value at this level include but are not limited to:\n Apply a learning mindset and take ownership for your own development.\n Appreciate diverse perspectives, needs, and feelings of others.\n Adopt habits to sustain high performance and develop your potential.\n Actively listen, ask questions to check understanding, and clearly express ideas.\n Seek, reflect, act on, and give feedback.\n Gather information from a range of sources to analyse facts and discern patterns.\n Commit to understanding how the business works and building commercial awareness.\n Learn and apply professional and technical standards (e.g. refer to specific PwC tax and audit guidance), uphold the Firm's code of conduct and independence requirements.\n Talent Acquisition: \n Currently pursuing a Bachelor’s or Master’s degree in Human Resources, Psychology, Business Administration, Communications, or related fields.\n Strong interest in recruitment, talent acquisition, and employer branding within a professional services environment.\n Excellent verbal and written communication skills in English and Bahasa Indonesia.\n Proficient with Microsoft Office Suite (Word, Excel, PowerPoint); familiarity with Applicant Tracking Systems (Workday) or HRIS is a plus.\n Strong interpersonal skills with an ability to engage and build relationships with candidates and internal stakeholders.\n Detail-oriented, organized, and able to manage multiple tasks with a proactive attitude.\n Ability to work collaboratively in a fast-paced, team-oriented environment.\n Analytical mindset with the ability to assist in data collection and reporting to support recruitment strategy.\n Enthusiastic about learning and developing new skills within talent acquisition and HR operations.\n Employer Branding: \n Currently enrolled in a Bachelor’s or Master’s degree program in Marketing, Communications, or a related field.\n Strong passion and interest in employer branding, recruitment marketing, and talent engagement.\n Excellent written and verbal communication skills in English and Bahasa Indonesia.\n Creative mindset with the ability to support the development of engaging content for social media, career sites, and other employer branding activities (roadshow, company visit, etc.).\n Proficiency in Microsoft Office; familiarity with graphic design tools (e.g., Canva, Adobe Creative Suite) or video editing software is a plus.\n Understanding of social media platforms and ability to assist in managing content calendars or campaigns.\n Strong organization",
+   "origin": "PwC (campus)",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-11-23T14:04:15+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "high",
+   "ghost_reasons": [
+    "Title says talent pool / future openings: likely collecting CVs"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 4
+  },
+  {
+   "id": "successfactors:careers.ey.com:1030827101",
+   "title": "Business Consulting Finance (FSO) - Junior Consultant",
+   "company": "EY",
+   "location": "Jakarta, ID, 12190",
+   "url": "https://careers.ey.com/ey/job/Jakarta-Business-Consulting-Finance-%28FSO%29-Junior-Consultant-12190/1030827101/",
+   "source": "successfactors",
+   "posted_at": null,
+   "text": "As a Junior member of the Business Consulting - Finance (FSO) team, you'll mainly contribute your skills at finance, accounting, internal control over financial reporting and ERP financial related modules to EY's clients and internal projects. An important part of your role will be to actively establish internal and external relationships while helping to identify potential business opportunities for Ernst & Young within existing engagements and escalate these to Manager or above as appropriate. Similarly, you'll anticipate and identify risks within engagements and raise any issues with superior members of the team. In line with Ernst & Young's commitment to quality, you'll confirm that work is of high quality and is reviewed by the next-level reviewer.\n Why should I work for Ernst & Young's Financial Services (FSO)? \n We are the only professional services organisation who has a separate business dedicated exclusively to the financial services marketplace. Join Financial Services (FSO) and you will work with multi-disciplinary teams from around the world to deliver a global perspective. Aligned to key industry groups including asset management, banking and capital markets, insurance and private equity, we provide integrated advisory, assurance, tax, and transaction services.\n Through diverse experiences, world-class learning and individually tailored coaching you will experience ongoing professional development. That’s how we develop outstanding leaders who team to deliver on our promises to all of our stakeholders, and in so doing, play a critical role in building a better working world for our people, for our clients and for our communities. Sound interesting? Well this is just the beginning. Because whenever you join, however long you stay, the exceptional EY experience lasts a lifetime.\n Job Roles :\n Participate in engagements that involves Finance Transformation mostly on Digital Finance, Performance and Value Management, Regulatory Compliance and Global Business Services.\n Work effectively as a team member, sharing responsibility, providing support, maintaining communication, and coordinate subordinate while provide updates to Manager or above as appropriate\n Participate and assist in preparing for meetings with target client's management teams\n Help prepare reports and schedules that will be delivered to clients and other parties\n Develop and maintain productive working relationships with client personnel\n Build strong internal relationships within Ernst & Young Business Consulting and with other services across the organization\n Job Qualifications :\n A bachelor's degree, a master's degree focusing on Accounting, Finance or Business from a reputable institution with minimum 3.0 GPA (out of 4.0); an advanced degree will be a bonus.\n 1-2 years of experience as a Financial Consultant/Auditor in consulting firms or as a Finance and Accounting staff/ Business Analyst in financial services industry. Fresh graduates with impressive internship experiences are welcomed to apply.\n Interested in business process re-engineering, finance technology implementation for finance process efficiency and digitalization.\n Good understanding of Business Value Chain and ERP finance related module is an advantage.\n Exposure on ESG finance related planning and analysis, risk assessment, financial metrics monitoring and reporting is an advantage.\n Excellent skills in both written and verbal Bahasa Indonesia and English, be able to speak other language would be a great advantage.\n Strong leadership, teamwork, across-disciplines and countries collaboration.\n Strong project management with multiple projects and diverse team members.\n Strong analytical thinking, problem solving skills, presentation and communication skills.",
+   "origin": "EY",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
    "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
@@ -1760,7 +1883,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 82 days ago"
+    "Posted 83 days ago"
    ],
    "category": "other",
    "timing": "good",
@@ -1787,7 +1910,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 58 days ago"
+    "Posted 59 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1795,6 +1918,33 @@
     "Mentions final-year students or graduates; check eligibility"
    ],
    "score": 1
+  },
+  {
+   "id": "smartrecruiters:grab:744000163137314",
+   "title": "Fleet Management Associate",
+   "company": "Grab",
+   "location": "BSD, Tangerang, Indonesia, BSD, Tangerang",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000163137314-fleet-management-associate",
+   "source": "smartrecruiters",
+   "posted_at": "2026-11-23T04:08:00+00:00",
+   "text": "Uraian Pekerjaan\nGet to Know the Team \n Join the ID rental fleet team! In fleet team We identify opportunities, fleet supply, maintenance strategies, and secure asset deals with both internal and external partners. As a Fleet team, We manage all vehicle assets spread into different pool location, in Jabo we have 6 different pool locations (BSD, Cimanggis, Cakung, Cinangka, Jurumudi and Hankam). Based in our Cimanggis Pool , you will report to Fleet management lead and ensure daily operation running well.\n Get to Know the Role \n You will support the aftersales operations, especially on vehicle maintenance, body repair, process engineering, and data analysis. This role is crucial for ensuring customer satisfaction and operational efficiency.\n The Critical Tasks You Will Perform \n Manage fleet and pool operations with a focus on continuous improvement.\n Ensure accuracy in technical data and analysis.\n Identify operational efficiencies while standardizing processes and Goals.\n Maintain relationships with partners, including vendors and suppliers.\n Monitor and improve Service level agreement performance to align with needs.\nKualifikasi\nWhat Essential Skills You Will Need \n Bachelor's degree in Business Administration, Engineering, or related field with a technical automotive background (especially 4W vehicles).\n 2 years of experience in aftersales management, car workshops, general and body repair, and vehicle maintenance\n Prior exposure in data analysis, reporting, and process engineering.\n Proficiency in mechanical and technical automotive processes, standards, and tools (e.g., grouping items/parts)\n Willing to work onsite in Cimanggis Pool\nInformasi Tambahan\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
+   "origin": "Grab",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "medium",
+   "ghost_reasons": [
+    "Posted 31 days ago"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [
+    "Asks for 2+ years of experience"
+   ],
+   "score": 0
   },
   {
    "id": "smartrecruiters:grab:744000159780229",
@@ -1814,7 +1964,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 48 days ago"
+    "Posted 49 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1841,7 +1991,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 62 days ago"
+    "Posted 63 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1868,7 +2018,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 229 days ago"
+    "Posted 230 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1895,7 +2045,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 48 days ago"
+    "Posted 49 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1922,7 +2072,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 2074 days ago"
+    "Posted 2075 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1949,7 +2099,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 56 days ago"
+    "Posted 57 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1976,7 +2126,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 34 days ago"
+    "Posted 35 days ago"
    ],
    "category": "other",
    "timing": "long",
@@ -2004,7 +2154,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 72 days ago"
+    "Posted 73 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -2031,13 +2181,244 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 437 days ago"
+    "Posted 438 days ago"
    ],
    "category": "other",
    "timing": "unknown",
    "flags": [
     "Mentions final-year students or graduates; check eligibility"
    ],
+   "score": 0
+  },
+  {
+   "id": "workday:pwc:641881WD",
+   "title": "Internship - Consulting - Workforce Transformation - Talent Pool",
+   "company": "PwC (campus)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/Internship---Consulting---Workforce-Transformation---Talent-Pool_641881WD",
+   "source": "workday",
+   "posted_at": "2026-12-09T02:37:05+00:00",
+   "text": "",
+   "origin": "PwC (campus)",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-12-20T01:00:25+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "high",
+   "ghost_reasons": [
+    "Title says talent pool / future openings: likely collecting CVs"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 0
+  },
+  {
+   "id": "workday:pwc:65578WD",
+   "title": "Associate - IFS - Secretary and Admin (Talent pool)",
+   "company": "PwC (campus)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/Associate---IFS---Secretary_65578WD",
+   "source": "workday",
+   "posted_at": "2026-11-24T02:37:35+00:00",
+   "text": "",
+   "origin": "PwC (campus)",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "high",
+   "ghost_reasons": [
+    "Title says talent pool / future openings: likely collecting CVs"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 0
+  },
+  {
+   "id": "workday:pwc:763900WD",
+   "title": "FY27 - Intern - Team Assistant/Secretary",
+   "company": "PwC (campus)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Jakarta/FY27---Intern---Team-Assistant-Secretary_763900WD",
+   "source": "workday",
+   "posted_at": "2026-09-23T00:00:00+00:00",
+   "text": "Line of Service \nAdvisory \n Industry/Sector \nNot Applicable \n Specialism \nIFS - Administration \n Management Level \nIntern/Trainee \n Job Description & Summary \nAt PwC, our people in business services and support focus on providing efficient and effective administrative support to enable smooth operations within the organisation. This includes managing schedules, coordinating meetings, and handling confidential information.\nThose working as assistants and office support at PwC will provide high-level administrative support to senior executives, including managing their schedules, coordinating meetings, and handling confidential information. You will play a crucial role in maintaining smooth operations and effective communication within the organisation. \n Driven by curiosity, you are a reliable, contributing member of a team. In our fast-paced environment, you will have the chance to work on a variety of assignments, each presenting varying challenges and scope. Every experience is an opportunity to learn and grow. You are encouraged to ask questions, take initiative, and produce quality work that adds value for our clients and contributes to our team’s success. During your time at the Firm, you start to establish your personal brand, paving the way to more opportunities.\n Examples of the skills, knowledge, and experiences you need to lead and deliver value at this level include but are not limited to:\n Apply a learning mindset and take ownership for your own development.\n Appreciate diverse perspectives, needs, and feelings of others.\n Adopt habits to sustain high performance and develop your potential.\n Actively listen, ask questions to check understanding, and clearly express ideas.\n Seek, reflect, act on, and give feedback.\n Gather information from a range of sources to analyse facts and discern patterns.\n Commit to understanding how the business works and building commercial awareness.\n Learn and apply professional and technical standards (e.g. refer to specific PwC tax and audit guidance), uphold the Firm's code of conduct and independence requirements.\n Requirements: \n Final year/recent graduates in Secretary, Office Administration, or related field\n 0 - 1 year of relevant experience (internship or organizational experience is a plus)\n Proficient in both written and spoken English and Bahasa Indonesia\n Strong organizational and interpersonal skills\n Ability to work independently with minimal supervision\n Effective team player with good collaboration skills\n Proficient in computer applications, including MS Office (Word, Excel, PowerPoint), Microsoft 365, and familiarity with other supporting technologies such as AI tools\n Presents a neat and professional personal appearance\n Demonstrates tact, discretion, and professionalism in handling sensitive information and interactions\n Education (if blank, degree and/or field of study not specified) \nDegrees/Field of Study required: \nDegrees/Field of Study preferred: \n Certifications (if blank, certifications not specified) \n Required Skills \n Optional Skills \nAccepting Feedback, Accepting Feedback, Active Listening, Administrative Support, Agile Database Administration, Business Process Improvement, Calendar Management, Clerical Support, Collaborative Forecasting, Communication, Communications Management, Concur Travel, Conducting Research, Confidential Information Handling, Corporate Records Management, Correspondence Management, Credentialing Database, Customer Relationship Management, Customer Service Excellence, Customer Service Management, Data Entry, Deployment Coordination, Electronic Billing, Electronic Filing, Electronic Records Management {+ 31 more} \n Desired Languages (If blank, desired languages not specified) \n Travel Requirements \nNot Specified \n Available for Work Visa Sponsorship? \nNo \n Government Clearance Required? \nNo \n Job Posting End Date",
+   "origin": "PwC (campus)",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-11-23T14:04:15+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "high",
+   "ghost_reasons": [
+    "Posted 93 days ago"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [
+    "Asks for 1+ years of experience",
+    "Mentions final-year students or graduates; check eligibility"
+   ],
+   "score": 0
+  },
+  {
+   "id": "workday:pwc:736569WD",
+   "title": "FY 27 - Internship Broader Assurance Services - Talent Pool",
+   "company": "PwC (campus)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/FY-27---Internship-Broader-Assurance-Services---Talent-Pool_736569WD",
+   "source": "workday",
+   "posted_at": "2026-11-24T02:37:46+00:00",
+   "text": "",
+   "origin": "PwC (campus)",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-11-23T14:04:15+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "high",
+   "ghost_reasons": [
+    "Title says talent pool / future openings: likely collecting CVs"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 0
+  },
+  {
+   "id": "workday:pwc:722995WD",
+   "title": "FY27 - Internship - Tax Services (Talent Pool)",
+   "company": "PwC (campus)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Jakarta/FY27---Internship---Tax-Services--Talent-Pool-_722995WD",
+   "source": "workday",
+   "posted_at": "2026-08-10T00:00:00+00:00",
+   "text": "Line of Service \nTax \n Industry/Sector \nNot Applicable \n Specialism \nGeneral Tax Consulting \n Management Level \nIntern/Trainee \n Job Description & Summary \nPwC Indonesia is an inclusive and equal-opportunity employer that does not discriminate based on physical disabilities, gender, race, religion, or age. Your application will be assessed fairly and solely on job requirements and competencies.\nAt PwC, our people in tax services focus on providing advice and guidance to clients on tax planning, compliance, and strategy. These individuals help businesses navigate complex tax regulations and optimise their tax positions.\nThose in tax compliance at PwC will focus on validating clients' compliance with tax laws and regulations. You will review and analyse financial data, prepare and file tax returns, and assist businesses in meeting their tax obligations while minimising risks of non-compliance. \n PwC Indonesia is building a talent pool for future opportunities within our Tax Services team. If you are passionate about tax consultancy and eager to develop your career in a dynamic, fast-paced environment, this is your chance to join PwC Indonesia’s Tax Services family.\n Available units:\n Corporate Tax \nProvides advisory and compliance services in relation to corporate income tax, including tax planning, risk management, and assistance in navigating complex tax regulations to support effective business operations.\n Tax Reporting & Strategy \nSupports organisations in managing tax reporting, data governance, and technology-enabled tax processes to enhance accuracy, efficiency, and compliance in an increasingly digital regulatory environment.\n International Assignment Services \nSupports companies and their employees in addressing the tax and mobility implications of cross-border assignments, including expatriate tax compliance, planning, and broader global mobility considerations.\n Customs \nAdvises businesses on customs and international trade matters, including import and export regulations, duty management, trade compliance, and customs planning to help mitigate risk and optimise supply chain efficiency.\n Investment Accounting & Payroll \nProvides support in accounting, payroll administration, and related compliance matters, helping businesses maintain accurate financial records and meet applicable statutory and regulatory obligations.\n Investment Regulatory \nAssists investors and businesses with regulatory, licensing, and compliance matters associated with establishing, structuring, and operating investments in Indonesia.\n Transfer Pricing \nAdvises multinational and domestic groups on transfer pricing matters, including policy design, documentation, compliance, and dispute management, in accordance with Indonesian regulations and international standards.\n Tax Technical \n Assisting in compiling, reviewing, and organizing tax documentation and data for projects such as the Tax Big Book. Helping to ensure accuracy and compliance with Indonesian tax regulations through detailed administrative tasks, preliminary data validation, and maintaining organized records. \n Requirements:\n Undergraduate students (S1) majoring in Accounting, Fiscal Administration, Taxation, Law (Investment Regulatory), Computer Science (TR&S) and other relevant majors from reputable universities with no classes left to attend (fresh graduate are welcomed to apply)\n Have a minimum 3.0 GPA out of 4.0\n Willing to come to the office or to client's premises when needed\n Proficient in English, both written and spoken\n Education (if blank, degree and/or field of study not specified) \nDegrees/Field of Study required: Bachelor Degree - Accounting, Bachelor Degree - Taxation \nDegrees/Field of Study preferred: \n Certifications (if blank, certifications not specified) \n Required Skills \n Optional Skills \nAccepting Feedback, Accepting Feedback, Accounting Practices, Active Listening, Communication, Corporate Tax Planning, Drafting Tax Documents, Emotional Regulation, Empathy, Fin",
+   "origin": "PwC (campus)",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-11-23T14:04:15+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "high",
+   "ghost_reasons": [
+    "Posted 137 days ago",
+    "Title says talent pool / future openings: likely collecting CVs"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [
+    "Mentions final-year students or graduates; check eligibility"
+   ],
+   "score": 0
+  },
+  {
+   "id": "workday:pwc:535537WD-1",
+   "title": "Associate - Consulting - SAP (Talent Pool)",
+   "company": "PwC (campus)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/Associate---Consulting---SAP--Talent-Pool-_535537WD-1",
+   "source": "workday",
+   "posted_at": "2026-11-24T02:38:47+00:00",
+   "text": "",
+   "origin": "PwC (campus)",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": true,
+   "reposts": 0,
+   "ghost_risk": "high",
+   "ghost_reasons": [
+    "Title says talent pool / future openings: likely collecting CVs"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 0
+  },
+  {
+   "id": "workday:pwc:638171WD-1",
+   "title": "Associate - Consulting - SAP (Talent Pool) - Placement Yogyakarta",
+   "company": "PwC (campus)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/Associate---Consulting---SAP--Talent-Pool----Placement-Yogyakarta_638171WD-1",
+   "source": "workday",
+   "posted_at": "2026-11-24T02:38:57+00:00",
+   "text": "",
+   "origin": "PwC (campus)",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": true,
+   "reposts": 0,
+   "ghost_risk": "high",
+   "ghost_reasons": [
+    "Title says talent pool / future openings: likely collecting CVs"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 0
+  },
+  {
+   "id": "workday:pwc:456532WD-1",
+   "title": "Consulting - Associate - Strategy & Operations (Talent Pool)",
+   "company": "PwC (campus)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/ID-FY24---Associate---Strategy---Operations---Talent-Pool_456532WD-1",
+   "source": "workday",
+   "posted_at": "2026-11-24T02:39:08+00:00",
+   "text": "",
+   "origin": "PwC (campus)",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": true,
+   "reposts": 0,
+   "ghost_risk": "high",
+   "ghost_reasons": [
+    "Title says talent pool / future openings: likely collecting CVs"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 0
+  },
+  {
+   "id": "workday:pwc:512981WD-2",
+   "title": "FY25 - Talent Pool - Consulting - Associate",
+   "company": "PwC (campus)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/FY25---Talent-Pool---Consulting---Associate_512981WD-2",
+   "source": "workday",
+   "posted_at": "2026-11-24T02:39:18+00:00",
+   "text": "",
+   "origin": "PwC (campus)",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-23T16:46:43+00:00",
+   "is_new": true,
+   "reposts": 0,
+   "ghost_risk": "high",
+   "ghost_reasons": [
+    "Title says talent pool / future openings: likely collecting CVs"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
    "score": 0
   },
   {
@@ -2058,7 +2439,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 64 days ago"
+    "Posted 65 days ago"
    ],
    "category": "other",
    "timing": "long",
@@ -2343,6 +2724,15 @@
   },
   {
    "ids": [
+    "smartrecruiters:grab:744000167799665"
+   ],
+   "company": "Grab",
+   "title": "Intern [GIP] - Strategy & Planning (Solo)",
+   "closed_at": "2026-12-25T02:36:35+00:00",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000167799665-intern-gip-strategy-planning-solo-"
+  },
+  {
+   "ids": [
     "smartrecruiters:grab:744000163097849"
    ],
    "company": "Grab",
@@ -2379,6 +2769,33 @@
   },
   {
    "ids": [
+    "workday:gsk:452660"
+   ],
+   "company": "GSK",
+   "title": "Site Intern - Logistics",
+   "closed_at": "2026-12-17T02:29:43+00:00",
+   "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Indonesia---DKI-Jakarta---Jakarta-Timur/Site-Intern---Logistics_452660"
+  },
+  {
+   "ids": [
+    "workday:gsk:452661"
+   ],
+   "company": "GSK",
+   "title": "Site Intern - Production",
+   "closed_at": "2026-12-17T02:29:43+00:00",
+   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Indonesia---DKI-Jakarta---Jakarta-Timur/Site-Intern---Production_452661"
+  },
+  {
+   "ids": [
+    "workday:gsk:453123"
+   ],
+   "company": "GSK",
+   "title": "Site Intern - Quality",
+   "closed_at": "2026-12-23T02:25:55+00:00",
+   "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Indonesia---DKI-Jakarta---Jakarta-Timur/Site-Intern---Quality_453123"
+  },
+  {
+   "ids": [
     "remoteok:1138770"
    ],
    "company": "HILLSIDE ASSETS LIMITED",
@@ -2397,30 +2814,30 @@
   },
   {
    "ids": [
-    "workday:motorolasolutions:R68934"
+    "workday:pwc:641873WD"
    ],
-   "company": "Motorola Solutions",
-   "title": "Graduate Engineer",
-   "closed_at": "2026-12-06T03:17:05+00:00",
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Melbourne-Australia/Graduate-Engineer_R68934"
+   "company": "PwC (campus)",
+   "title": "Consulting - Internship - Strategy & Operations - Talent Pool",
+   "closed_at": "2026-12-25T02:36:35+00:00",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/Consulting---Internship---Strategy---Operations---Talent-Pool_641873WD"
   },
   {
    "ids": [
-    "workday:motorolasolutions:R71232"
+    "workday:pwc:703307WD"
    ],
-   "company": "Motorola Solutions",
-   "title": "Pre-Sales Engineer Intern",
-   "closed_at": "2026-12-24T02:41:19+00:00",
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Jakarta-Indonesia/Pre-Sales-Engineer-Intern_R71232"
+   "company": "PwC (campus)",
+   "title": "Digital Audit Associate FY27",
+   "closed_at": "2026-11-27T04:17:41+00:00",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Jakarta/Digital-Audit-Associate-FY27_703307WD"
   },
   {
    "ids": [
-    "workday:pg:R000162236"
+    "workday:pwc:692759WD"
    ],
-   "company": "P&G",
-   "title": "P&G Indonesia Management Internship - BRAND",
-   "closed_at": "2026-12-03T21:34:59+00:00",
-   "url": "https://pg.wd5.myworkdayjobs.com/1000/job/JAKARTA-GENERAL-OFFICE/P-G-Indonesia-Management-Internship---BRAND_R000162236"
+   "company": "PwC (campus)",
+   "title": "Young Talent Program - Assurance Associate FY27",
+   "closed_at": "2026-11-27T04:17:41+00:00",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Jakarta/Young-Talent-Program---Assurance-Associate-FY27_692759WD"
   },
   {
    "ids": [
@@ -2457,6 +2874,15 @@
    "title": "Associate Security Engineer - Pentesting",
    "closed_at": "2026-12-22T03:21:03+00:00",
    "url": "https://jobs.smartrecruiters.com/SEEK/744000164224389-associate-security-engineer-pentesting"
+  },
+  {
+   "ids": [
+    "smartrecruiters:seek:744000167801541"
+   ],
+   "company": "SEEK / JobStreet",
+   "title": "Marketing Associate, Customer Engagement",
+   "closed_at": "2026-12-25T02:36:35+00:00",
+   "url": "https://jobs.smartrecruiters.com/SEEK/744000167801541-marketing-associate-customer-engagement-"
   },
   {
    "ids": [
