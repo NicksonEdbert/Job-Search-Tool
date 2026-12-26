@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-25T02:36:35+00:00",
+ "generated_at": "2026-12-26T02:21:51+00:00",
  "counts": {
-  "postings_scanned": 6910,
-  "internships": 72,
-  "cyber": 4,
-  "tech": 11,
-  "jakarta": 65,
+  "postings_scanned": 6896,
+  "internships": 69,
+  "cyber": 3,
+  "tech": 12,
+  "jakarta": 62,
   "melbourne": 5,
   "remote": 2,
   "by_type": {
    "internship": 27,
-   "entry": 45,
+   "entry": 42,
    "student": 0,
    "volunteer": 0
   },
-  "new": 10
+  "new": 0
  },
  "sources": [
   {
@@ -46,7 +46,7 @@
    "ats": "greenhouse",
    "slug": "agoda",
    "ok": true,
-   "postings": 297,
+   "postings": 296,
    "error": null
   },
   {
@@ -94,7 +94,7 @@
    "ats": "remoteboard",
    "slug": "arbeitnow",
    "ok": true,
-   "postings": 151,
+   "postings": 146,
    "error": null
   },
   {
@@ -118,7 +118,7 @@
    "ats": "greenhouse",
    "slug": "binance",
    "ok": true,
-   "postings": 235,
+   "postings": 236,
    "error": null
   },
   {
@@ -245,9 +245,9 @@
    "company": "GSK",
    "ats": "workday",
    "slug": "gsk|wd5|GSKCareers",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs) (https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs)"
   },
   {
    "company": "HM Sampoerna",
@@ -325,17 +325,17 @@
    "company": "Manulife",
    "ats": "workday",
    "slug": "manulife|wd3|MFCJH_Jobs",
-   "ok": false,
+   "ok": true,
    "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://manulife.wd3.myworkdayjobs.com/wday/cxs/manulife/MFCJH_Jobs/jobs) (https://manulife.wd3.myworkdayjobs.com/wday/cxs/manulife/MFCJH_Jobs/jobs)"
+   "error": null
   },
   {
    "company": "Mastercard",
    "ats": "workday",
    "slug": "mastercard|wd1|CorporateCareers",
-   "ok": false,
-   "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs) (https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs)"
+   "ok": true,
+   "postings": 1,
+   "error": null
   },
   {
    "company": "MongoDB",
@@ -374,7 +374,7 @@
    "ats": "greenhouse",
    "slug": "okx",
    "ok": true,
-   "postings": 424,
+   "postings": 423,
    "error": null
   },
   {
@@ -422,16 +422,16 @@
    "ats": "workday",
    "slug": "pwc|wd3|Global_Campus_Careers",
    "ok": true,
-   "postings": 29,
+   "postings": 16,
    "error": null
   },
   {
    "company": "PwC (experienced)",
    "ats": "workday",
    "slug": "pwc|wd3|Global_Experienced_Careers",
-   "ok": false,
-   "postings": 0,
-   "error": "failed after 3 tries: HTTP 429 (https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs) (https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs)"
+   "ok": true,
+   "postings": 5,
+   "error": null
   },
   {
    "company": "Reckitt",
@@ -454,7 +454,7 @@
    "ats": "remoteboard",
    "slug": "remoteok",
    "ok": true,
-   "postings": 3,
+   "postings": 4,
    "error": null
   },
   {
@@ -502,7 +502,7 @@
    "ats": "ashby",
    "slug": "sophos",
    "ok": true,
-   "postings": 105,
+   "postings": 104,
    "error": null
   },
   {
@@ -518,16 +518,16 @@
    "ats": "greenhouse",
    "slug": "stripe",
    "ok": true,
-   "postings": 722,
+   "postings": 721,
    "error": null
   },
   {
    "company": "Unilever",
    "ats": "workday",
    "slug": "unilever|wd3|Unilever_Experienced_Professionals",
-   "ok": true,
+   "ok": false,
    "postings": 0,
-   "error": null
+   "error": "failed after 3 tries: HTTP 429 (https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs) (https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs)"
   },
   {
    "company": "Versent",
@@ -589,31 +589,6 @@
     "Asks for 3+ years of experience"
    ],
    "score": 77
-  },
-  {
-   "id": "workday:pwc:710876WD",
-   "title": "Associate 2 - Risk Assurance - Governance, Risk, Compliance (GRC) - FY27",
-   "company": "PwC (campus)",
-   "location": "Jakarta",
-   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/Associate-2---Risk-Assurance---Governance--Risk--Compliance--GRC----FY26_710876WD",
-   "source": "workday",
-   "posted_at": "2026-11-24T02:38:07+00:00",
-   "text": "",
-   "origin": "PwC (campus)",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": true,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "cyber",
-   "timing": "unknown",
-   "flags": [],
-   "score": 69
   },
   {
    "id": "lever:kogan:b954279c-05c8-45ef-ac8e-d92dbe39f8ba",
@@ -690,7 +665,32 @@
    "flags": [
     "Asks for 4+ years of experience"
    ],
-   "score": 64
+   "score": 59
+  },
+  {
+   "id": "workday:mastercard:R-296510",
+   "title": "Associate Managing Consultant – Deploy",
+   "company": "Mastercard",
+   "location": "Jakarta, Indonesia (6th Floor)",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Jakarta-Indonesia-6th-Floor/Associate-Managing-Consultant---Deploy_R-296510",
+   "source": "workday",
+   "posted_at": "2026-12-10T00:00:00+00:00",
+   "text": "About Mastercard \n Mastercard is a trusted partner for the world’s economies. Across payments, we build, power and secure solutions that move value—from money and data to insights and digital assets, at scale.\n Through our global network, technology and standards, and together with our partners, we connect and empower people, businesses and governments across 200+ countries and territories to participate with confidence, unlock opportunity, and realize their potential. Because realizing potential is priceless.\n Title and Summary \nAssociate Managing Consultant – Deploy \nOverview\nMake an Impact as an Associate Managing Consultant, Deploy is an execution-oriented client facing competency that applies proven, accredited change skills and domain experience to partner with clients and help them drive measurable value by:\n• Delivering new products and strategies to market smoothly and efficiently\n• Successfully implementing complex technology assets and delivering the most challenging transformation programs to create the new business as usual\n• Strengthening client’s internal skills, knowledge and experience in critical areas\n• Transforming client processes and optimizing their management practices\nAll About the Role\nDeploy is a new suite of consulting solutions designed to respond to fast evolving customer needs for execution support, with a dual mission: deployment and value realization over the entire lifetime of major assets. Value realization is a complex task, we can de-risk the entire client/asset journey, from implementation to adoption, usage, and product evolution. This is done through a set of new capabilities focused on expert execution support, that we are bringing in to complement the traditional Advisors areas of strength.\nAs an Associate Managing Consultant, you will manage multiple projects within a portfolio providing efficient and effective coordination of a complex range of activities by clearly defining project team and stakeholder roles and responsibilities that are aligned with the delivery of the expected benefits. You will also ensure effective identification of risks and pro-active solutioning to mitigate risks and impact on timelines.\nAll About You\n• Experience delivering large, complex projects and programs of varying scale in cross-functional, multicultural environments\n• Formally trained in a range of project management and change management methodologies and techniques; accreditation in one or more recognized PM/PMO/Change/Service management methodologies is an advantage\n• Proven ability to plan and manage multi-workstream programs from inception through delivery, providing support, direction, and/or technical expertise to project teams across multiple disciplines and geographies\n• Strong banking domain knowledge or prior experience working within the banking or financial services industry is required, with a solid understanding of banking operations, products, and regulatory considerations\n• Demonstrated ability to build a strong presence within the client organization, extending beyond the immediate boundaries of the program\n• Ability to bring relevant and insightful industry perspectives, ideas, and best practices to key stakeholders within the client organization\n• Strong interpersonal, communication, and presentation skills; able to clearly define scope, timelines, and budgets both verbally and in writing, and to accurately report on issues, risks, progress, and milestones, summarizing insights with sound analysis, options, and credible solutions\n• Ability to handle multiple priorities, work independently, think laterally, and manage competing demands under pressure and resource constraints; capable of performing and articulating cost, benefit, and risk analysis\n• Proven capability to lead, motivate, and develop a team of professionals\nAll About Your Education & Skills\n• Bachelor’s degree or equivalent qualification. Advanced degree or MBA preferred\n• Professional accreditation such as Project Man",
+   "origin": "Mastercard",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-12-14T09:59:54+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "tech",
+   "timing": "good",
+   "flags": [],
+   "score": 57
   },
   {
    "id": "remoteok:1139465",
@@ -706,7 +706,7 @@
    "work_mode": "remote",
    "role_type": "entry",
    "first_seen": "2026-12-25T02:36:35+00:00",
-   "is_new": true,
+   "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -768,23 +768,23 @@
    "category": "tech",
    "timing": "unknown",
    "flags": [],
-   "score": 54
+   "score": 49
   },
   {
-   "id": "workday:pwc:739552WD",
-   "title": "IT Governance Associate FY27",
-   "company": "PwC (campus)",
+   "id": "workday:pwc:767821WD",
+   "title": "FY27 - Associate 1 - Risk Assurance - IT Governance",
+   "company": "PwC (experienced)",
    "location": "Jakarta",
-   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/IT-Governance-Associate-FY27_739552WD",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Jakarta/FY27---Associate-1---Risk-Assurance---IT-Governance_767821WD",
    "source": "workday",
-   "posted_at": "2026-11-24T02:38:27+00:00",
+   "posted_at": "2026-11-25T02:22:26+00:00",
    "text": "",
-   "origin": "PwC (campus)",
+   "origin": "PwC (experienced)",
    "where": "jakarta",
    "work_mode": "onsite",
    "role_type": "entry",
    "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": true,
+   "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -838,7 +838,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 56 days ago"
+    "Posted 57 days ago"
    ],
    "category": "tech",
    "timing": "good",
@@ -942,7 +942,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 65 days ago"
+    "Posted 66 days ago"
    ],
    "category": "tech",
    "timing": "good",
@@ -965,7 +965,7 @@
    "work_mode": "onsite",
    "role_type": "internship",
    "first_seen": "2026-12-25T02:36:35+00:00",
-   "is_new": true,
+   "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -976,31 +976,6 @@
    "flags": [
     "Mentions final-year students or graduates; check eligibility"
    ],
-   "score": 29
-  },
-  {
-   "id": "workday:pwc:780359WD",
-   "title": "Assurance Associate FY28 - External Audit",
-   "company": "PwC (campus)",
-   "location": "Jakarta",
-   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/Assurance-Associate-FY28---External-Audit_780359WD",
-   "source": "workday",
-   "posted_at": "2026-12-17T02:36:53+00:00",
-   "text": "",
-   "origin": "PwC (campus)",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-12-20T01:00:25+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [],
    "score": 29
   },
   {
@@ -1056,18 +1031,43 @@
    "score": 24
   },
   {
-   "id": "workday:pwc:739928WD",
-   "title": "FY 27 - Internship - IFS - External Communication (Electronic Direct Mail)",
+   "id": "workday:pwc:780360WD",
+   "title": "Digital Audit Associate FY28",
    "company": "PwC (campus)",
    "location": "Jakarta",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Jakarta/FY-27---Internship---IFS---External-Communication--Electronic-Direct-Mail-_739928WD",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/Digital-Audit-Associate-FY28_780360WD",
    "source": "workday",
-   "posted_at": "2026-12-11T00:00:00+00:00",
-   "text": "Line of Service \nInternal Firm Services \n Industry/Sector \n Specialism \nIFS - Brand & Communications \n Management Level \nIntern/Trainee \n Job Description & Summary \nPwC Indonesia is an inclusive and equal-opportunity employer that does not discriminate based on physical disabilities, gender, race, religion, or age. Your application will be treated fairly and assessed solely based on job requirements and competencies.\nAt PwC, our people in brand management, marketing and sales focus on collaboration to develop and execute strategic sales and marketing initiatives. These individuals focus on driving revenue growth, promoting the Firm's services, enhancing brand visibility, and capturing new business opportunities. They utilise market research, digital marketing, creative campaigns, and effective sales strategies to engage clients, enhance the firm's brand and market presence, and achieve organisational targets.\nIn brand management at PwC, you will focus on developing and implementing strategies to enhance and protect the company's brand image. You will manage brand campaigns, conduct market research, and confirm consistency across all channels. \n As an Electronic Direct Mail Intern at PwC Indonesia, you will play a vital role in designing and delivering impactful email marketing campaigns that effectively communicate our brand message and drive customer engagement. You will gain hands-on experience collaborating with cross-functional teams to optimize email strategies and enhance our customer outreach efforts. Your responsibilities will include:\n Assist with day-to-day SFMC operations (Email Studio, Journey Builder, etc.) \n Help build, test, and schedule email campaigns and journeys. \n Support data-related tasks: imports, segmentation, audience lists, and basic reporting. \n Perform quality checks and help troubleshoot issues in campaigns. \n Document processes and support general marketing operations as needed. \n Requirements: \n Currently studying IS/IT, Computer Science, Data Analytics, Statistics, Business Analytics, Digital Marketing, or other relevant disciplines with a strong interest in marketing technology and data. \n Experience in Salesforce CRM/Marketing cloud  and consent management is an advantage. \n Comfortable working with data (Excel/Google Sheets, CSV files). \n Strong attention to detail and willingness to learn SFMC tools. \n Proficient in English. \n Good communication skills and ability to follow processes and deadlines. \n Education (if blank, degree and/or field of study not specified) \nDegrees/Field of Study required: \nDegrees/Field of Study preferred: \n Certifications (if blank, certifications not specified) \n Required Skills \n Optional Skills \nAccepting Feedback, Accepting Feedback, Active Listening, Advertising, Brand Activation, Brand Activation Planning, Brand Architecture, Brand Management, Brand Marketing, Brand Storytelling, Brand Strategy, Business Communications, Business Writing, Communication, Competitive Analysis, Content Development, Corporate Media, Digital Merchandising, Emotional Regulation, Empathy, External Communications, Inclusion, Intellectual Curiosity, Marketing Operations, Market Research {+ 10 more} \n Desired Languages (If blank, desired languages not specified) \n Travel Requirements \n0% \n Available for Work Visa Sponsorship? \nNo \n Government Clearance Required? \nNo \n Job Posting End Date",
+   "posted_at": "2026-12-17T02:22:18+00:00",
+   "text": "",
    "origin": "PwC (campus)",
    "where": "jakarta",
    "work_mode": "onsite",
-   "role_type": "internship",
+   "role_type": "entry",
+   "first_seen": "2026-12-20T01:00:25+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 24
+  },
+  {
+   "id": "workday:pwc:780359WD",
+   "title": "Assurance Associate FY28 - External Audit",
+   "company": "PwC (campus)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Jakarta/Assurance-Associate-FY28---External-Audit_780359WD",
+   "source": "workday",
+   "posted_at": "2026-12-16T00:00:00+00:00",
+   "text": "Line of Service \nAssurance \n Industry/Sector \nNot Applicable \n Specialism \nAssurance \n Management Level \nAssociate \n Job Description & Summary \nPwC Indonesia is an inclusive and equal-opportunity employer that does not discriminate based on physical disabilities, gender, race, religion, or age. Your application will be treated fairly and assessed solely based on job requirements and competencies.\nA career within External Audit services, will provide you with the opportunity to provide a range of Assurance services and business advice to a variety of clients from small, fast growing clients to large entities. Our clients are often well known brands and many have broad international reach. We focus on using the latest technology to reduce the level of manual testing ensuring you’ll focus on the most valuable areas of client service and on enhancing corporate governance and the reliability of our clients’ information. \n Hey there, Recent Graduates ! 🎓 \n Are you ready to kickstart your career? PwC Indonesia is looking for future Auditor Associates to join us in the 2027 batch.\n Why Join Us? \n As an Auditor Associate, you'll help us maintain our high standards of quality and regulatory compliance. You’ll get to work with a variety of clients, from small startups to big corporations, offering audit services and business advice.\n If you… \n Are an Accounting major and last year students.\n Have a minimum GPA of 3.00/4.00\n Are fluent in English (both written and spoken)\n Are expected to graduate in 2027 and able to join PwC starting in May 2027\n … You are welcome to apply! Please note that you are expected to attain a Bachelor degree in Accounting with no more classes to attend and submit the Statement of Graduation (SKL) before the joining date in 2027. \n What's the Selection Process? \n Apply: Click the link and apply.\n Selection: If you're shortlisted, you'll go through our recruitment process, which includes tests and an interview. Make sure you can set aside some time for this.\n Get Hired: If you pass, you'll be hired and enrolled in our special curated program to get all the skills and info you need before starting the job.\n We can't wait to see your enthusiasm! Sign up now and let’s build trust in society and solve important problems together.\n Education (if blank, degree and/or field of study not specified) \nDegrees/Field of Study required: \nDegrees/Field of Study preferred: Bachelor Degree - Accounting \n Certifications (if blank, certifications not specified) \n Required Skills \nAccounting, Auditing Standards, Business Process Auditing, Communication, Teamwork \n Optional Skills \nAccepting Feedback, Accepting Feedback, Accounting and Financial Reporting Standards, Accounting Policies, Active Listening, AI Fluency, AI-Human Collaboration, Artificial Intelligence (AI) Platform, Auditing, Auditing Methodologies, Client Management, Communication, Compliance Auditing, Complying With Regulations, Data Analysis and Interpretation, Data Ingestion, Data Modeling, Data Quality, Data Security, Data Transformation, Data Visualization, Digital Tooling, Emotional Regulation, Empathy, External Audit {+ 22 more} \n Desired Languages (If blank, desired languages not specified) \nEnglish, Indonesian \n Travel Requirements \nUp to 40% \n Available for Work Visa Sponsorship? \nNo \n Government Clearance Required? \nNo \n Job Posting End Date",
+   "origin": "PwC (campus)",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
    "first_seen": "2026-12-20T01:00:25+00:00",
    "is_new": false,
    "reposts": 0,
@@ -1214,13 +1214,38 @@
    "score": 19
   },
   {
+   "id": "workday:pwc:739928WD",
+   "title": "FY 27 - Internship - IFS - External Communication (Electronic Direct Mail)",
+   "company": "PwC (campus)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Jakarta/FY-27---Internship---IFS---External-Communication--Electronic-Direct-Mail-_739928WD",
+   "source": "workday",
+   "posted_at": "2026-12-11T00:00:00+00:00",
+   "text": "Line of Service \nInternal Firm Services \n Industry/Sector \n Specialism \nIFS - Brand & Communications \n Management Level \nIntern/Trainee \n Job Description & Summary \nPwC Indonesia is an inclusive and equal-opportunity employer that does not discriminate based on physical disabilities, gender, race, religion, or age. Your application will be treated fairly and assessed solely based on job requirements and competencies.\nAt PwC, our people in brand management, marketing and sales focus on collaboration to develop and execute strategic sales and marketing initiatives. These individuals focus on driving revenue growth, promoting the Firm's services, enhancing brand visibility, and capturing new business opportunities. They utilise market research, digital marketing, creative campaigns, and effective sales strategies to engage clients, enhance the firm's brand and market presence, and achieve organisational targets.\nIn brand management at PwC, you will focus on developing and implementing strategies to enhance and protect the company's brand image. You will manage brand campaigns, conduct market research, and confirm consistency across all channels. \n As an Electronic Direct Mail Intern at PwC Indonesia, you will play a vital role in designing and delivering impactful email marketing campaigns that effectively communicate our brand message and drive customer engagement. You will gain hands-on experience collaborating with cross-functional teams to optimize email strategies and enhance our customer outreach efforts. Your responsibilities will include:\n Assist with day-to-day SFMC operations (Email Studio, Journey Builder, etc.) \n Help build, test, and schedule email campaigns and journeys. \n Support data-related tasks: imports, segmentation, audience lists, and basic reporting. \n Perform quality checks and help troubleshoot issues in campaigns. \n Document processes and support general marketing operations as needed. \n Requirements: \n Currently studying IS/IT, Computer Science, Data Analytics, Statistics, Business Analytics, Digital Marketing, or other relevant disciplines with a strong interest in marketing technology and data. \n Experience in Salesforce CRM/Marketing cloud  and consent management is an advantage. \n Comfortable working with data (Excel/Google Sheets, CSV files). \n Strong attention to detail and willingness to learn SFMC tools. \n Proficient in English. \n Good communication skills and ability to follow processes and deadlines. \n Education (if blank, degree and/or field of study not specified) \nDegrees/Field of Study required: \nDegrees/Field of Study preferred: \n Certifications (if blank, certifications not specified) \n Required Skills \n Optional Skills \nAccepting Feedback, Accepting Feedback, Active Listening, Advertising, Brand Activation, Brand Activation Planning, Brand Architecture, Brand Management, Brand Marketing, Brand Storytelling, Brand Strategy, Business Communications, Business Writing, Communication, Competitive Analysis, Content Development, Corporate Media, Digital Merchandising, Emotional Regulation, Empathy, External Communications, Inclusion, Intellectual Curiosity, Marketing Operations, Market Research {+ 10 more} \n Desired Languages (If blank, desired languages not specified) \n Travel Requirements \n0% \n Available for Work Visa Sponsorship? \nNo \n Government Clearance Required? \nNo \n Job Posting End Date",
+   "origin": "PwC (campus)",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-12-20T01:00:25+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 19
+  },
+  {
    "id": "workday:pwc:653547WD",
    "title": "IFS - Business Development Intern",
    "company": "PwC (campus)",
    "location": "Jakarta",
    "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/IFS---Business-Development-Intern_653547WD",
    "source": "workday",
-   "posted_at": "2026-12-02T02:37:15+00:00",
+   "posted_at": "2026-12-02T02:22:48+00:00",
    "text": "",
    "origin": "PwC (campus)",
    "where": "jakarta",
@@ -1243,15 +1268,40 @@
    "title": "Associate - Advisory Deals - Corporate Valuation Advisory",
    "company": "PwC (campus)",
    "location": "Jakarta",
-   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/Associate---Advisory-Deals---Corporate-Valuation-Advisory_776561WD-1",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Jakarta/Associate---Advisory-Deals---Corporate-Valuation-Advisory_776561WD-1",
    "source": "workday",
-   "posted_at": "2026-11-27T02:37:25+00:00",
-   "text": "",
+   "posted_at": "2026-11-26T00:00:00+00:00",
+   "text": "Line of Service \nAdvisory \n Industry/Sector \nNot Applicable \n Specialism \nValuation \n Management Level \nAssociate \n Job Description & Summary \nAt PwC, our people in Deals focus on providing strategic advice and support to clients in areas such as mergers and acquisitions, divestitures, and restructuring. They help clients navigate complex transactions and maximize value in their business deals. \nIn Deal Valuation at PwC, you will focus on providing analysis and valuation services for mergers, acquisitions, and other financial transactions. You will help clients make informed decisions by assessing the worth and potential risks of various deals. \n PwC Indonesia is an inclusive and equal-opportunity employer that does not discriminate based on physical disabilities, gender, race, religion, or age. Your application will be treated fairly and assessed solely based on job requirements and competencies. \n To really stand out and make us fit for the future in a constantly changing world, each and every one of us at PwC needs to be an authentic and inclusive leader, at all grades/levels and in all lines of service.   To help us achieve this we have the PwC  Professional;  our global leadership development framework. It gives us a single set of expectations across our lines,   geographies   and career paths, and provides transparency on the skills we need as individuals to be successful and progress in our careers, now and in the future.     \n As an  Associate , you'll work as part of a team of problem solvers, helping to solve complex business issues from strategy to execution.   PwC Professional skills and responsibilities for this management level include but are not limited to:     \n Invite and provide evidence-based feedback in   a timely   and constructive manner.     \n Share and collaborate effectively with others.     \n Work with existing processes/systems whilst making constructive suggestions for improvements.     \n Validate data and analysis for accuracy and relevance.     \n Follow risk management and compliance procedures.     \n Keep  up-to-date  with technical developments for the business area.     \n Communicate confidently in a clear,   concise   and articulate manner - verbally and in written form.     \n Seek opportunities to learn about other cultures and other parts of the business across the Network of PwC firms.     \n Uphold the firm's code of ethics and business conduct     \n Requirements   \n Bachelor's degree in Finance , Accounting, Business Administration, Economics, or related field; advanced degree (e.g., MBA, CFA) preferred.   \n GPA above 3.0 out of 4.0 / Second Class Upper Honours / Distinction average from top public and private universities in Indonesia and overseas.   \n Associate : fresh graduates are welcome to apply   \n Strong analytical skills with the ability to interpret complex financial data and develop actionable insights.   \n Excellent communication and interpersonal skills, with the ability to effectively   engage with   clients and internal teams at all levels.   \n Proven ability to work effectively in a fast-paced, dynamic environment, managing multiple priorities and deadlines with a high degree of accuracy and attention to detail.   \n Proficiency   in financial modeling, valuation techniques, and Microsoft Excel ; familiarity   with data visualization tools (e.g., Tableau) is a plus.   \n Commitment to continuous learning and professional development, with a proactive approach to staying informed about industry trends and best practices.   \n Education (if blank, degree and/or field of study not specified) \nDegrees/Field of Study required: \nDegrees/Field of Study preferred: \n Certifications (if blank, certifications not specified) \n Required Skills \n Optional Skills \nAccepting Feedback, Accepting Feedback, Active Listening, AI Interaction, Alteryx (Automation Platform), Asset Valuation, Balance Sheet Analysis, Business Valuations, Business Value Analysis, Capital Modeling, Communication, Corpo",
    "origin": "PwC (campus)",
    "where": "jakarta",
    "work_mode": "onsite",
    "role_type": "entry",
    "first_seen": "2026-11-26T04:10:44+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 19
+  },
+  {
+   "id": "workday:pwc:763900WD",
+   "title": "FY27 - Intern - Team Assistant/Secretary",
+   "company": "PwC (campus)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/FY27---Intern---Team-Assistant-Secretary_763900WD",
+   "source": "workday",
+   "posted_at": "2026-11-25T02:23:09+00:00",
+   "text": "",
+   "origin": "PwC (campus)",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-11-23T14:04:15+00:00",
    "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
@@ -1270,7 +1320,7 @@
    "location": "Jakarta",
    "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/Associate---Deals-Advisory---Transaction-Services_762256WD",
    "source": "workday",
-   "posted_at": "2026-11-24T02:37:56+00:00",
+   "posted_at": "2026-11-25T02:23:29+00:00",
    "text": "",
    "origin": "PwC (campus)",
    "where": "jakarta",
@@ -1289,20 +1339,20 @@
    "score": 19
   },
   {
-   "id": "workday:pwc:744430WD",
-   "title": "Associate - Advisory Deals - Shared Delivery Center (Financial Modelling)",
-   "company": "PwC (campus)",
+   "id": "workday:pwc:776561WD",
+   "title": "Associate - Advisory Deals - Corporate Valuation Advisory",
+   "company": "PwC (experienced)",
    "location": "Jakarta",
-   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/Associate---Advisory-Deals---Shared-Delivery-Center--Financial-Modelling-_744430WD",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Jakarta/Associate---Advisory-Deals---Corporate-Valuation-Advisory_776561WD",
    "source": "workday",
-   "posted_at": "2026-11-24T02:38:17+00:00",
+   "posted_at": "2026-11-27T02:22:16+00:00",
    "text": "",
-   "origin": "PwC (campus)",
+   "origin": "PwC (experienced)",
    "where": "jakarta",
    "work_mode": "onsite",
    "role_type": "entry",
-   "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": true,
+   "first_seen": "2026-11-26T04:10:44+00:00",
+   "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -1314,20 +1364,20 @@
    "score": 19
   },
   {
-   "id": "workday:pwc:597136WD",
-   "title": "Associate  - Advisory Deals - Business Recovery Services",
-   "company": "PwC (campus)",
+   "id": "workday:pwc:762256WD-1",
+   "title": "Associate - Deals Advisory - Transaction Services",
+   "company": "PwC (experienced)",
    "location": "Jakarta",
-   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/Associate----Advisory-Deals---Business-Recovery-Services_597136WD",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Jakarta/Associate---Deals-Advisory---Transaction-Services_762256WD-1",
    "source": "workday",
-   "posted_at": "2026-11-24T02:38:38+00:00",
+   "posted_at": "2026-11-25T02:22:47+00:00",
    "text": "",
-   "origin": "PwC (campus)",
+   "origin": "PwC (experienced)",
    "where": "jakarta",
    "work_mode": "onsite",
    "role_type": "entry",
    "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": true,
+   "is_new": false,
    "reposts": 0,
    "ghost_risk": "low",
    "ghost_reasons": [
@@ -1408,7 +1458,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 35 days ago"
+    "Posted 36 days ago"
    ],
    "category": "other",
    "timing": "good",
@@ -1572,61 +1622,6 @@
    "score": 14
   },
   {
-   "id": "workday:pwc:780360WD",
-   "title": "Digital Audit Associate FY28",
-   "company": "PwC (campus)",
-   "location": "Jakarta",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Jakarta/Digital-Audit-Associate-FY28_780360WD",
-   "source": "workday",
-   "posted_at": "2026-12-16T00:00:00+00:00",
-   "text": "Line of Service \nAssurance \n Industry/Sector \nNot Applicable \n Specialism \nAssurance \n Management Level \nAssociate \n Job Description & Summary \nPwC Indonesia is an inclusive and equal-opportunity employer that does not discriminate based on physical disabilities, gender, race, religion, or age. Your application will be treated fairly and assessed solely based on job requirements and competencies.\nA career within External Audit services, will provide you with the opportunity to provide a range of Assurance services and business advice to a variety of clients from small, fast growing clients to large entities. Our clients are often well known brands and many have broad international reach. We focus on using the latest technology to reduce the level of manual testing ensuring you’ll focus on the most valuable areas of client service and on enhancing corporate governance and the reliability of our clients’ information. \n Hey there, Recent Graduates ! 🎓 \n Are you ready to kickstart your career? PwC Indonesia is looking for future Auditor Associates to join us in the 2027 batch.\n Why Join Us? \n As a Digital Audit Associate, you'll help us maintain our high standards of quality and regulatory compliance. You’ll get to work with a variety of clients, from small startups to big corporations, offering digital audit services and business advice.\n If you… \n Are an Accounting or Information System major in your 8th semester or have graduated\n Have a minimum GPA of 3.00/4.00\n Are fluent in English (both written and spoken)\n Are expected to graduate in 2027 and able to join PwC between July - September 2027\n … You are welcome to apply! Please note that you are expected to attain a Bachelor degree in Accounting with no more classes to attend and submit the Statement of Graduation (SKL) before the joining date in 2027. \n What's the Selection Process? \n Apply: Click the link and apply.\n Selection: If you're shortlisted, you'll go through our recruitment process, which includes tests and an interview. Make sure you can set aside some time for this.\n Get Hired: If you pass, you'll be hired and enrolled in our training program to get all the skills and info you need before starting the job.\n We can't wait to see your enthusiasm! Sign up now and let’s build trust in society and solve important problems together.\n Education (if blank, degree and/or field of study not specified) \nDegrees/Field of Study required: \nDegrees/Field of Study preferred: Bachelor Degree - Information System \n Certifications (if blank, certifications not specified) \n Required Skills \nAccounting, Auditing Standards, Business Process Auditing, Communication, Teamwork \n Optional Skills \nAccepting Feedback, Accepting Feedback, Accounting and Financial Reporting Standards, Accounting Policies, Active Listening, AI Fluency, AI-Human Collaboration, Artificial Intelligence (AI) Platform, Auditing, Auditing Methodologies, Client Management, Communication, Compliance Auditing, Complying With Regulations, Data Analysis and Interpretation, Data Ingestion, Data Modeling, Data Quality, Data Security, Data Transformation, Data Visualization, Digital Tooling, Emotional Regulation, Empathy, External Audit {+ 22 more} \n Desired Languages (If blank, desired languages not specified) \nEnglish, Indonesian \n Travel Requirements \nUp to 40% \n Available for Work Visa Sponsorship? \nNo \n Government Clearance Required? \nNo \n Job Posting End Date",
-   "origin": "PwC (campus)",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-12-20T01:00:25+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "later",
-   "flags": [
-    "Starts Jul 2027",
-    "Mentions final-year students or graduates; check eligibility"
-   ],
-   "score": 10
-  },
-  {
-   "id": "smartrecruiters:grab:744000166370250",
-   "title": "City Associate Pematang Siantar",
-   "company": "Grab",
-   "location": "Pematang Siantar, Indonesia",
-   "url": "https://jobs.smartrecruiters.com/Grab/744000166370250-city-associate-pematang-siantar",
-   "source": "smartrecruiters",
-   "posted_at": "2026-12-10T04:22:51+00:00",
-   "text": "Job Description\nGet to Know the Team \n We're the creative powerhouses behind Grab's presence in Northern Sumatran. Our secret sauce? We blend hard data insights with real on-the-ground knowledge and local market intelligence to fuel bold, creative initiatives that actually move the needle. If you're excited about turning numbers into stories and stories into action, this is it!\n Get to Know the Role \n As a City Associate, you will help support the daily operations, contributing to the development and improvement of our vibrant city of Pematang Siantar. You will be directly report to the Manager. The role will be onsite and you will be based in Pematang Siantar.\n The Critical Tasks You Will Perform \n Assist in coordinating and managing multiple city projects.\n Implement and oversee the operational strategy at the city level, focusing on enhancing both mobility and delivery services to meet local demands.\n Oversee the entire lifecycle management of Grab Driver Partners, from the initial recruitment and onboarding process to ongoing engagement and support activities.\n Lead project management efforts by breaking down complex problems, formulating hypotheses, conducting tests, and guiding projects through to successful implementation while ensuring that outcomes are sustainable.\n Collaborate with specialized teams to launch and promote new products and services that meet customer needs and enhance user experience.\nQualifications\nWhat Essential Skills You Will Need \n A minimum of Bachelors/Master's degree, preferably in management, analytics, business or engineering, or any relevant experiences.\n 2+ years of experience in city management or in the field of sales/revenue generator.\n Experienced in leading teams and the ability to connect with people across teams/functions\n Experience and exposure to business process management, identifying, assessing, and controlling risk, and successful initiatives execution\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
-   "origin": "Grab",
-   "where": "indonesia",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-12-08T07:44:22+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [
-    "Asks for 2+ years of experience"
-   ],
-   "score": 9
-  },
-  {
    "id": "smartrecruiters:grab:744000165695350",
    "title": "Associate, GrabMart Merchant Marketing",
    "company": "Grab",
@@ -1677,33 +1672,6 @@
    "timing": "unknown",
    "flags": [
     "Asks for 3+ years of experience"
-   ],
-   "score": 9
-  },
-  {
-   "id": "smartrecruiters:grab:744000163377740",
-   "title": "Operations Associate, Expansion",
-   "company": "Grab",
-   "location": "Jakarta, Indonesia",
-   "url": "https://jobs.smartrecruiters.com/Grab/744000163377740-operations-associate-expansion",
-   "source": "smartrecruiters",
-   "posted_at": "2026-11-24T03:11:49+00:00",
-   "text": "Job Description\nGet to Know the Team \n GrabMart is Grab's on-demand daily essentials and grocery delivery service. We bring products from various stores to our customers' doorsteps. As part of Grab's ecosystem, we focus on speed, convenience, and reliability for millions of customers across Indonesia.\n Get to Know the Role \n You will handle the expansion process, covering both central warehouses and dark stores across Indonesia. Your primary goal of this role is to ensure that project timelines are executed effectively, cost efficient, and.This role is critical for scaling GrabMart in Indonesia.\n You will report to the Lead of Operations. You will be based onsite, with regular travel to operating sites, hubs, and partner facilities as required.\n The Critical Tasks You Will Perform \n You will manage site survey and feasibility location, including analysis location, review legality of location, and meet our requirements.\n You will own planning, budgeting, and timeline management. Including creating a timeline project from start until Go Live, Control budget to estimate fit-out, and design and layouting warehouse/Store.\n You will manage fit-out and renovation. Including coordination with vendors and contractors to ensure they do as our requirement.\n You will define asset procurement for the warehouse and all stores. Including ensuring all asset operations arrive on time, e.g laptop, AC, Wifi, printer, signage, freezer, chiller, etc.\n You will manage operational readiness and licensing. Including Manage local operational permits (e.g. NIB, permits from the area management, local security, etc.) to prevent any social issues. Coordinate with cross-functional teams, e.g the legal team regarding permits and other related matters.\n You will lead testing the location before Go Live. including dry run process for Inbound and display product in store, checking all facility works fine, etc\n You will lead for handover and Go live for a new warehouse or Store. Including handover key for warehouse or store, and ensure can smooth Go live for new Warehouse or Store\nQualifications\nWhat Essential Skills You Will Need \n A minimum of Bachelor's degree in Supply Chain Management, Logistics, Engineering, Business, or a related field.\n 5+ years of experience in expansion projects, warehouse, transportation, logistics, distribution, or supply chain operations within e-commerce, retail, FMCG, or a related sector.\n Proven expertise managing end-to-end projects base, start site survey, negotiation, review legality, preparation set up warehouse or store, and Go Live warehouse/store\n Demonstrated experience on how to create expansion projects to ensure on schedule and smooth until Go Live.\n Experience on identify root causes, and translate insights into practical improvements in service, cost, capacity, and quality.\n Experience with WMS, end to end process in warehouse, store groceries, and quick commerce.\n Strong stakeholder-management, with the ability to coordinate across vendors, landlords, warehouses, stores, business, and regional teams.\n Fluency in Bahasa Indonesia and English.\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their be",
-   "origin": "Grab",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-11-24T06:06:00+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "low",
-   "ghost_reasons": [
-    "Fresh posting on the company's own hiring page"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [
-    "Asks for 5+ years of experience"
    ],
    "score": 9
   },
@@ -1787,6 +1755,33 @@
    "score": 5
   },
   {
+   "id": "smartrecruiters:grab:744000166370250",
+   "title": "City Associate Pematang Siantar",
+   "company": "Grab",
+   "location": "Pematang Siantar, Indonesia",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000166370250-city-associate-pematang-siantar",
+   "source": "smartrecruiters",
+   "posted_at": "2026-12-10T04:22:51+00:00",
+   "text": "Job Description\nGet to Know the Team \n We're the creative powerhouses behind Grab's presence in Northern Sumatran. Our secret sauce? We blend hard data insights with real on-the-ground knowledge and local market intelligence to fuel bold, creative initiatives that actually move the needle. If you're excited about turning numbers into stories and stories into action, this is it!\n Get to Know the Role \n As a City Associate, you will help support the daily operations, contributing to the development and improvement of our vibrant city of Pematang Siantar. You will be directly report to the Manager. The role will be onsite and you will be based in Pematang Siantar.\n The Critical Tasks You Will Perform \n Assist in coordinating and managing multiple city projects.\n Implement and oversee the operational strategy at the city level, focusing on enhancing both mobility and delivery services to meet local demands.\n Oversee the entire lifecycle management of Grab Driver Partners, from the initial recruitment and onboarding process to ongoing engagement and support activities.\n Lead project management efforts by breaking down complex problems, formulating hypotheses, conducting tests, and guiding projects through to successful implementation while ensuring that outcomes are sustainable.\n Collaborate with specialized teams to launch and promote new products and services that meet customer needs and enhance user experience.\nQualifications\nWhat Essential Skills You Will Need \n A minimum of Bachelors/Master's degree, preferably in management, analytics, business or engineering, or any relevant experiences.\n 2+ years of experience in city management or in the field of sales/revenue generator.\n Experienced in leading teams and the ability to connect with people across teams/functions\n Experience and exposure to business process management, identifying, assessing, and controlling risk, and successful initiatives execution\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
+   "origin": "Grab",
+   "where": "indonesia",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-12-08T07:44:22+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "low",
+   "ghost_reasons": [
+    "Fresh posting on the company's own hiring page"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [
+    "Asks for 2+ years of experience"
+   ],
+   "score": 4
+  },
+  {
    "id": "smartrecruiters:grab:744000165686740",
    "title": "City Associate Mataram",
    "company": "Grab",
@@ -1811,31 +1806,6 @@
    "flags": [
     "Asks for 2+ years of experience"
    ],
-   "score": 4
-  },
-  {
-   "id": "workday:pwc:637601WD",
-   "title": "Intern - IFS - Human Capital (Talent Pool)",
-   "company": "PwC (campus)",
-   "location": "Jakarta",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Jakarta/Intern---IFS---Human-Capital--Talent-Pool-_637601WD",
-   "source": "workday",
-   "posted_at": "2026-12-11T00:00:00+00:00",
-   "text": "Line of Service \nInternal Firm Services \n Industry/Sector \nNot Applicable \n Specialism \nIFS - Human Capital (HC) \n Management Level \nIntern/Trainee \n Job Description & Summary \nAt PwC, our people in talent and development focus on finding, deploying, training and enabling talent through talent identification and enhancing employee skills and knowledge, fostering a culture of continuous learning and professional growth. These individuals collaborate with subject matter specialists and project teams to strategize effective ways to locate, assess, educate and train employees, in line with market developments and firm strategy.\nIn recruitment and talent acquisition at PwC, you will focus on attracting and selecting top talent to join the organisation. You will play a crucial role in identifying and hiring individuals who align with PwC's values and contribute to its success. \n Driven by curiosity, you are a reliable, contributing member of a team. In our fast-paced environment, you will have the chance to work on a variety of assignments, each presenting varying challenges and scope. Every experience is an opportunity to learn and grow. You are encouraged to ask questions, take initiative, and produce quality work that adds value for our clients and contributes to our team’s success. During your time at the Firm, you start to establish your personal brand, paving the way to more opportunities.\n Examples of the skills, knowledge, and experiences you need to lead and deliver value at this level include but are not limited to:\n Apply a learning mindset and take ownership for your own development.\n Appreciate diverse perspectives, needs, and feelings of others.\n Adopt habits to sustain high performance and develop your potential.\n Actively listen, ask questions to check understanding, and clearly express ideas.\n Seek, reflect, act on, and give feedback.\n Gather information from a range of sources to analyse facts and discern patterns.\n Commit to understanding how the business works and building commercial awareness.\n Learn and apply professional and technical standards (e.g. refer to specific PwC tax and audit guidance), uphold the Firm's code of conduct and independence requirements.\n Talent Acquisition: \n Currently pursuing a Bachelor’s or Master’s degree in Human Resources, Psychology, Business Administration, Communications, or related fields.\n Strong interest in recruitment, talent acquisition, and employer branding within a professional services environment.\n Excellent verbal and written communication skills in English and Bahasa Indonesia.\n Proficient with Microsoft Office Suite (Word, Excel, PowerPoint); familiarity with Applicant Tracking Systems (Workday) or HRIS is a plus.\n Strong interpersonal skills with an ability to engage and build relationships with candidates and internal stakeholders.\n Detail-oriented, organized, and able to manage multiple tasks with a proactive attitude.\n Ability to work collaboratively in a fast-paced, team-oriented environment.\n Analytical mindset with the ability to assist in data collection and reporting to support recruitment strategy.\n Enthusiastic about learning and developing new skills within talent acquisition and HR operations.\n Employer Branding: \n Currently enrolled in a Bachelor’s or Master’s degree program in Marketing, Communications, or a related field.\n Strong passion and interest in employer branding, recruitment marketing, and talent engagement.\n Excellent written and verbal communication skills in English and Bahasa Indonesia.\n Creative mindset with the ability to support the development of engaging content for social media, career sites, and other employer branding activities (roadshow, company visit, etc.).\n Proficiency in Microsoft Office; familiarity with graphic design tools (e.g., Canva, Adobe Creative Suite) or video editing software is a plus.\n Understanding of social media platforms and ability to assist in managing content calendars or campaigns.\n Strong organization",
-   "origin": "PwC (campus)",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T14:04:15+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "high",
-   "ghost_reasons": [
-    "Title says talent pool / future openings: likely collecting CVs"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [],
    "score": 4
   },
   {
@@ -1883,7 +1853,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 83 days ago"
+    "Posted 84 days ago"
    ],
    "category": "other",
    "timing": "good",
@@ -1910,7 +1880,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 59 days ago"
+    "Posted 60 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1918,6 +1888,33 @@
     "Mentions final-year students or graduates; check eligibility"
    ],
    "score": 1
+  },
+  {
+   "id": "smartrecruiters:grab:744000163377740",
+   "title": "Operations Associate, Expansion",
+   "company": "Grab",
+   "location": "Jakarta, Indonesia",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000163377740-operations-associate-expansion",
+   "source": "smartrecruiters",
+   "posted_at": "2026-11-24T03:11:49+00:00",
+   "text": "Job Description\nGet to Know the Team \n GrabMart is Grab's on-demand daily essentials and grocery delivery service. We bring products from various stores to our customers' doorsteps. As part of Grab's ecosystem, we focus on speed, convenience, and reliability for millions of customers across Indonesia.\n Get to Know the Role \n You will handle the expansion process, covering both central warehouses and dark stores across Indonesia. Your primary goal of this role is to ensure that project timelines are executed effectively, cost efficient, and.This role is critical for scaling GrabMart in Indonesia.\n You will report to the Lead of Operations. You will be based onsite, with regular travel to operating sites, hubs, and partner facilities as required.\n The Critical Tasks You Will Perform \n You will manage site survey and feasibility location, including analysis location, review legality of location, and meet our requirements.\n You will own planning, budgeting, and timeline management. Including creating a timeline project from start until Go Live, Control budget to estimate fit-out, and design and layouting warehouse/Store.\n You will manage fit-out and renovation. Including coordination with vendors and contractors to ensure they do as our requirement.\n You will define asset procurement for the warehouse and all stores. Including ensuring all asset operations arrive on time, e.g laptop, AC, Wifi, printer, signage, freezer, chiller, etc.\n You will manage operational readiness and licensing. Including Manage local operational permits (e.g. NIB, permits from the area management, local security, etc.) to prevent any social issues. Coordinate with cross-functional teams, e.g the legal team regarding permits and other related matters.\n You will lead testing the location before Go Live. including dry run process for Inbound and display product in store, checking all facility works fine, etc\n You will lead for handover and Go live for a new warehouse or Store. Including handover key for warehouse or store, and ensure can smooth Go live for new Warehouse or Store\nQualifications\nWhat Essential Skills You Will Need \n A minimum of Bachelor's degree in Supply Chain Management, Logistics, Engineering, Business, or a related field.\n 5+ years of experience in expansion projects, warehouse, transportation, logistics, distribution, or supply chain operations within e-commerce, retail, FMCG, or a related sector.\n Proven expertise managing end-to-end projects base, start site survey, negotiation, review legality, preparation set up warehouse or store, and Go Live warehouse/store\n Demonstrated experience on how to create expansion projects to ensure on schedule and smooth until Go Live.\n Experience on identify root causes, and translate insights into practical improvements in service, cost, capacity, and quality.\n Experience with WMS, end to end process in warehouse, store groceries, and quick commerce.\n Strong stakeholder-management, with the ability to coordinate across vendors, landlords, warehouses, stores, business, and regional teams.\n Fluency in Bahasa Indonesia and English.\nAdditional Information\nLife at Grab \n We care about your well-being at Grab, here are some of the global benefits we offer:\n We have your back with Term Life Insurance and comprehensive Medical Insurance. \n With GrabFlex, create a benefits package that suits your needs and aspirations.\n Celebrate moments that matter in life with loved ones through Parental and Birthday leave , and give back to your communities through Love-all-Serve-all (LASA) volunteering leave\n We have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.\n Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hours\n What We Stand For At Grab \n We are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their be",
+   "origin": "Grab",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "entry",
+   "first_seen": "2026-11-24T06:06:00+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "medium",
+   "ghost_reasons": [
+    "Posted 31 days ago"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [
+    "Asks for 5+ years of experience"
+   ],
+   "score": 0
   },
   {
    "id": "smartrecruiters:grab:744000163137314",
@@ -1937,7 +1934,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 31 days ago"
+    "Posted 32 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1964,7 +1961,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 49 days ago"
+    "Posted 50 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -1991,7 +1988,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 63 days ago"
+    "Posted 64 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -2018,7 +2015,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 230 days ago"
+    "Posted 231 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -2045,7 +2042,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 49 days ago"
+    "Posted 50 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -2072,7 +2069,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 2075 days ago"
+    "Posted 2076 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -2099,7 +2096,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 57 days ago"
+    "Posted 58 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -2126,7 +2123,7 @@
    "reposts": 0,
    "ghost_risk": "medium",
    "ghost_reasons": [
-    "Posted 35 days ago"
+    "Posted 36 days ago"
    ],
    "category": "other",
    "timing": "long",
@@ -2154,7 +2151,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 73 days ago"
+    "Posted 74 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -2181,7 +2178,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 438 days ago"
+    "Posted 439 days ago"
    ],
    "category": "other",
    "timing": "unknown",
@@ -2191,13 +2188,38 @@
    "score": 0
   },
   {
+   "id": "workday:pwc:637601WD",
+   "title": "Intern - IFS - Human Capital (Talent Pool)",
+   "company": "PwC (campus)",
+   "location": "Jakarta",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Jakarta/Intern---IFS---Human-Capital--Talent-Pool-_637601WD",
+   "source": "workday",
+   "posted_at": "2026-12-11T00:00:00+00:00",
+   "text": "Line of Service \nInternal Firm Services \n Industry/Sector \nNot Applicable \n Specialism \nIFS - Human Capital (HC) \n Management Level \nIntern/Trainee \n Job Description & Summary \nAt PwC, our people in talent and development focus on finding, deploying, training and enabling talent through talent identification and enhancing employee skills and knowledge, fostering a culture of continuous learning and professional growth. These individuals collaborate with subject matter specialists and project teams to strategize effective ways to locate, assess, educate and train employees, in line with market developments and firm strategy.\nIn recruitment and talent acquisition at PwC, you will focus on attracting and selecting top talent to join the organisation. You will play a crucial role in identifying and hiring individuals who align with PwC's values and contribute to its success. \n Driven by curiosity, you are a reliable, contributing member of a team. In our fast-paced environment, you will have the chance to work on a variety of assignments, each presenting varying challenges and scope. Every experience is an opportunity to learn and grow. You are encouraged to ask questions, take initiative, and produce quality work that adds value for our clients and contributes to our team’s success. During your time at the Firm, you start to establish your personal brand, paving the way to more opportunities.\n Examples of the skills, knowledge, and experiences you need to lead and deliver value at this level include but are not limited to:\n Apply a learning mindset and take ownership for your own development.\n Appreciate diverse perspectives, needs, and feelings of others.\n Adopt habits to sustain high performance and develop your potential.\n Actively listen, ask questions to check understanding, and clearly express ideas.\n Seek, reflect, act on, and give feedback.\n Gather information from a range of sources to analyse facts and discern patterns.\n Commit to understanding how the business works and building commercial awareness.\n Learn and apply professional and technical standards (e.g. refer to specific PwC tax and audit guidance), uphold the Firm's code of conduct and independence requirements.\n Talent Acquisition: \n Currently pursuing a Bachelor’s or Master’s degree in Human Resources, Psychology, Business Administration, Communications, or related fields.\n Strong interest in recruitment, talent acquisition, and employer branding within a professional services environment.\n Excellent verbal and written communication skills in English and Bahasa Indonesia.\n Proficient with Microsoft Office Suite (Word, Excel, PowerPoint); familiarity with Applicant Tracking Systems (Workday) or HRIS is a plus.\n Strong interpersonal skills with an ability to engage and build relationships with candidates and internal stakeholders.\n Detail-oriented, organized, and able to manage multiple tasks with a proactive attitude.\n Ability to work collaboratively in a fast-paced, team-oriented environment.\n Analytical mindset with the ability to assist in data collection and reporting to support recruitment strategy.\n Enthusiastic about learning and developing new skills within talent acquisition and HR operations.\n Employer Branding: \n Currently enrolled in a Bachelor’s or Master’s degree program in Marketing, Communications, or a related field.\n Strong passion and interest in employer branding, recruitment marketing, and talent engagement.\n Excellent written and verbal communication skills in English and Bahasa Indonesia.\n Creative mindset with the ability to support the development of engaging content for social media, career sites, and other employer branding activities (roadshow, company visit, etc.).\n Proficiency in Microsoft Office; familiarity with graphic design tools (e.g., Canva, Adobe Creative Suite) or video editing software is a plus.\n Understanding of social media platforms and ability to assist in managing content calendars or campaigns.\n Strong organization",
+   "origin": "PwC (campus)",
+   "where": "jakarta",
+   "work_mode": "onsite",
+   "role_type": "internship",
+   "first_seen": "2026-11-23T14:04:15+00:00",
+   "is_new": false,
+   "reposts": 0,
+   "ghost_risk": "high",
+   "ghost_reasons": [
+    "Title says talent pool / future openings: likely collecting CVs"
+   ],
+   "category": "other",
+   "timing": "unknown",
+   "flags": [],
+   "score": 0
+  },
+  {
    "id": "workday:pwc:641881WD",
    "title": "Internship - Consulting - Workforce Transformation - Talent Pool",
    "company": "PwC (campus)",
    "location": "Jakarta",
    "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/Internship---Consulting---Workforce-Transformation---Talent-Pool_641881WD",
    "source": "workday",
-   "posted_at": "2026-12-09T02:37:05+00:00",
+   "posted_at": "2026-12-09T02:22:38+00:00",
    "text": "",
    "origin": "PwC (campus)",
    "where": "jakarta",
@@ -2222,7 +2244,7 @@
    "location": "Jakarta",
    "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/Associate---IFS---Secretary_65578WD",
    "source": "workday",
-   "posted_at": "2026-11-24T02:37:35+00:00",
+   "posted_at": "2026-11-25T02:22:59+00:00",
    "text": "",
    "origin": "PwC (campus)",
    "where": "jakarta",
@@ -2241,41 +2263,13 @@
    "score": 0
   },
   {
-   "id": "workday:pwc:763900WD",
-   "title": "FY27 - Intern - Team Assistant/Secretary",
-   "company": "PwC (campus)",
-   "location": "Jakarta",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Jakarta/FY27---Intern---Team-Assistant-Secretary_763900WD",
-   "source": "workday",
-   "posted_at": "2026-09-23T00:00:00+00:00",
-   "text": "Line of Service \nAdvisory \n Industry/Sector \nNot Applicable \n Specialism \nIFS - Administration \n Management Level \nIntern/Trainee \n Job Description & Summary \nAt PwC, our people in business services and support focus on providing efficient and effective administrative support to enable smooth operations within the organisation. This includes managing schedules, coordinating meetings, and handling confidential information.\nThose working as assistants and office support at PwC will provide high-level administrative support to senior executives, including managing their schedules, coordinating meetings, and handling confidential information. You will play a crucial role in maintaining smooth operations and effective communication within the organisation. \n Driven by curiosity, you are a reliable, contributing member of a team. In our fast-paced environment, you will have the chance to work on a variety of assignments, each presenting varying challenges and scope. Every experience is an opportunity to learn and grow. You are encouraged to ask questions, take initiative, and produce quality work that adds value for our clients and contributes to our team’s success. During your time at the Firm, you start to establish your personal brand, paving the way to more opportunities.\n Examples of the skills, knowledge, and experiences you need to lead and deliver value at this level include but are not limited to:\n Apply a learning mindset and take ownership for your own development.\n Appreciate diverse perspectives, needs, and feelings of others.\n Adopt habits to sustain high performance and develop your potential.\n Actively listen, ask questions to check understanding, and clearly express ideas.\n Seek, reflect, act on, and give feedback.\n Gather information from a range of sources to analyse facts and discern patterns.\n Commit to understanding how the business works and building commercial awareness.\n Learn and apply professional and technical standards (e.g. refer to specific PwC tax and audit guidance), uphold the Firm's code of conduct and independence requirements.\n Requirements: \n Final year/recent graduates in Secretary, Office Administration, or related field\n 0 - 1 year of relevant experience (internship or organizational experience is a plus)\n Proficient in both written and spoken English and Bahasa Indonesia\n Strong organizational and interpersonal skills\n Ability to work independently with minimal supervision\n Effective team player with good collaboration skills\n Proficient in computer applications, including MS Office (Word, Excel, PowerPoint), Microsoft 365, and familiarity with other supporting technologies such as AI tools\n Presents a neat and professional personal appearance\n Demonstrates tact, discretion, and professionalism in handling sensitive information and interactions\n Education (if blank, degree and/or field of study not specified) \nDegrees/Field of Study required: \nDegrees/Field of Study preferred: \n Certifications (if blank, certifications not specified) \n Required Skills \n Optional Skills \nAccepting Feedback, Accepting Feedback, Active Listening, Administrative Support, Agile Database Administration, Business Process Improvement, Calendar Management, Clerical Support, Collaborative Forecasting, Communication, Communications Management, Concur Travel, Conducting Research, Confidential Information Handling, Corporate Records Management, Correspondence Management, Credentialing Database, Customer Relationship Management, Customer Service Excellence, Customer Service Management, Data Entry, Deployment Coordination, Electronic Billing, Electronic Filing, Electronic Records Management {+ 31 more} \n Desired Languages (If blank, desired languages not specified) \n Travel Requirements \nNot Specified \n Available for Work Visa Sponsorship? \nNo \n Government Clearance Required? \nNo \n Job Posting End Date",
-   "origin": "PwC (campus)",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "internship",
-   "first_seen": "2026-11-23T14:04:15+00:00",
-   "is_new": false,
-   "reposts": 0,
-   "ghost_risk": "high",
-   "ghost_reasons": [
-    "Posted 93 days ago"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [
-    "Asks for 1+ years of experience",
-    "Mentions final-year students or graduates; check eligibility"
-   ],
-   "score": 0
-  },
-  {
    "id": "workday:pwc:736569WD",
    "title": "FY 27 - Internship Broader Assurance Services - Talent Pool",
    "company": "PwC (campus)",
    "location": "Jakarta",
    "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/FY-27---Internship-Broader-Assurance-Services---Talent-Pool_736569WD",
    "source": "workday",
-   "posted_at": "2026-11-24T02:37:46+00:00",
+   "posted_at": "2026-11-25T02:23:19+00:00",
    "text": "",
    "origin": "PwC (campus)",
    "where": "jakarta",
@@ -2311,7 +2305,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 137 days ago",
+    "Posted 138 days ago",
     "Title says talent pool / future openings: likely collecting CVs"
    ],
    "category": "other",
@@ -2322,95 +2316,20 @@
    "score": 0
   },
   {
-   "id": "workday:pwc:535537WD-1",
-   "title": "Associate - Consulting - SAP (Talent Pool)",
-   "company": "PwC (campus)",
+   "id": "workday:pwc:65578WD-1",
+   "title": "Associate - IFS - Secretary and Admin (Talent pool)",
+   "company": "PwC (experienced)",
    "location": "Jakarta",
-   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/Associate---Consulting---SAP--Talent-Pool-_535537WD-1",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Jakarta/Associate---IFS---Secretary-and-Admin_65578WD-1",
    "source": "workday",
-   "posted_at": "2026-11-24T02:38:47+00:00",
+   "posted_at": "2026-11-25T02:22:36+00:00",
    "text": "",
-   "origin": "PwC (campus)",
+   "origin": "PwC (experienced)",
    "where": "jakarta",
    "work_mode": "onsite",
    "role_type": "entry",
    "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": true,
-   "reposts": 0,
-   "ghost_risk": "high",
-   "ghost_reasons": [
-    "Title says talent pool / future openings: likely collecting CVs"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [],
-   "score": 0
-  },
-  {
-   "id": "workday:pwc:638171WD-1",
-   "title": "Associate - Consulting - SAP (Talent Pool) - Placement Yogyakarta",
-   "company": "PwC (campus)",
-   "location": "Jakarta",
-   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/Associate---Consulting---SAP--Talent-Pool----Placement-Yogyakarta_638171WD-1",
-   "source": "workday",
-   "posted_at": "2026-11-24T02:38:57+00:00",
-   "text": "",
-   "origin": "PwC (campus)",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": true,
-   "reposts": 0,
-   "ghost_risk": "high",
-   "ghost_reasons": [
-    "Title says talent pool / future openings: likely collecting CVs"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [],
-   "score": 0
-  },
-  {
-   "id": "workday:pwc:456532WD-1",
-   "title": "Consulting - Associate - Strategy & Operations (Talent Pool)",
-   "company": "PwC (campus)",
-   "location": "Jakarta",
-   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/ID-FY24---Associate---Strategy---Operations---Talent-Pool_456532WD-1",
-   "source": "workday",
-   "posted_at": "2026-11-24T02:39:08+00:00",
-   "text": "",
-   "origin": "PwC (campus)",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": true,
-   "reposts": 0,
-   "ghost_risk": "high",
-   "ghost_reasons": [
-    "Title says talent pool / future openings: likely collecting CVs"
-   ],
-   "category": "other",
-   "timing": "unknown",
-   "flags": [],
-   "score": 0
-  },
-  {
-   "id": "workday:pwc:512981WD-2",
-   "title": "FY25 - Talent Pool - Consulting - Associate",
-   "company": "PwC (campus)",
-   "location": "Jakarta",
-   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/FY25---Talent-Pool---Consulting---Associate_512981WD-2",
-   "source": "workday",
-   "posted_at": "2026-11-24T02:39:18+00:00",
-   "text": "",
-   "origin": "PwC (campus)",
-   "where": "jakarta",
-   "work_mode": "onsite",
-   "role_type": "entry",
-   "first_seen": "2026-11-23T16:46:43+00:00",
-   "is_new": true,
+   "is_new": false,
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
@@ -2439,7 +2358,7 @@
    "reposts": 0,
    "ghost_risk": "high",
    "ghost_reasons": [
-    "Posted 65 days ago"
+    "Posted 66 days ago"
    ],
    "category": "other",
    "timing": "long",
@@ -2769,33 +2688,6 @@
   },
   {
    "ids": [
-    "workday:gsk:452660"
-   ],
-   "company": "GSK",
-   "title": "Site Intern - Logistics",
-   "closed_at": "2026-12-17T02:29:43+00:00",
-   "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Indonesia---DKI-Jakarta---Jakarta-Timur/Site-Intern---Logistics_452660"
-  },
-  {
-   "ids": [
-    "workday:gsk:452661"
-   ],
-   "company": "GSK",
-   "title": "Site Intern - Production",
-   "closed_at": "2026-12-17T02:29:43+00:00",
-   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Indonesia---DKI-Jakarta---Jakarta-Timur/Site-Intern---Production_452661"
-  },
-  {
-   "ids": [
-    "workday:gsk:453123"
-   ],
-   "company": "GSK",
-   "title": "Site Intern - Quality",
-   "closed_at": "2026-12-23T02:25:55+00:00",
-   "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Indonesia---DKI-Jakarta---Jakarta-Timur/Site-Intern---Quality_453123"
-  },
-  {
-   "ids": [
     "remoteok:1138770"
    ],
    "company": "HILLSIDE ASSETS LIMITED",
@@ -2811,6 +2703,60 @@
    "title": "AI Intern",
    "closed_at": "2026-12-07T03:32:31+00:00",
    "url": "https://jobs.lever.co/kogan/2a0b552a-2fa8-494c-8d5a-2ca42f91051f"
+  },
+  {
+   "ids": [
+    "workday:pwc:710876WD"
+   ],
+   "company": "PwC (campus)",
+   "title": "Associate 2 - Risk Assurance - Governance, Risk, Compliance (GRC) - FY27",
+   "closed_at": "2026-12-26T02:21:51+00:00",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/Associate-2---Risk-Assurance---Governance--Risk--Compliance--GRC----FY26_710876WD"
+  },
+  {
+   "ids": [
+    "workday:pwc:597136WD"
+   ],
+   "company": "PwC (campus)",
+   "title": "Associate  - Advisory Deals - Business Recovery Services",
+   "closed_at": "2026-12-26T02:21:51+00:00",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/Associate----Advisory-Deals---Business-Recovery-Services_597136WD"
+  },
+  {
+   "ids": [
+    "workday:pwc:744430WD"
+   ],
+   "company": "PwC (campus)",
+   "title": "Associate - Advisory Deals - Shared Delivery Center (Financial Modelling)",
+   "closed_at": "2026-12-26T02:21:51+00:00",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/Associate---Advisory-Deals---Shared-Delivery-Center--Financial-Modelling-_744430WD"
+  },
+  {
+   "ids": [
+    "workday:pwc:535537WD-1"
+   ],
+   "company": "PwC (campus)",
+   "title": "Associate - Consulting - SAP (Talent Pool)",
+   "closed_at": "2026-12-26T02:21:51+00:00",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/Associate---Consulting---SAP--Talent-Pool-_535537WD-1"
+  },
+  {
+   "ids": [
+    "workday:pwc:638171WD-1"
+   ],
+   "company": "PwC (campus)",
+   "title": "Associate - Consulting - SAP (Talent Pool) - Placement Yogyakarta",
+   "closed_at": "2026-12-26T02:21:51+00:00",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/Associate---Consulting---SAP--Talent-Pool----Placement-Yogyakarta_638171WD-1"
+  },
+  {
+   "ids": [
+    "workday:pwc:456532WD-1"
+   ],
+   "company": "PwC (campus)",
+   "title": "Consulting - Associate - Strategy & Operations (Talent Pool)",
+   "closed_at": "2026-12-26T02:21:51+00:00",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/ID-FY24---Associate---Strategy---Operations---Talent-Pool_456532WD-1"
   },
   {
    "ids": [
@@ -2832,12 +2778,66 @@
   },
   {
    "ids": [
+    "workday:pwc:512981WD-2"
+   ],
+   "company": "PwC (campus)",
+   "title": "FY25 - Talent Pool - Consulting - Associate",
+   "closed_at": "2026-12-26T02:21:51+00:00",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/FY25---Talent-Pool---Consulting---Associate_512981WD-2"
+  },
+  {
+   "ids": [
+    "workday:pwc:739552WD"
+   ],
+   "company": "PwC (campus)",
+   "title": "IT Governance Associate FY27",
+   "closed_at": "2026-12-26T02:21:51+00:00",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Jakarta/IT-Governance-Associate-FY27_739552WD"
+  },
+  {
+   "ids": [
     "workday:pwc:692759WD"
    ],
    "company": "PwC (campus)",
    "title": "Young Talent Program - Assurance Associate FY27",
    "closed_at": "2026-11-27T04:17:41+00:00",
    "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Jakarta/Young-Talent-Program---Assurance-Associate-FY27_692759WD"
+  },
+  {
+   "ids": [
+    "workday:pwc:597136WD"
+   ],
+   "company": "PwC (experienced)",
+   "title": "Associate  - Advisory Deals - Business Recovery Services",
+   "closed_at": "2026-12-16T09:51:51+00:00",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Jakarta/Senior-Associate----Advisory-Deals---Business-Recovery-Services_597136WD"
+  },
+  {
+   "ids": [
+    "workday:pwc:638171WD"
+   ],
+   "company": "PwC (experienced)",
+   "title": "Associate - Consulting - SAP (Talent Pool) - Placement Yogyakarta",
+   "closed_at": "2026-12-16T09:51:51+00:00",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Jakarta/Associate---Consulting---SAP--Talent-Pool----Placement-Yogyakarta_638171WD"
+  },
+  {
+   "ids": [
+    "workday:pwc:456532WD"
+   ],
+   "company": "PwC (experienced)",
+   "title": "Consulting - Associate - Strategy & Operations (Talent Pool)",
+   "closed_at": "2026-12-16T09:51:51+00:00",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Jakarta/ID-FY24---Associate---Strategy---Operations---Talent-Pool_456532WD"
+  },
+  {
+   "ids": [
+    "workday:pwc:512981WD-1"
+   ],
+   "company": "PwC (experienced)",
+   "title": "FY25 - Talent Pool - Consulting - Associate",
+   "closed_at": "2026-12-16T09:51:51+00:00",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Jakarta/FY25---Talent-Pool---Consulting---Associate_512981WD-1"
   },
   {
    "ids": [

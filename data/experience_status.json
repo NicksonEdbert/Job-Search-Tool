@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-25T02:39:38+00:00",
+ "checked_at": "2026-12-26T02:23:58+00:00",
  "status": {
   "https://picoctf.org/": "unknown",
   "https://ctftime.org/event/list/upcoming": "ok",
@@ -7,7 +7,7 @@
   "https://www.hackthebox.com/": "ok",
   "https://overthewire.org/wargames/": "ok",
   "https://portswigger.net/web-security": "ok",
-  "https://hackerone.com/": "ok",
+  "https://hackerone.com/": "unknown",
   "https://www.bugcrowd.com/": "ok",
   "https://www.intigriti.com/": "ok",
   "https://www.isc2.org/certifications/cc": "ok",
@@ -21,7 +21,7 @@
   "https://www.monash.edu/jobs/student-jobs": "unknown",
   "https://www.monash.edu/career-connect/find-a-job": "unknown",
   "https://www.monash.edu/students/careers/jobs-board": "unknown",
-  "https://msa.monash.edu/jobs": "ok",
+  "https://msa.monash.edu/jobs": "unknown",
   "https://www.volunteer.com.au/": "unknown",
   "https://probonoaustralia.com.au/": "ok",
   "https://www.redcross.org.au/volunteer/": "ok",
